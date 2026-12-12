@@ -172,3 +172,59 @@ function filterMenu() {
     filterMenu();
   }
 })();
+
+/* Hakkımda ve Öneriler: tıklanınca eskisi gibi pencerede açılır.
+   İçerik /hakkimda ve /genc-meslektaslara-oneriler sayfalarından alınır;
+   böylece metin her sayfaya gömülmez. Hata olursa bağlantı normal sayfa olarak açılır. */
+(function () {
+  var onbellek = {};
+  function kapat() {
+    var m = document.getElementById('bilgiModal');
+    if (m) m.remove();
+    document.removeEventListener('keydown', escKapat);
+  }
+  function escKapat(ev) { if (ev.key === 'Escape') kapat(); }
+  function goster(icerik, hedef) {
+    kapat();
+    var w = document.createElement('div');
+    w.id = 'bilgiModal';
+    w.setAttribute('role', 'dialog'); w.setAttribute('aria-modal', 'true');
+    w.style.cssText = 'position:fixed;inset:0;background:rgba(15,23,42,0.7);backdrop-filter:blur(4px);z-index:999998;display:flex;align-items:center;justify-content:center;';
+    w.innerHTML = icerik;
+    var kart = w.firstElementChild;
+    if (!kart) return false;
+    kart.style.maxHeight = '88vh'; kart.style.overflowY = 'auto';
+    var x = document.createElement('span');
+    x.innerHTML = '&times;'; x.setAttribute('aria-label', 'Kapat'); x.setAttribute('role', 'button');
+    x.style.cssText = 'position:absolute;top:16px;right:20px;font-size:1.8rem;font-weight:bold;color:#64748b;cursor:pointer;line-height:1;padding:4px 8px;z-index:2;';
+    x.addEventListener('click', kapat);
+    kart.insertBefore(x, kart.firstChild);
+    w.addEventListener('click', function (ev) { if (ev.target === w) kapat(); });
+    document.body.appendChild(w);
+    document.addEventListener('keydown', escKapat);
+    if (hedef) { var t = w.querySelector('#' + hedef); if (t) t.scrollIntoView({ block: 'center' }); }
+    return true;
+  }
+  document.addEventListener('click', function (ev) {
+    var a = ev.target.closest ? ev.target.closest('a[href]') : null;
+    if (!a || ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.button !== 0) return;
+    var u = new URL(a.getAttribute('href'), location.href);
+    var yol = u.pathname.replace(/\.html$/, '');
+    if (u.origin !== location.origin || (yol !== '/hakkimda' && yol !== '/genc-meslektaslara-oneriler')) return;
+    if (location.pathname.replace(/\.html$/, '') === yol) return;
+    ev.preventDefault();
+    var hedef = u.hash ? u.hash.slice(1) : '';
+    if (onbellek[yol]) { if (!goster(onbellek[yol], hedef)) location.href = a.href; return; }
+    fetch(yol, { credentials: 'same-origin' }).then(function (r) {
+      return r.ok ? r : fetch(yol + '.html', { credentials: 'same-origin' });
+    }).then(function (r) {
+      if (!r.ok) throw 0; return r.text();
+    }).then(function (t) {
+      var d = new DOMParser().parseFromString(t, 'text/html');
+      var k = d.getElementById('modal-icerik');
+      if (!k) throw 0;
+      onbellek[yol] = k.innerHTML.trim();
+      if (!goster(onbellek[yol], hedef)) location.href = a.href;
+    }).catch(function () { location.href = a.href; });
+  });
+})();

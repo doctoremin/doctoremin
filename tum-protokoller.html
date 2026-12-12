@@ -3,15 +3,6 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-PTS7S530NS"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-PTS7S530NS');
-</script>
   <title>Tüm Protokoller (Yazdırılabilir) | Doctor Emin</title>
   <meta name="description" content="Tüm protokollerin yazdırılabilir / PDF olarak kaydedilebilir toplu sürümü.">
   <meta name="robots" content="noindex, follow">
@@ -19,48 +10,10 @@
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/style.css?v=3a1696ef">
+  <link rel="stylesheet" href="/style.css?v=d639fdd5">
+  <script src="/onay.js?v=6df35017" defer></script>
 </head>
 <body class="page-print-all">
-<!-- === HUKUKİ KORUMA MODAL BAŞLANGICI === -->
-<div id="legalModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(15, 23, 42, 0.85); backdrop-filter: blur(4px); z-index: 999999; align-items: center; justify-content: center; font-family: sans-serif;">
-  <div style="background: #ffffff; max-width: 580px; width: 92%; border-radius: 10px; padding: 22px; box-shadow: 0 20px 25px -5px rgba(0,0,0,0.4); border: 2px solid #cbd5e1; box-sizing: border-box;">
-    <h3 style="margin: 0 0 12px 0; color: #991b1b; font-size: 1.15rem; font-weight: 700; display: flex; align-items: center; gap: 6px;">
-      ⚠️ YASAL BİLGİLENDİRME &amp; SORUMLULUK REDDİ (DISCLAIMER)
-    </h3>
-    <div style="font-size: 0.84rem; color: #334155; line-height: 1.55; max-height: 300px; overflow-y: auto; padding-right: 8px; margin-bottom: 16px; border-bottom: 1px solid #e2e8f0;">
-      <p style="margin-top: 0;"><strong>Değerli Meslektaşım;</strong></p>
-      <p>Bu platform (<code>doctoremin.com</code>), yalnızca tıp hekimleri ve yetkili sağlık profesyonellerine yönelik hazırlanmış bağımsız bir <strong>başucu (bedside) klinik hatırlatma ve eğitim desteğidir</strong>. Resmi bir tanı/tedavi kılavuzu veya mevzuat niteliği taşımaz; halka açık bir tıbbi danışmanlık, uzaktan teşhis ya da reçeteleme aracı değildir.</p>
-      
-      <p style="margin-bottom: 6px;"><strong>Temel Yasal ve Klinik Çerçeve:</strong></p>
-      <ul style="margin: 0 0 12px 0; padding-left: 18px;">
-        <li style="margin-bottom: 6px;"><strong>Hekim-Hasta İlişkisi:</strong> Sitede sunulan içerikler hekim-hasta ilişkisi doğurmaz. Sağlık profesyoneli olmayan kişilerin bu bilgileri doğrudan veya dolaylı olarak tanı/tedavi amacıyla tatbiki kesinlikle uygun değildir.</li>
-        <li style="margin-bottom: 6px;"><strong>Klinik ve Vicdani Sorumluluk:</strong> Her hasta kendine özgüdür. İlaç seçimi, dozaj, infüzyon hızı, endikasyon ve kontrendikasyon değerlendirmesi; hastanın bireysel kliniği, vital parametreleri, laboratuvar sonuçları ve resmi farmakope ışığında <strong>münhasıran hastayı bizzat muayene ve takip eden hekimin kendi mesleki takdir ve sorumluluğundadır</strong>.</li>
-        <li style="margin-bottom: 6px;"><strong>Maddi Bağımsızlık ve Müstahzarlar:</strong> Sitede adı geçen hiçbir ilaç firması, medikal şirket veya ticari marka ile sponsorluk, reklam, maddi çıkar veya organik bir bağ bulunmamaktadır. Bahsi geçen ticari isimler (müstahzarlar), yalnızca sahada çalışan hekimlerin acil pratik hatırlamasını kolaylaştırmak amacıyla emsal olarak paylaşılmıştır; bağlayıcı olan her zaman etken maddedir.</li>
-        <li style="margin-bottom: 0;"><strong>Bilimsel Güncellik ve Sorumluluk Sınırı:</strong> Tıp bilimi ve farmakolojik kılavuzlar dinamiktir. İçeriklerin mutlak güncelliği veya eksiksizliği taahhüt edilmez. İçerik yazarın bilgi ve deneyimine ve belirtilen kaynaklara dayanır; hata içerebilir. Doz, endikasyon ve kontrendikasyonlar uygulamadan önce güncel kılavuz, ürün bilgisi (KÜB) ve kurum protokolüyle doğrulanmalıdır; klinik karar ve uygulama sorumluluğu hastayı değerlendiren hekime aittir.</li>
-      </ul>
-      <p style="margin-bottom: 0; font-weight: 600; color: #0f172a;">Devam ederek bu içeriğin hekimler için hazırlanmış bir hatırlatma ve eğitim aracı olduğunu ve uygulamadan önce doğrulanması gerektiğini okuduğunuzu ve anladığınızı beyan etmiş olursunuz.</p>
-    </div>
-    <button onclick="acceptEminLegal()" style="width: 100%; padding: 12px; background: #1e3a8a; color: #ffffff; border: none; border-radius: 6px; font-size: 0.95rem; font-weight: 600; cursor: pointer; transition: background 0.2s;" onmouseover="this.style.background='#172554'" onmouseout="this.style.background='#1e3a8a'">
-      Okudum, Anladım ve Kabul Ediyorum
-    </button>
-  </div>
-</div>
-
-<script>
-  (function() {
-    var accepted = localStorage.getItem('eminSiteLegalAccepted_v2');
-    if (!accepted) {
-      document.getElementById('legalModal').style.display = 'flex';
-    }
-  })();
-
-  function acceptEminLegal() {
-    localStorage.setItem('eminSiteLegalAccepted_v2', 'true');
-    document.getElementById('legalModal').style.display = 'none';
-  }
-</script>
-<!-- === HUKUKİ KORUMA MODAL BİTİŞİ === -->
 <div class="print-toolbar">
   <a href="/" class="print-back">← Ana sayfa</a>
   <button type="button" class="btn-print-all" onclick="window.print()">📥 Yazdır / PDF olarak kaydet</button>
@@ -70,9 +23,10 @@
   <section class="print-cover">
     <p class="brand brand-print">DOCTOR<span>EMİN</span></p>
     <h1>Acil &amp; Klinik Protokoller</h1>
-    <p>83 protokol · Son düzenleme: 05.11.2026 · Güncel sürüm: <a href="https://doctoremin.com/">doctoremin.com</a></p>
+    <p>83 protokol · Son düzenleme: 12.12.2026 · Güncel sürüm: <a href="https://doctoremin.com/">doctoremin.com</a></p>
+    <div class="print-qr"><svg role="img" aria-label="doctoremin.com QR kodu" width="29mm" height="29mm" version="1.1" viewBox="0 0 29 29" xmlns="http://www.w3.org/2000/svg"><path d="M2,2H3V3H2zM3,2H4V3H3zM4,2H5V3H4zM5,2H6V3H5zM6,2H7V3H6zM7,2H8V3H7zM8,2H9V3H8zM10,2H11V3H10zM11,2H12V3H11zM16,2H17V3H16zM20,2H21V3H20zM21,2H22V3H21zM22,2H23V3H22zM23,2H24V3H23zM24,2H25V3H24zM25,2H26V3H25zM26,2H27V3H26zM2,3H3V4H2zM8,3H9V4H8zM13,3H14V4H13zM14,3H15V4H14zM15,3H16V4H15zM16,3H17V4H16zM18,3H19V4H18zM20,3H21V4H20zM26,3H27V4H26zM2,4H3V5H2zM4,4H5V5H4zM5,4H6V5H5zM6,4H7V5H6zM8,4H9V5H8zM10,4H11V5H10zM12,4H13V5H12zM13,4H14V5H13zM15,4H16V5H15zM16,4H17V5H16zM17,4H18V5H17zM18,4H19V5H18zM20,4H21V5H20zM22,4H23V5H22zM23,4H24V5H23zM24,4H25V5H24zM26,4H27V5H26zM2,5H3V6H2zM4,5H5V6H4zM5,5H6V6H5zM6,5H7V6H6zM8,5H9V6H8zM11,5H12V6H11zM12,5H13V6H12zM14,5H15V6H14zM15,5H16V6H15zM17,5H18V6H17zM20,5H21V6H20zM22,5H23V6H22zM23,5H24V6H23zM24,5H25V6H24zM26,5H27V6H26zM2,6H3V7H2zM4,6H5V7H4zM5,6H6V7H5zM6,6H7V7H6zM8,6H9V7H8zM13,6H14V7H13zM14,6H15V7H14zM16,6H17V7H16zM20,6H21V7H20zM22,6H23V7H22zM23,6H24V7H23zM24,6H25V7H24zM26,6H27V7H26zM2,7H3V8H2zM8,7H9V8H8zM10,7H11V8H10zM11,7H12V8H11zM13,7H14V8H13zM14,7H15V8H14zM15,7H16V8H15zM16,7H17V8H16zM18,7H19V8H18zM20,7H21V8H20zM26,7H27V8H26zM2,8H3V9H2zM3,8H4V9H3zM4,8H5V9H4zM5,8H6V9H5zM6,8H7V9H6zM7,8H8V9H7zM8,8H9V9H8zM10,8H11V9H10zM12,8H13V9H12zM14,8H15V9H14zM16,8H17V9H16zM18,8H19V9H18zM20,8H21V9H20zM21,8H22V9H21zM22,8H23V9H22zM23,8H24V9H23zM24,8H25V9H24zM25,8H26V9H25zM26,8H27V9H26zM11,9H12V10H11zM13,9H14V10H13zM14,9H15V10H14zM18,9H19V10H18zM2,10H3V11H2zM4,10H5V11H4zM8,10H9V11H8zM9,10H10V11H9zM12,10H13V11H12zM13,10H14V11H13zM18,10H19V11H18zM21,10H22V11H21zM24,10H25V11H24zM26,10H27V11H26zM2,11H3V12H2zM3,11H4V12H3zM4,11H5V12H4zM5,11H6V12H5zM13,11H14V12H13zM17,11H18V12H17zM18,11H19V12H18zM20,11H21V12H20zM21,11H22V12H21zM23,11H24V12H23zM25,11H26V12H25zM26,11H27V12H26zM3,12H4V13H3zM6,12H7V13H6zM7,12H8V13H7zM8,12H9V13H8zM12,12H13V13H12zM16,12H17V13H16zM17,12H18V13H17zM21,12H22V13H21zM22,12H23V13H22zM23,12H24V13H23zM24,12H25V13H24zM26,12H27V13H26zM2,13H3V14H2zM3,13H4V14H3zM4,13H5V14H4zM5,13H6V14H5zM7,13H8V14H7zM10,13H11V14H10zM11,13H12V14H11zM13,13H14V14H13zM14,13H15V14H14zM16,13H17V14H16zM18,13H19V14H18zM19,13H20V14H19zM20,13H21V14H20zM21,13H22V14H21zM23,13H24V14H23zM4,14H5V15H4zM8,14H9V15H8zM9,14H10V15H9zM10,14H11V15H10zM11,14H12V15H11zM14,14H15V15H14zM17,14H18V15H17zM18,14H19V15H18zM20,14H21V15H20zM21,14H22V15H21zM26,14H27V15H26zM3,15H4V16H3zM6,15H7V16H6zM9,15H10V16H9zM14,15H15V16H14zM15,15H16V16H15zM17,15H18V16H17zM18,15H19V16H18zM20,15H21V16H20zM21,15H22V16H21zM25,15H26V16H25zM26,15H27V16H26zM2,16H3V17H2zM3,16H4V17H3zM4,16H5V17H4zM5,16H6V17H5zM6,16H7V17H6zM7,16H8V17H7zM8,16H9V17H8zM9,16H10V17H9zM12,16H13V17H12zM14,16H15V17H14zM17,16H18V17H17zM18,16H19V17H18zM19,16H20V17H19zM20,16H21V17H20zM23,16H24V17H23zM24,16H25V17H24zM26,16H27V17H26zM5,17H6V18H5zM6,17H7V18H6zM7,17H8V18H7zM10,17H11V18H10zM12,17H13V18H12zM13,17H14V18H13zM14,17H15V18H14zM16,17H17V18H16zM17,17H18V18H17zM19,17H20V18H19zM20,17H21V18H20zM21,17H22V18H21zM22,17H23V18H22zM23,17H24V18H23zM2,18H3V19H2zM3,18H4V19H3zM4,18H5V19H4zM6,18H7V19H6zM7,18H8V19H7zM8,18H9V19H8zM10,18H11V19H10zM11,18H12V19H11zM17,18H18V19H17zM18,18H19V19H18zM19,18H20V19H19zM20,18H21V19H20zM21,18H22V19H21zM22,18H23V19H22zM25,18H26V19H25zM10,19H11V20H10zM11,19H12V20H11zM12,19H13V20H12zM15,19H16V20H15zM17,19H18V20H17zM18,19H19V20H18zM22,19H23V20H22zM26,19H27V20H26zM2,20H3V21H2zM3,20H4V21H3zM4,20H5V21H4zM5,20H6V21H5zM6,20H7V21H6zM7,20H8V21H7zM8,20H9V21H8zM10,20H11V21H10zM13,20H14V21H13zM15,20H16V21H15zM18,20H19V21H18zM20,20H21V21H20zM22,20H23V21H22zM26,20H27V21H26zM2,21H3V22H2zM8,21H9V22H8zM16,21H17V22H16zM17,21H18V22H17zM18,21H19V22H18zM22,21H23V22H22zM25,21H26V22H25zM26,21H27V22H26zM2,22H3V23H2zM4,22H5V23H4zM5,22H6V23H5zM6,22H7V23H6zM8,22H9V23H8zM12,22H13V23H12zM13,22H14V23H13zM14,22H15V23H14zM16,22H17V23H16zM17,22H18V23H17zM18,22H19V23H18zM19,22H20V23H19zM20,22H21V23H20zM21,22H22V23H21zM22,22H23V23H22zM26,22H27V23H26zM2,23H3V24H2zM4,23H5V24H4zM5,23H6V24H5zM6,23H7V24H6zM8,23H9V24H8zM11,23H12V24H11zM14,23H15V24H14zM15,23H16V24H15zM17,23H18V24H17zM18,23H19V24H18zM19,23H20V24H19zM22,23H23V24H22zM24,23H25V24H24zM25,23H26V24H25zM2,24H3V25H2zM4,24H5V25H4zM5,24H6V25H5zM6,24H7V25H6zM8,24H9V25H8zM10,24H11V25H10zM11,24H12V25H11zM14,24H15V25H14zM21,24H22V25H21zM22,24H23V25H22zM23,24H24V25H23zM25,24H26V25H25zM26,24H27V25H26zM2,25H3V26H2zM8,25H9V26H8zM12,25H13V26H12zM13,25H14V26H13zM14,25H15V26H14zM16,25H17V26H16zM18,25H19V26H18zM19,25H20V26H19zM21,25H22V26H21zM22,25H23V26H22zM2,26H3V27H2zM3,26H4V27H3zM4,26H5V27H4zM5,26H6V27H5zM6,26H7V27H6zM7,26H8V27H7zM8,26H9V27H8zM10,26H11V27H10zM11,26H12V27H11zM14,26H15V27H14zM15,26H16V27H15zM16,26H17V27H16zM18,26H19V27H18zM19,26H20V27H19zM20,26H21V27H20zM23,26H24V27H23zM26,26H27V27H26z" id="qr-path" fill="#000000" fill-opacity="1" fill-rule="nonzero" stroke="none"/></svg><p>Güncel sürüm için okutun: doctoremin.com</p></div>
     <p class="print-warning">Bu çıktı, oluşturulduğu günün kopyasıdır. Kullanmadan önce kartın güncel sürümünü doctoremin.com adresinden kontrol edin.</p>
-    <footer class="disclaimer-box">
+    <footer class="disclaimer-box" data-nosnippet>
       <strong>Yasal Uyarı &amp; Sorumluluk Reddi:</strong><br>
          Bu sitede yer alan protokoller, dozlar ve klinik algoritmalar yalnızca hekimler ve sağlık çalışanları için mesleki hafıza desteği amacıyla derlenmiştir. Hekim-hasta ilişkisi doğurmaz; resmi tanı/tedavi kılavuzu, mevzuat veya protokol niteliği taşımaz. Sitede yer verilen ticari isimler (müstahzarlar) yalnızca acil pratik hatırlatmayı kolaylaştırmak amacıyla emsal olarak paylaşılmış olup hiçbir ilaç firmasıyla reklam, sponsorluk veya maddi çıkar bağı bulunmamaktadır; bağlayıcı olan her zaman etken maddedir. Her ilaç önce etken maddeyle yazılır; parantez içindeki ticari isimler yalnızca örnektir, aynı etken maddeyi içeren muadiller de kullanılabilir. 'SGK ödemez', 'reçetesiz alınır' gibi geri ödeme ifadeleri SUT değişikliklerine bağlıdır. Tıbbi kararlar, dozaj, endikasyon, kontrendikasyon ve nihai uygulama sorumluluğu bütünüyle hastayı bizzat takip ve muayene eden hekimin mesleki takdirindedir. İçerik yazarın bilgi ve deneyimine ve belirtilen kaynaklara dayanır; hata içerebilir ve her zaman güncel olmayabilir. Kılavuz tablo ve algoritmaları birebir kopyalanmaz; kaynak gösterilerek özetlenir. Doz, endikasyon ve kontrendikasyonlar uygulamadan önce güncel kılavuz, ürün bilgisi (KÜB) ve kurum protokolüyle doğrulanmalıdır. Klinik karar ve uygulama sorumluluğu hastayı değerlendiren hekime aittir. Hata bildirimi: dalseckinemin@gmail.com.
     </footer>
@@ -180,7 +134,7 @@
     </div>
   </section>
   <section class="print-card" id="kart-anafilaksi">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/anafilaksi">doctoremin.com/anafilaksi</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/anafilaksi">doctoremin.com/anafilaksi</a> · Son düzenleme: 12.12.2026</p>
     <div id="anafilaksi" class="card">
       <div class="card-head">
         <div>
@@ -200,7 +154,7 @@
         </p>
         <ol>
           <li>
-<strong>Erişkin dozu: 0.5 mg IM. Dozu mL ile değil mg ile hesapla, ampul etiketini oku. Pediatrik doz: 0.01 mg/kg IM (en fazla 0.3 mg; ≥ 12 yaşta 0.5 mg).</strong><br>
+<strong>Erişkin dozu: 0.5 mg IM. Türkiye'de 1 mL ampul 0.25/0.5/1 mg içerir; dozu mg ile hesapla, etiketi oku. Pediatrik doz: 0.01 mg/kg IM (en fazla 0.3 mg; ≥ 12 yaşta 0.5 mg).</strong><br>
             <em>Uygulama Yeri:</em> Uyluk anterolateral orta 1/3 (Vastus lateralis) kası içine dik açıyla.
           </li>
 <li><strong>Tekrarlama Kuralı:</strong> Klinik yanıt yoksa <strong>5 dakika sonra 2. doz IM adrenalin</strong> uygulanır. <u>İki doz IM adrenalin ve sıvıya rağmen düzelme yoksa refrakter anafilaksidir: uzman desteğiyle düşük doz IV adrenalin infüzyonu başlatılır. İnfüzyon başlayana kadar IM adrenalin 5 dakikada bir tekrarlanmaya DEVAM EDER.</u></li>
@@ -212,7 +166,7 @@
             <strong>Pozisyon:</strong> Hipotansif hastayı sırtüstü yatır, bacaklarını kaldır (pasif bacak kaldırma). Solunum sıkıntısı veya stridor varsa oturur pozisyon; gebede sol yan yatış.
           </li>
           <li>
-            <strong>Oksijen:</strong> Rezervuarlı geri solumasız maske ile yüksek akım O₂ (10-15 L/dk). Stridor veya larinks ödeminde IM adrenaline EK olarak nebül adrenalin. IM adrenalinin yerine geçmez. DİKKAT: Türkiye'de 1 mL'lik ampuller 0.25 mg, 0.5 mg ve 1 mg içerir; dozu mL ile değil mg ile hesapla, ampul etiketini oku.
+            <strong>Oksijen:</strong> Rezervuarlı geri solumasız maske ile yüksek akım O₂ (10-15 L/dk). Stridor veya larinks ödeminde IM adrenaline EK olarak nebül adrenalin. IM adrenalinin yerine geçmez.
           </li>
           <li>
             <strong>Agresif Sıvı (Hipotansiyon / Şokta):</strong>
@@ -270,11 +224,12 @@
           <li>Anafilaksi geçiren her hastaya taburculukta 2 adet adrenalin oto-enjektörü (Türkiye'de Penepin 0.15/0.3 mg) reçete edilir, kullanımı uygulamalı gösterilir ve kayda geçer. Alerji / İmmünoloji poliklinik kontrolü önerilir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> EAACI Anafilaksi Kılavuzu 2021; Resuscitation Council UK 2021</p>
     </div>
     <!-- 1. NABIZLI VT KARTI -->
   </section>
   <section class="print-card" id="kart-kardiyak-arrest-cpr">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/kardiyak-arrest-cpr">doctoremin.com/kardiyak-arrest-cpr</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/kardiyak-arrest-cpr">doctoremin.com/kardiyak-arrest-cpr</a> · Son düzenleme: 12.12.2026</p>
     <div id="cpr" class="card">
       <div class="card-head">
         <div>
@@ -291,7 +246,7 @@
         <div class="subhead" style="color: var(--red-text);">1. Temel Döngü (30:2 & Kesintisiz Kompresyon):</div>
         <ol>
           <li><strong>Göğüs Kompresyonu:</strong> Hız: 100-120/dk, derinlik: 5-6 cm. Göğsün tam geri gevşemesine izin ver. Her 2 dakikada bir basıcıyı değiştir.</li>
-          <li><strong>Solunum:</strong> İleri havayolu yoksa 30 kompresyon : 2 solunum. İleri havayolu (entübe) takıldıysa göğüs basısını hiç durdurmadan 6 saniyede 1 soluk (10 soluk/dk).</li>
+          <li><strong>Solunum:</strong> İleri havayolu yoksa 30 kompresyon : 2 solunum. Çocukta iki kurtarıcıyla 15:2, derinlik göğüs çapının 1/3'ü. İleri havayolu (entübe) takıldıysa göğüs basısını hiç durdurmadan 6 saniyede 1 soluk (10 soluk/dk).</li>
         </ol>
 
         <div class="subhead" style="color: #1e3a8a; margin-top: 12px;">2. ŞOKLANABİLİR RİTİM (VF / NABIZSIZ VT):</div>
@@ -311,13 +266,13 @@
           </li>
                     <li>
             <strong>5. ŞOK & İKİNCİ DOZ:</strong> VF devam ediyorsa 5. şok sonrası <strong>Amiodaron 150 mg IV puşe</strong> yapılır (Lidokain seçildiyse yarım doz: 50 mg).
-            <br><strong>Çocukta:</strong> Amiodaron 5 mg/kg IV/İO (en fazla 300 mg) 3. şoktan sonra, gerekirse 5. şoktan sonra tekrar; alternatif lidokain 1 mg/kg. İki kurtarıcıyla bası:solunum oranı 15:2; bası derinliği göğüs ön-arka çapının en az 1/3'ü.
+            <br><strong>Çocukta:</strong> Amiodaron 5 mg/kg IV/İO (en fazla 300 mg) 3. şoktan sonra, gerekirse 5. şoktan sonra tekrar; alternatif lidokain 1 mg/kg.
           </li>
         </ol>
 
         <div class="subhead" style="color: #374151; margin-top: 12px;">3. ŞOKLANAMAZ RİTİM (ASİSTOLİ / PEA):</div>
         <ul style="font-size: 0.85rem;">
-          <li><strong>ŞOK KESİNLİKLE YOKTUR!</strong></li>
+          <li><strong>Asistoli/PEA'da şok verilmez.</strong></li>
           <li>Damar yolu açılır açılmaz <strong>hemen Adrenalin 1 mg IV</strong> yapılır. DİKKAT: Türkiye'de 1 mL'lik ampuller 0.25 mg, 0.5 mg ve 1 mg içerir; dozu mL ile değil mg ile hesapla, ampul etiketini oku.</li>
           <li>2 dakikalık CPR periyotlarıyla devam edilir; her 3-5 dakikada bir 1 mg Adrenalin IV tekrarlanır.</li>
         </ul>
@@ -357,15 +312,16 @@
 
         <p style="margin-top: 10px;"><strong>ROSC (Spontan Dolaşımın Geri Dönüşü):</strong></p>
         <ul>
-          <li>Nabız ve spontan ritim döndüğünde kompresyonu durdur; hedef SpO₂: %94-98, hedef Sistolik KB &gt; 100 mmHg tutulmalıdır.</li>
+          <li>Nabız ve spontan ritim döndüğünde kompresyonu durdur; hedef SpO₂: %94-98, hedef Sistolik KB &gt; 100 ve OAB ≥ 65 mmHg tutulmalıdır.</li>
           <li>Derhal 12 derivasyonlu EKG çek (STEMI var mı?), 112 KKM ile acil <strong>Yoğun Bakım ve Primer PKI (Anjiyo)</strong> nakli sağla.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> AHA 2025 KPR ve ACK Kılavuzu; ERC 2025</p>
     </div>
     <!-- SUPRAVENTRİKÜLER TAŞİKARDİ (SVT) KARTI -->
   </section>
   <section class="print-card" id="kart-noradrenalin-infuzyonu">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/noradrenalin-infuzyonu">doctoremin.com/noradrenalin-infuzyonu</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/noradrenalin-infuzyonu">doctoremin.com/noradrenalin-infuzyonu</a> · Son düzenleme: 12.12.2026</p>
     <div id="noradrenalin-protokolu" class="card">
       <div class="card-head">
         <div>
@@ -393,16 +349,17 @@
       <div class="box-degilsen">
         <h2>EMİN DEĞİLSEN</h2>
         <ul>
-          <li><strong>Boş Kalbe Vazopressör Verme:</strong> İntravasküler volüm dolmadan noradrenalin başlanırsa organ perfüzyonunu bozar ve laktat artışını hızlandırır; önce sıvı yüklemesi tamamlanmalıdır.</li>
-          <li><strong>Ekstravazasyon / Doku Nekrozu:</strong> Periferik ince venden kaçarsa ekstremitede iskemi ve nekroz yapar. İlaç kaçarsa bölgeye <em>Fentolamin</em> veya sıcak uygulama düşünülür; santral venöz kateter tercih edilmelidir.</li>
+          <li><strong>Boş Kalbe Vazopressör Verme:</strong> İntravasküler volüm dolmadan noradrenalin başlanırsa organ perfüzyonunu bozar ve laktat artışını hızlandırır; önce sıvı bolusu verilir; hipotansiyon sürerse noradrenalin geciktirilmez.</li>
+          <li><strong>Ekstravazasyon / Doku Nekrozu:</strong> Periferik ince venden kaçarsa ekstremitede iskemi ve nekroz yapar. Santral yol beklenmez; proksimal geniş venden başla, giriş yerini saatlik kontrol et. Kaçarsa: infüzyonu durdur, aspire et, kanülü çek, elevasyon, sıcak uygulama.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> Surviving Sepsis Campaign 2026</p>
     </div>
 
  <!-- 4. AKUT PULMONER EMBOLİ (PTE) PROTOKOLÜ (REVİZE) -->
   </section>
   <section class="print-card" id="kart-akut-akciger-odemi">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/akut-akciger-odemi">doctoremin.com/akut-akciger-odemi</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/akut-akciger-odemi">doctoremin.com/akut-akciger-odemi</a> · Son düzenleme: 12.12.2026</p>
     <div id="akut-akciger-odemi" class="card">
       <div class="card-head">
         <div>
@@ -433,12 +390,13 @@
           <li><strong>KÖTÜLEŞİRSE: 112 KKM & Koroner Yoğun Bakım:</strong> Akut akciğer ödemi primer medikal tedavi sonrası gecikmeksizin Koroner YBÜ olan 3. Basamak merkeze Kırmızı Kod ile sevk edilir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> ESC 2021 Kalp Yetersizliği Kılavuzu (2023 güncellemesi)</p>
     </div>
 
    <!-- 3. AKUT BAŞ AĞRISI & MİGREN KARTI -->
   </section>
   <section class="print-card" id="kart-pulmoner-emboli">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/pulmoner-emboli">doctoremin.com/pulmoner-emboli</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/pulmoner-emboli">doctoremin.com/pulmoner-emboli</a> · Son düzenleme: 12.12.2026</p>
     <div id="pulmoner-emboli" class="card">
       <div class="card-head">
         <div>
@@ -476,17 +434,18 @@
       <div class="box-degilsen">
         <h2>EMİN DEĞİLSEN</h2>
         <ul>
-          <li><strong>Tanıda Altın Standart:</strong> Hemodinamik stabil hastada kesin tanı <strong>Kontrastlı Toraks BT Anjiyo (PTE Protokolü)</strong> ile konur. Şoktaki hastada sedyede EKO ile sağ kalp genişlemesi aranır.</li>
-          <li><strong>Trombolitik Kanama Riskleri:</strong> tPA öncesi son 6 ayda geçirilmiş hemorajik inme, aktif GİS kanaması, büyük kafa travması/cerrahisi sorgulanmalıdır.</li>
+          <li><strong>Tanıda Altın Standart:</strong> Hemodinamik stabil hastada kesin tanı <strong>Kontrastlı Toraks BT Anjiyo (PTE Protokolü)</strong> ile konur. Düşük olasılıkta önce D-dimer (50 yaş üstü eşik: yaş×10). Şoktaki hastada sedyede EKO ile sağ kalp genişlemesi aranır.</li>
+          <li><strong>Trombolitik mutlak kontrendikasyonları:</strong> Herhangi bir zamanda geçirilmiş hemorajik inme veya nedeni bilinmeyen inme; son 6 ayda iskemik inme; santral sinir sistemi tümörü; son 3 haftada büyük travma, cerrahi veya kafa travması; kanama diyatezi; aktif kanama. Arrest ve masif PTE'de risk-yarar bireysel değerlendirilir ve kayda geçer.</li>
           <li><strong>KÖTÜLEŞİRSE: 112 KKM & Koroner YBÜ / KVC:</strong> Masif emboli ve yüksek riskli olgular trombolitik ve anjiyografik embolektomi imkanı olan 3. Basamak merkeze acil Kırmızı Kod ile sevk edilir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> ESC 2019 Akut PE Kılavuzu; AHA/ACC 2026 Akut PE Kılavuzu</p>
     </div>
 
 <!-- 3. AKUT BATIN, PERİTONİT & MEZENTER İSKEMİ (REVİZE) -->
   </section>
   <section class="print-card" id="kart-angina-pektoris">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/angina-pektoris">doctoremin.com/angina-pektoris</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/angina-pektoris">doctoremin.com/angina-pektoris</a> · Son düzenleme: 12.12.2026</p>
     <div id="angina-pektoris" class="card">
       <div class="card-head">
         <div>
@@ -511,16 +470,17 @@
         <h2>EMİN DEĞİLSEN</h2>
         <ul>
           <li><strong>Sildenafil / Tadalafil (Viagra/Cialis):</strong> Son 24-48 saat içinde PDE-5 inhibitörü kullanan hastada İSORDİL/NİTRAT KESİNLİKLE YASAKTIR! Refrakter hipotansiyon ve kardiyak arreste yol açar.</li>
-          <li><strong>Sağ Ventrikül MI:</strong> İnferior MI bulgusu (D2, D3, aVF ST elevasyonu) varsa V3R-V4R bakılmadan nitrat verilmez; sağ ventrikül enfarktında nitrat tansiyonu sıfırlar.</li>
+          <li><strong>Sağ Ventrikül MI:</strong> İnferior MI bulgusu (D2, D3, aVF ST elevasyonu) varsa V3R-V4R bakılmadan nitrat verilmez; sağ ventrikül enfarktında nitrat ağır hipotansiyon yapabilir.</li>
           <li><strong>Anstabl Angina Alarmı:</strong> İstirahatte gelen, &gt; 20 dk süren veya kreşendo özellik gösteren ağrılar AKS kabul edilip Kardiyolojiye sevk edilir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> ESC 2023 Akut Koroner Sendromlar Kılavuzu; ESC 2024 Kronik Koroner Sendromlar Kılavuzu</p>
     </div>
 
     <!-- 2. AKUT AKCİĞER ÖDEMİ KARTI (KIRMIZI ALAN) -->
   </section>
   <section class="print-card" id="kart-aort-diseksiyonu">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/aort-diseksiyonu">doctoremin.com/aort-diseksiyonu</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/aort-diseksiyonu">doctoremin.com/aort-diseksiyonu</a> · Son düzenleme: 12.12.2026</p>
     <div id="aort" class="card">
       <div class="card-head">
         <div>
@@ -534,7 +494,7 @@
       <div class="box-emin">
         <h2>EMİN'SEN</h2>
         <p style="font-size: 0.85rem; color: #991b1b; font-weight: 700; margin-bottom: 8px;">
-          ⚠️ ALTIN KURAL: Önce Nabız &lt; 60/dk, ardından Sistolik KB 100-120 mmHg! (Önce beta-bloker vermeden tek başına saf damar genişletici verme; refleks taşikardi yırtığı hızla ilerletir!). u hedefler hipertansif/normotansif hasta içindir. Hipotansiyon veya şok varsa (tamponad, rüptür, ağır aort yetersizliği) beta-bloker ve vazodilatör VERİLMEZ; sıvı/kan desteğiyle doğrudan KVC'ye sevk edilir. Beta-bloker kontrendikeyse (astım, ileri AV blok) nabız kontrolü için diltiazem veya verapamil kullanılır. IV metoprolol toplamı 15 mg'ı geçmez.
+          ⚠️ ALTIN KURAL: Önce Nabız &lt; 60/dk, ardından Sistolik KB 100-120 mmHg! (Önce beta-bloker vermeden tek başına saf damar genişletici verme; refleks taşikardi yırtığı hızla ilerletir!). Bu hedefler hipertansif/normotansif hasta içindir. Hipotansiyon veya şok varsa (tamponad, rüptür, ağır aort yetersizliği) beta-bloker ve vazodilatör VERİLMEZ; sıvı/kan desteğiyle doğrudan KVC'ye sevk edilir. Beta-bloker kontrendikeyse (astım, ileri AV blok) nabız kontrolü için diltiazem veya verapamil kullanılır. IV metoprolol toplamı 15 mg'ı geçmez.
         </p>
 
         <div class="subhead" style="color: var(--red-text);">1. Basamak: Hız Kırma (Beta Bloker - İLK İLAÇ):</div>
@@ -590,11 +550,12 @@
           <li>Nakil boyunca sistolik KB 100-120 mmHg ve nabız 55-60/dk tutulacak şekilde infüzyonlara devam edilmelidir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> ESC 2024 Periferik Arter ve Aort Hastalıkları Kılavuzu</p>
     </div>
     <!-- ASTIM & KOAH ATAK KARTI -->
   </section>
   <section class="print-card" id="kart-atriyal-fibrilasyon">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/atriyal-fibrilasyon">doctoremin.com/atriyal-fibrilasyon</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/atriyal-fibrilasyon">doctoremin.com/atriyal-fibrilasyon</a> · Son düzenleme: 12.12.2026</p>
     <div id="af" class="card">
       <div class="card-head">
         <div>
@@ -635,10 +596,10 @@
           </li>
         </ol>
 
-        <div class="subhead" style="color: #854d0e; margin-top: 12px;">⚠️ KIRMIZI ÇİZGİLER (ÖLÜMCÜL TUZAKLAR):</div>
+        <div class="subhead" style="color: #854d0e; margin-top: 12px;">⚠️ KIRMIZI ÇİZGİLER:</div>
         <ul style="color: #854d0e; font-size: 0.85rem;">
           <li><strong>Diltizem + Beloc'u Ardışık Yapma:</strong> Diltizem yaptın diye hız düşmediğinde peşine hemen IV Beloc yapma! AV tam blok, derin bradikardi ve asistoliye (arrest) sokabilirsin.</li>
-          <li><strong>Adenozin AF İlacı Değildir:</strong> AF'yi sonlandırmaz; gizli iletim yolu (WPW) varsa elektriği aksesuar yola kaçırıp ritmi anında VF'ye (ventriküler fibrilasyon) sokabilir. Pre-eksitasyonlu AF (WPW): Düzensiz, çok hızlı (> 200-250/dk) ve QRS genişliği atımdan atıma değişen taşikardide diltiazem, verapamil, beta-bloker, digoksin, adenozin ve IV amiodaron VERİLMEZ. Anstabilse senkronize kardiyoversiyon; stabilse kardiyolojiyle elektif kardiyoversiyon veya prokainamid/ibutilid.</li>
+          <li><strong>Adenozin AF İlacı Değildir:</strong> AF'yi sonlandırmaz; gizli iletim yolu (WPW) varsa elektriği aksesuar yola kaçırıp ritmi anında VF'ye (ventriküler fibrilasyon) sokabilir. Pre-eksitasyonlu AF (WPW): Düzensiz, çok hızlı (> 200-250/dk) ve QRS genişliği atımdan atıma değişen taşikardide diltiazem, verapamil, beta-bloker, digoksin, adenozin ve IV amiodaron VERİLMEZ. Anstabilse senkronize kardiyoversiyon; stabilse de kardiyoversiyonu düşün, kardiyolojiye danış.</li>
         </ul>
       </div>
 
@@ -650,7 +611,7 @@
           <li>Ateş / sepsis, ağır dehidratasyon, hipertiroidi (tiroid fırtınası), pulmoner emboli veya alkol alımı ("holiday heart") AF'yi tetiklemiş olabilir; alttaki primer nedeni atlama.</li>
         </ul>
 
-        <p style="margin-top: 8px;"><strong>2. 48 Saat Kuralı & Emboli Tuzağı (Çok Önemli):</strong></p>
+        <p style="margin-top: 8px;"><strong>2. 24-48 Saat Kuralı & Emboli Tuzağı (Çok Önemli):</strong></p>
         <ul>
           <li>Stabil hastada başlangıcı > 24 saat (ESC 2024; ACC/AHA 2023'te > 48 saat) veya belirsiz olan AF'yi, en az 3 hafta etkin antikoagülasyon ya da TEE ile trombüs dışlanmadan ilaçla veya şokla sinüse döndürmeye ÇALIŞMA! Amiodaron da ritmi döndürebilir; aynı risk geçerlidir. Anstabil hastada süreye bakılmaksızın senkronize kardiyoversiyon yapılır, antikoagülasyon en kısa sürede başlanır.</li>
           <li>Kulakçıkta trombüs oluşmuş olabilir; ritim aniden sinüse dönerse pıhtıyı beyne atıp hastada <strong>inme (felç)</strong> yapabilirsin. Hedef sadece ventrikül hızını kırmaktır (Hedef istirahatte nabız &lt; 110/dk).</li>
@@ -662,11 +623,12 @@
           <li>Hız kırılamıyorsa, hipotansiyon derinleşiyorsa veya göğüs ağrısı/troponin yüksekliği varsa 112 KKM üzerinden acil sevk planlanır.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> ESC 2024 AF Kılavuzu; ACC/AHA 2023 AF Kılavuzu</p>
     </div>
     <!-- ANAFİLAKSİ KARTI -->
   </section>
   <section class="print-card" id="kart-hipertansif-kriz">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/hipertansif-kriz">doctoremin.com/hipertansif-kriz</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/hipertansif-kriz">doctoremin.com/hipertansif-kriz</a> · Son düzenleme: 12.12.2026</p>
     <div id="hipertansif-kriz" class="card">
       <div class="card-head">
         <div>
@@ -686,7 +648,7 @@
             <strong>Organ Hasarı Bulguları:</strong> Akut Akciğer Ödemi (nefes darlığı, raller), Akut Koroner Sendrom (göğüs ağrısı), Aort Diseksiyonu (yırtılır tarzda sırt ağrısı), Akut SVO veya Ensefalopati.
           </li>
           <li>
-            <strong>Hedef Düşüş Hızı:</strong> İlk 1 saatte Ortalama Arteriyel Basınç (OAB) <strong>en fazla %20 - %25 düşürülür</strong>. Sonraki 2-6 saatte hedef: ~160/100 mmHg'dir. <em>(Hızlı düşüş beyni ve kalbi kansız bırakır!).</em>
+            <strong>Hedef Düşüş Hızı:</strong> İlk 1 saatte Ortalama Arteriyel Basınç (OAB) <strong>en fazla %20 - %25 düşürülür</strong>. Sonraki 2-6 saatte hedef: ~160/100 mmHg'dir. İstisna: aort diseksiyonunda ilk 20 dk'da sistolik < 120. <em>(Hızlı düşüş beyni ve kalbi kansız bırakır!).</em>
           </li>
           <li>
             <strong>Nitrogliserin (Perlinganit 10 mg / 10 ml ampul) İnfüzyonu:</strong><br>
@@ -713,11 +675,11 @@
           </li>
         </ol>
 
-        <div class="subhead" style="color: #854d0e; margin-top: 12px;">⚠️ KIRMIZI ÇİZGİLER (ÖLÜMCÜL HATALAR):</div>
+        <div class="subhead" style="color: #854d0e; margin-top: 12px;">⚠️ KIRMIZI ÇİZGİLER:</div>
         <ul style="color: #854d0e; font-size: 0.85rem;">
           <li><strong>Nidilat (Nifedipin) Kapsülü Isırtma / Patlatma:</strong> Sublingual nifedipin ani kardiyak kollaps, ölümcül iskemik inme ve miyokard enfarktüsü tetikler; kesinlikle YASAKTIR!</li>
           <li><strong>Organ Hasarı Olmayana Rutin Lasix Yapma:</strong> Dehidrate yaşlı hastada prerenal azotemi ve elektrolit çöküşü yapar.</li>
-          <li><strong>İskemik İnmede Erken Tansiyon Düşürme:</strong> Trombolitik (tPA) verilmeyecekse tansiyon &gt; 220/120 mmHg olmadığı sürece İLK 24 SAATTE TANSİYONA DOKUNULMAZ! (Penumbrayı kurtarmak için yüksek perfüzyon şarttır).</li>
+          <li><strong>İskemik İnmede Erken Tansiyon Düşürme:</strong> Trombolitik (tPA) verilmeyecekse tansiyon &gt; 220/120 mmHg olmadığı sürece İLK 24 SAATTE TANSİYONA DOKUNULMAZ! (Penumbrayı kurtarmak için yüksek perfüzyon şarttır). tPA adayında hedef < 185/110 mmHg.</li>
         </ul>
       </div>
 
@@ -738,11 +700,12 @@
           <li>Perlinganit infüzyonu ihtiyacı olan Akut Koroner Sendrom, Akciğer Ödemi veya Aort Diseksiyonu tabloları; sürekli monitörizasyon ve arteriyel kan basıncı takibi için 112 KKM üzerinden <strong>3. Basamak Yoğun Bakım (KVC / Koroner YBÜ)</strong> merkezine sevk edilir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> ESC 2024 Hipertansiyon Kılavuzu; AHA/ASA 2026 Akut İskemik İnme Kılavuzu</p>
     </div>
     <!-- 1. HEMOROİD PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-miyokard-enfarktusu">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/miyokard-enfarktusu">doctoremin.com/miyokard-enfarktusu</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/miyokard-enfarktusu">doctoremin.com/miyokard-enfarktusu</a> · Son düzenleme: 12.12.2026</p>
     <div id="mi" class="card">
       <div class="card-head">
         <div>
@@ -765,7 +728,7 @@
         <ol start="3">
           <li><strong>P2Y12 İnhibitörü:</strong> Kardiyoloji ile görüşerek <strong>Klopidogrel (Plavix) 600 mg</strong> yuttur <em>VEYA</em> <strong>Tikagrelor (Brilinta) 180 mg</strong> yuttur.</li>
           <li><strong>Antikoagülan (kardiyolog onayıyla):</strong>UFH 70-100 Ü/kg IV bolus VEYA enoksaparin 0.5 mg/kg IV bolus. Fibrinolitik verilecekse veya böbrek yetmezliği varsa doz ve P2Y12 seçimi kardiyologla belirlenir.</li>
-          <li><strong>Nitrat tb (İsordil 5 mg dilaltı):</strong> Sistolik TA > 100 mmHg ise 1 tablet; ağrı sürerse 5 dakika arayla en fazla 3 tablet, sonra IV nitrogliserin. <br><strong style="color:red;">Nitrat Verme: son 24 saatte sildenafil kullanımı, sağ ventrikül enfarktı (inferior MI'da önce V4R çek), ağır aort darlığı, nabız < 50/dk. Nitrat semptom içindir, mortaliteyi azaltmaz.</strong></li>
+          <li><strong>Nitrat tb (İsordil 5 mg dilaltı):</strong> Sistolik TA > 100 mmHg ise 1 tablet; ağrı sürerse 5 dakika arayla en fazla 3 tablet, sonra IV nitrogliserin. <br><strong style="color:red;">Nitrat Verme: son 24 saatte sildenafil / 48 saatte tadalafil kullanımı, sağ ventrikül enfarktı (inferior MI'da önce V4R çek), ağır aort darlığı, nabız < 50/dk. Nitrat semptom içindir, mortaliteyi azaltmaz.</strong></li>
           <li><strong>Nitrogliserin infüzyon:</strong> 100 cc SF + 10 mg nitrogliserin, 6 cc/saat başla.</li>
         </ol>
       </div>
@@ -776,7 +739,7 @@
         <p><strong>1. Klinik Şüphe & EKG:</strong></p>
         <ul>
           <li><strong>Tipik Ağrı:</strong> Göğüste baskı, fil oturmuş hissi, sırta/çeneye yayılım, soğuk terleme.</li>
-          <li><strong>Derivasyonlar:</strong> İnferior (II, III, aVF) | Lateral (I, aVL, V5, V6) | Septal (V1, V2) | Anterior (V3, V4) | Posterior (V7-V9; V1-V3'te ST çökmesi varsa) | Sağ ventrikül (V4R; inferior MI'da). Atipik başvuru: Kadın, yaşlı ve diyabetikte ağrı olmadan nefes darlığı, halsizlik, epigastrik yanma veya senkop görülebilir; ilk EKG normalse seri EKG ve troponin istenir.</li>
+          <li><strong>Derivasyonlar:</strong> İnferior (II, III, aVF) | Lateral (I, aVL, V5, V6) | Septal (V1, V2) | Anterior (V3, V4) | Posterior (V7-V9; V1-V3'te ST çökmesi varsa) | Sağ ventrikül (V4R; inferior MI'da). Yeni sol dal bloğu, de Winter ve posterior MI STEMI eşdeğeridir. Atipik başvuru: Kadın, yaşlı ve diyabetikte ağrı olmadan nefes darlığı, halsizlik, epigastrik yanma veya senkop görülebilir; ilk EKG normalse seri EKG ve troponin istenir.</li>
         </ul>
 
         <p style="margin-top: 8px;"><strong>2. EKG Uyumsuz & Troponin Negatifse:</strong></p>
@@ -790,11 +753,12 @@
           <li>İlk EKG başvurudan en geç 10 dakika içinde çekilir. STEMI'de ilaçlar verilip 112 KKM üzerinden PKİ merkezine sevk başlatılır. Tanıdan itibaren 120 dakika içinde PKİ yapılamayacaksa, fibrinolitik tedavi kardiyologla hemen değerlendirilir. 3, 4, 5 ve 6. maddeler için kardiyolog onayı alınır; görüşülen hekimin adı, saat ve öneri dosyaya yazılır.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> ESC 2023 Akut Koroner Sendromlar Kılavuzu</p>
     </div>
 <!-- ATRIAL FIBRILASYON (AF) KARTI -->
   </section>
   <section class="print-card" id="kart-bradikardi-av-blok">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/bradikardi-av-blok">doctoremin.com/bradikardi-av-blok</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/bradikardi-av-blok">doctoremin.com/bradikardi-av-blok</a> · Son düzenleme: 12.12.2026</p>
     <div id="bradikardi-protokolu" class="card">
       <div class="card-head">
         <div>
@@ -844,12 +808,13 @@
         <p><strong>1. Geri Döndürülebilir Nedenler:</strong> Hiperkalemi (Geniş QRS/sivri T varlığında Kalsiyum Glukonat ver!), Beta-bloker veya KKB intoksikasyonu, Akut İnferior MI.</p>
         <p style="margin-top: 8px;"><strong>2. KÖTÜLEŞİRSE: 112 KKM & Anjiyo/Kardiyoloji:</strong> Pacing veya inotrop desteği eşliğinde kalıcı kalp pili için 112 KKM ile sevk edilir.</p>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> AHA 2025 KPR ve ACK Kılavuzu; ESC 2021 Kardiyak Pacing Kılavuzu</p>
     </div>
 
     <!-- AORT DİSEKSİYONU KARTI -->
   </section>
   <section class="print-card" id="kart-supraventrikuler-tasikardi">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/supraventrikuler-tasikardi">doctoremin.com/supraventrikuler-tasikardi</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/supraventrikuler-tasikardi">doctoremin.com/supraventrikuler-tasikardi</a> · Son düzenleme: 12.12.2026</p>
     <div id="svt" class="card">
       <div class="card-head">
         <div>
@@ -899,7 +864,7 @@
           </li>
         </ol>
 
-        <div class="subhead" style="color: #854d0e; margin-top: 12px;">⚠️ KIRMIZI ÇİZGİLER (HAYATİ UYARI):</div>
+        <div class="subhead" style="color: #854d0e; margin-top: 12px;">⚠️ KIRMIZI ÇİZGİLER:</div>
         <ul style="color: #854d0e; font-size: 0.85rem;">
           <li><strong>Yavaş Puşe Etme:</strong> Adenozin kanda saniyeler içinde parçalanır; yavaş verilirse kalbe ulaşmadan etkisiz kalır.</li>
           <li><strong>2. ve 3. Derece Blok:</strong> Yüksek dereceli AV bloklarda ve hasta sinüs sendromunda KONTRENDİKEDİR.</li>
@@ -922,14 +887,15 @@
         <p style="margin-top: 8px;"><strong>3. KÖTÜLEŞİRSE: 112 KKM & Kardiyoloji Sevki:</strong></p>
         <ul>
           <li>Tekrarlayan adenozin ve kalsiyum blokörüne rağmen hız kırılamıyorsa veya hipotansiyon derinleşirse anstabil kabul edilip senkronize kardiyoversiyon yapılır.</li>
-          <li>Ritim dönse dahi sık tekrarlayan SVT atakları olan olgular elektrofizyolojik çalışma (EPS / Ablasyon) değerlendirmesi için <strong>Kardiyoloji Polikliniği</strong>ne yönlendirilmeli; hemodinamisi sınırda olanlar 112 KKM ile sevk edilmelidir.</li>
+          <li>Ritim dönse dahi sık tekrarlayan SVT atakları olan olgular elektrofizyolojik çalışma (EPS / Ablasyon) değerlendirmesi için <strong>Kardiyoloji Polikliniğine</strong> yönlendirilmeli; hemodinamisi sınırda olanlar 112 KKM ile sevk edilmelidir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> ESC 2019 SVT Kılavuzu; AHA 2025 KPR ve ACK Kılavuzu</p>
     </div>
       <!-- 1. SEMPTOMATİK BRADİKARDİ KARTI -->
   </section>
   <section class="print-card" id="kart-ventrikuler-tasikardi">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/ventrikuler-tasikardi">doctoremin.com/ventrikuler-tasikardi</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/ventrikuler-tasikardi">doctoremin.com/ventrikuler-tasikardi</a> · Son düzenleme: 12.12.2026</p>
     <div id="vt" class="card">
       <div class="card-head">
         <div>
@@ -970,7 +936,7 @@
           </li>
         </ol>
 
-        <div class="subhead" style="color: #854d0e; margin-top: 12px;">⚠️ KIRMIZI ÇİZGİLER (HAYATİ UYARI):</div>
+        <div class="subhead" style="color: #854d0e; margin-top: 12px;">⚠️ KIRMIZI ÇİZGİLER:</div>
         <ul style="color: #854d0e; font-size: 0.85rem;">
           <li><strong>SYNC Açmayı Unutma:</strong> Sync açılmazsa şok T dalgasına denk gelebilir (R-on-T) ve VF tetiklenebilir. Birçok cihaz her şoktan sonra SYNC'i kapatır; yeni şoktan önce yeniden aç.</li>
           <li><strong>Kalsiyum Blokeri Verme:</strong> Geniş QRS taşikardide aksi kanıtlanana kadar tanı VT'dir; asla Diltizem / Verapamil yapma (ani kardiyak kollapsa sokar).</li>
@@ -990,13 +956,14 @@
           <li>Ritim dönse dahi VT atağı geçiren hasta potansiyel AKS/MI veya malign kardiyomiyopati adayıdır. Monitörize, damar yolu açık ve defibrilatör refakatinde 112 KKM ile doğrudan <strong>Koroner Yoğun Bakım / Anjiyo (PKI)</strong> merkezine sevk edilmelidir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> ESC 2022 Ventriküler Aritmiler Kılavuzu; AHA 2025 KPR ve ACK Kılavuzu</p>
     </div>
 
 
     <!-- 2. KARDIYAK ARREST & CPR KARTI -->
   </section>
   <section class="print-card" id="kart-astim-koah-atak">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/astim-koah-atak">doctoremin.com/astim-koah-atak</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/astim-koah-atak">doctoremin.com/astim-koah-atak</a> · Son düzenleme: 12.12.2026</p>
     <div id="astim-koah" class="card">
       <div class="card-head">
         <div>
@@ -1050,14 +1017,14 @@
             <strong>1. Saatin Sonu &amp; Klinik Değerlendirme (Yanıt Algoritması):</strong><br>
             &bull; <strong>Klinik Rahatladıysa (İyi Yanıt):</strong> İpratropiyum kesilir. <strong>Saatlik Salbutamol (Ventolin nebül)</strong> ile devam edilir; çocuk rahatladıkça aralık 2-4 saate açılarak taburculuk planlanır.<br>
             &bull; <strong>Yanıt Yoksa veya Saatlik Salbutamole Rağmen Kötüleşirse (Dirençli Atak):</strong><br>
-            <strong>IV Magnezyum Sülfat (%15 Ampul):</strong> <strong>50 - 70 mg/kg/doz</strong> (<strong>Maksimum: 1.5 g</strong>). 100 cc SF içinde <strong>20 - 30 dakikada yavaş IV infüzyon</strong> şeklinde verilir. <em>(⚠️ Hızlı puşe hipotansiyon ve bradikardi yapar; hasta monitörde izlenmeli, eş zamanlı Çocuk Sağlığı / Yoğun Bakım sevki planlanmalıdır).</em>
+            <strong>IV Magnezyum Sülfat (%15 Ampul):</strong> <strong>40 - 50 mg/kg/doz</strong> (<strong>Maksimum: 2 g</strong>). 100 cc SF içinde <strong>20 - 30 dakikada yavaş IV infüzyon</strong> şeklinde verilir. <em>(⚠️ Hızlı puşe hipotansiyon ve bradikardi yapar; hasta monitörde izlenmeli, eş zamanlı Çocuk Sağlığı / Yoğun Bakım sevki planlanmalıdır).</em>
           </li>
           <li>
             <strong>Ateş / Ağrı:</strong> Yalnızca <strong>Parasetamol (Parol/Tylol)</strong> tercih edilir.
           </li>
         </ol>
 
-        <div class="subhead" style="color: #854d0e; margin-top: 12px;">⚠️ KIRMIZI ÇİZGİLER (HAYATİ UYARILAR):</div>
+        <div class="subhead" style="color: #854d0e; margin-top: 12px;">⚠️ KIRMIZI ÇİZGİLER:</div>
         <ul style="color: #854d0e; font-size: 0.85rem;">
           <li><strong>NSAİİ dikkat:</strong> Daha önce NSAİİ/aspirin ile atak geçiren hastaya (N-ERD) NSAİİ verilmez. Bu öykü yoksa NSAİİ rutin kontrendike değildir; akut atak sırasında ateş ve ağrıda parasetamol tercih edilir. Çocukta aspirin Reye sendromu riski nedeniyle verilmez.</li>
           <li><strong>Akut Atakta Asist (Asetilsistein) Yapma:</strong> Hava yolunu irrite ederek refleks bronkospazmı derinleştirir.</li>
@@ -1076,7 +1043,7 @@
         <p style="margin-top: 8px;"><strong>2. Enfeksiyon Varlığında Taburculuk Reçetesi:</strong></p>
         <ul>
           <li>Balgam pürülansı/miktarı artmış KOAH atağında: <strong>Amoksisilin-Klavulanat 1000 mg tb 2x1 (5-7 gün)</strong> veya ileri yaş/dirençli olguda <strong>Moksifloksasin 400 mg tb 1x1 (5 gün)</strong>.</li>
-          <li>Taburculukta kısa süreli oral steroid (Prednol 32-40 mg tb sabah tok, 5 gün) + <strong>Pantoprazol 40 mg tb 1x1 (sabah aç)</strong> mutlaka birlikte planlanmalıdır.</li>
+          <li>Taburculukta kısa süreli oral steroid (Prednol 32-40 mg tb sabah tok, 5 gün) planlanır; mide koruması yalnız riskli hastada.</li>
         </ul>
 
         <p style="margin-top: 8px;"><strong>3. KÖTÜLEŞİRSE: 112 KKM & Yoğun Bakım Sevki:</strong></p>
@@ -1084,11 +1051,12 @@
           <li>Tekrarlayan 3 nebül ve steroide rağmen solunum sayısı &gt; 30/dk, paradoksal solunum mevcutsa veya arter kan gazında pH &lt; 7.35, PaCO₂ &gt; 45 mmHg (respiratuar asidoz) gelişirse: Non-invaziv mekanik ventilasyon (NIMV/BiPAP) veya entübasyon kararıyla 112 KKM üzerinden Göğüs Hastalıkları / Yoğun Bakım merkezine sevk sağlanır.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> GINA 2025; GOLD 2026</p>
     </div>
     <!-- PEDİATRİK AKUT GASTROENTERİT (AGE) KARTI -->
   </section>
   <section class="print-card" id="kart-tansiyon-pnomotoraks">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/tansiyon-pnomotoraks">doctoremin.com/tansiyon-pnomotoraks</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/tansiyon-pnomotoraks">doctoremin.com/tansiyon-pnomotoraks</a> · Son düzenleme: 12.12.2026</p>
     <div id="tansiyon-pnomotoraks" class="card">
       <div class="card-head">
         <div>
@@ -1104,7 +1072,7 @@
           <li>
             <strong>İğne Dekompresyon Bölgesi (ATLS Güncel Standart):</strong><br>
             &bull; <strong>1. Tercih (En Güvenli):</strong> Etkilenen tarafta <strong>5. İnterkostal Aralık, Ön-Orta Aksiller Hat Kesişimi</strong> (Meme başı hizası; toraks duvarı daha incedir).<br>
-            &bull; <strong>Alternatif:</strong> 2. İnterkostal Aralık, Midklavikuler Hat (Kaburganın hemen üst kenarından geçerek interkostal damar-sinir paketini koru).
+            &bull; <strong>Alternatif:</strong> 2. İnterkostal Aralık, Midklavikuler Hat (Kaburganın hemen üst kenarından geçerek interkostal damar-sinir paketini koru). Çocukta tercih 2. İKA midklavikuler hattır.
           </li>
           <li><strong>Teknik:</strong> En az 7-8 cm uzunluğunda 14G (Turuncu) veya 16G (Gri) intraket 90 derece dik batırılır. Hissedilen "puflama" sesi ve havanın çıkışı sonrası iğne çekilir, kanül açık bırakılır.</li>
           <li><strong>Kesin Tedavi:</strong> Hemen ardından su altı drenajlı <strong>Tüp Torakostomi (Göğüs Tüpü)</strong> takılır.</li>
@@ -1117,12 +1085,13 @@
           <li><strong>KÖTÜLEŞİRSE: 112 KKM & Göğüs Cerrahisi:</strong> İğne dekompresyon tansiyon pnömotoraksı basit pnömotoraksa çevirir; kesin drenaj için Göğüs Cerrahisine sevk edilir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> ATLS 10. Baskı (2018)</p>
     </div>
 
     <!-- 5. DİSMENORE PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-akut-bakteriyel-menenjit">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/akut-bakteriyel-menenjit">doctoremin.com/akut-bakteriyel-menenjit</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/akut-bakteriyel-menenjit">doctoremin.com/akut-bakteriyel-menenjit</a> · Son düzenleme: 12.12.2026</p>
     <div id="menenjit-protokolu" class="card">
       <div class="card-head">
         <div>
@@ -1141,15 +1110,16 @@
           <li><strong>İzolasyon & Maske:</strong> Meningokok kuşkusu (peteşi/purpura döküntü) varsa cerrahi/N95 maske tak, hastayı izole et!</li>
           <li>
             <strong>Deksametazon (Dekort ampul) [ANTİBİYOTİKTEN HEMEN ÖNCE VEYA EŞ ZAMANLI]:</strong><br>
-            &bull; <em>Erişkin:</em> <strong>10 mg IV puşe</strong>.<br>
-            &bull; <em>Pediatrik:</em> <strong>0.15 mg/kg IV</strong>.<br>
+            &bull; <em>Erişkin:</em> <strong>10 mg IV, 6 saatte bir (4 gün)</strong>.<br>
+            &bull; <em>Pediatrik:</em> <strong>0.15 mg/kg IV, 6 saatte bir (4 gün)</strong>.<br>
             <em>(Bakteri lizisine bağlı sitokin fırtınasını ve kalıcı işitme kaybını/beyin ödemini önler).</em>
           </li>
           <li>
             <strong>Seftriakson (Rocephin / Iesef flakon) [MENENJİT DOZU]:</strong><br>
             &bull; <strong>Erişkin:</strong> <strong>2 g IV infüzyon</strong> (100 cc SF içinde 15-20 dk; 12 saatte bir 2 g).<br>
-            &bull; <strong>Pediatrik:</strong> <strong>100 mg/kg/gün IV</strong> (Maksimum 4 g; menenjitte 50 mg/kg yetersiz kalır!).<br>
-            &bull; <em>&gt; 50 yaş veya İmmünsüpresif:</em> Listeria koruması için <strong>Ampisilin 2 g IV</strong> ekle.
+            &bull; <strong>Pediatrik:</strong> <strong>100 mg/kg/gün IV</strong> (Maksimum 4 g).<br>
+            &bull; <em>&gt; 50 yaş veya İmmünsüpresif:</em> Listeria koruması için <strong>Ampisilin 2 g IV</strong> ekle.<br>
+            &bull; Vankomisin ekle (Türkiye'de seftriaksona dirençli pnömokok nedeniyle): erişkin 15-20 mg/kg, çocuk 15 mg/kg IV; yoksa sevk notuna yaz. Alerji şüphesinde sevk merkezindeki hekime danış.
           </li>
         </ol>
 
@@ -1162,7 +1132,7 @@
         <div class="subhead" style="color: #374151; margin-top: 12px;">3. Sağlık Personeli & Yakın Temaslı Profilaksisi (Tek Doz):</div>
         <ol start="6">
           <li>
-            <strong>İlk Tercih (Erişkin Sağlıkçı):</strong> <strong>Siprofloksasin (Cipro 500 mg tb):</strong> <strong>Tek doz oral 1 tablet (500 mg)</strong>.
+            <strong>İlk Tercih (Erişkin temaslı; sağlıkçıda yalnız maskesiz sekresyon teması):</strong> <strong>Siprofloksasin (Cipro 500 mg tb):</strong> <strong>Tek doz oral 1 tablet (500 mg)</strong>.
           </li>
           <li>
             <strong>Gebelikte Tercih:</strong> <strong>Seftriakson 250 mg IM</strong> tek doz.
@@ -1172,10 +1142,10 @@
           </li>
         </ol>
 
-        <div class="subhead" style="color: #854d0e; margin-top: 12px;">⚠️ KIRMIZI ÇİZGİLER (HAYATİ TUZAKLAR):</div>
+        <div class="subhead" style="color: #854d0e; margin-top: 12px;">⚠️ KIRMIZI ÇİZGİLER:</div>
         <ul style="color: #854d0e; font-size: 0.85rem;">
-          <li><strong>LP veya BT İçin Antibiyotiği Geciktirme:</strong> Lomber ponksiyon veya tomografi için geçen her saat mortaliteyi katlar. Şüphe anında hemen Seftriakson + Dekort başla, tetkikleri sonra yap!</li>
-          <li><strong>Menenjitte Standart Doz Yetmez:</strong> 1 g Seftriakson kan-beyin bariyerini aşamaz; erişkinde tek seferde 2 g, çocukta tam 100 mg/kg verilmelidir.</li>
+          <li><strong>LP veya BT İçin Antibiyotiği Geciktirme:</strong> Lomber ponksiyon veya tomografi için geçen her saat mortaliteyi artırır. Şüphe anında hemen Seftriakson + Dekort başla, tetkikleri sonra yap!</li>
+          <li><strong>Menenjitte Standart Doz Yetmez:</strong> 1 g Seftriakson BOS'ta yetersiz düzey sağlar; erişkinde tek seferde 2 g, çocukta tam 100 mg/kg verilmelidir.</li>
         </ul>
       </div>
 
@@ -1199,11 +1169,12 @@
           <li>Menenjit şüphesi olan tüm olgular ilk doz parenteral antibiyotik ve steroid uygulandıktan sonra maske ve damar yolu güvencesiyle 112 KKM üzerinden <strong>Enfeksiyon Hastalıkları / Yoğun Bakım</strong> olan 3. Basamak merkeze Kırmızı Kod ile sevk edilir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> ESCMID 2016 Bakteriyel Menenjit Kılavuzu; IDSA 2004; CDC Meningokok Profilaksisi</p>
     </div>
     <!-- 1. AKUT GLOKOM KRİZİ KARTI -->
   </section>
   <section class="print-card" id="kart-inme-tia-konversiyon">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/inme-tia-konversiyon">doctoremin.com/inme-tia-konversiyon</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/inme-tia-konversiyon">doctoremin.com/inme-tia-konversiyon</a> · Son düzenleme: 12.12.2026</p>
     <div id="akut-noroloji-inme-tia" class="card">
       <div class="card-head">
         <div>
@@ -1227,7 +1198,7 @@
           <li><strong>D (Diabetes / Diyabet):</strong> DM varlığı &rarr; 1 puan</li>
         </ol>
         <p style="margin-top: 6px;">
-          <em>⚠️ Karar:</em> <strong>&ge; 4 puan yüksek risktir.</strong> "Düzeldi" denilip taburcu edilmez; acil Nöroloji konsültasyonu açılır, yatırılarak etiyolojik inceleme (karotis USG, EKO, ritim holter) planlanır. ABCD² tek başına taburculuk veya sevk aciliyeti kararında kullanılmaz. Şüpheli TİA'lı her hasta, beyin görüntülemede kanama dışlandıktan sonra kontrendikasyon yoksa aspirin başlanarak 24 saat içinde nöroloji/inme uzmanı değerlendirmesine alınır 
+          <em>⚠️ Karar:</em> <strong>&ge; 4 puan yüksek risktir.</strong> "Düzeldi" denilip taburcu edilmez; acil Nöroloji konsültasyonu açılır, yatırılarak etiyolojik inceleme (karotis USG, EKO, ritim holter) planlanır. ABCD² < 4 olması da tek başına taburculuk için yeterli değildir. Şüpheli TİA'lı her hasta, beyin görüntülemede kanama dışlandıktan sonra kontrendikasyon yoksa aspirin başlanarak 24 saat içinde nöroloji/inme uzmanı değerlendirmesine alınır (yüksek riskli TİA'da ikili antiagregan kararı nöroloğundur). 
         </p>
 
         <div class="subhead" style="color: #1e3a8a; margin-top: 12px;">2. Görüntüleme Protokolü (Ne Lazım?):</div>
@@ -1248,10 +1219,10 @@
 
         <div class="subhead" style="color: #374151; margin-top: 12px;">4. Organik İnme vs. Konversiyon (Yatak Başı İpuçları):</div>
         <ol start="11">
-          <li><strong>Klinik Geliş:</strong> Gerçek inmede vasküler risk faktörleri (HT, AF, ileri yaş) ve net anatomik kayıp vardır. Konversiyon sıklıkla ani tartışma/stres sonrası panikleyen aile eşliğinde tepkisiz yatışla gelir.</li>
+          <li><strong>Klinik Geliş:</strong> Gerçek inmede vasküler risk faktörleri (HT, AF, ileri yaş) ve net anatomik kayıp vardır. Konversiyonda stres öyküsü sık olsa da tek başına tanı koydurmaz.</li>
           <li><strong>Yüz &amp; Duyu:</strong> İnmede alın kırışır, ağız sağlam tarafa kayar (santral fasial parezi). Konversiyonda yüz simetriktir; en tipik bulgu <em>göz kapaklarını muayeneye karşı sımsıkı yumma</em> ve sternum ortasında bıçakla kesilmiş gibi duyu kaybı tarifidir.</li>
           <li><strong>Hoover Testi:</strong> Hasta sırtüstü yatarken hekim ellerini topukların altına koyar. Sağlam bacağını kaldırması istendiğinde felçli bacağın topuğu hekimin elini istemsizce aşağı bastırıyorsa motor yol sağlamdır (konversiyon).</li>
-          <li><strong>Düşen Kol Testi:</strong> Paretik kol yüzün üzerine kaldırılıp serbest bırakılır. Gerçek felçte kol yüze çarpar; konversiyonda kol yüzü korumak için yana kayar. Ayrıca konversiyonda ani nörolojik kayba rağmen hasta endişeli görünmez, güzel aldırmazlık(la belle indifférence)</li>
+          <li><strong>Düşen Kol Testi:</strong> Paretik kol yüzün üzerine kaldırılıp serbest bırakılır. Gerçek felçte kol yüze çarpar; konversiyonda kol yüzü korumak için yana kayar. "Güzel aldırmazlık" (la belle indifférence) ayırt ettirici değildir.</li>
         </ol>
       </div>
 
@@ -1275,11 +1246,12 @@
           <li>Difüzyon MR imkânı bulunmayan, ABCD² skoru &ge; 4 olan veya son 24 saat içinde semptomu başlayıp akut infarkt saptanan olgular 112 resmi konsültasyon kanalıyla derhal sevk edilir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> AHA/ASA 2026 Akut İskemik İnme Kılavuzu; AHA/ASA 2021 İnme/TİA Sekonder Korunma Kılavuzu</p>
     </div>
     <!-- ERİŞKİN ÜSYE, BRONŞİT & PNÖMONİ KARTI -->
   </section>
   <section class="print-card" id="kart-status-epileptikus">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/status-epileptikus">doctoremin.com/status-epileptikus</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/status-epileptikus">doctoremin.com/status-epileptikus</a> · Son düzenleme: 12.12.2026</p>
     <div id="status-epileptikus" class="card">
       <div class="card-head">
         <div>
@@ -1305,7 +1277,7 @@
         <ol start="3">
           <li>
             <strong>Erişkin Dozları:</strong><br>
-            &bull; <em>Damar Yolu Varsa:</em> <strong>Diazepam (Diazem 10 mg):</strong> 10 mg yavaş IV puşe (Hız: 2-5 mg/dk; hızlı puşe hipotansiyon ve apne yapar!).<br>
+            &bull; <em>Damar Yolu Varsa:</em> <strong>Diazepam (Diazem 10 mg):</strong> 10 mg yavaş IV puşe (Hız: 2-5 mg/dk; hızlı puşe hipotansiyon ve apne yapar!). 5 dk sonra durmazsa bir kez tekrarlanabilir.<br>
             &bull; <em>Damar Yolu Yoksa:</em> <strong>Midazolam (Dormicum):</strong> 10 mg IM (Uyluk anterolateraline dik açıyla; ilk tercih).<br>
             <em>⚠️ DİKKAT: IM midazolam <strong>TEK DOZ</strong> yapılır, tekrarlanmaz! 5-10 dk içinde nöbet durmazsa acil IV/İO yol açılıp Faz 2 (Keppra) yüklemesine geçilir.</em>
           </li>
@@ -1338,7 +1310,7 @@
           </li>
         </ol>
 
-        <div class="subhead" style="color: #854d0e; margin-top: 12px;">⚠️ KIRMIZI ÇİZGİLER (HAYATİ İLAÇ HATALARI):</div>
+        <div class="subhead" style="color: #854d0e; margin-top: 12px;">⚠️ KIRMIZI ÇİZGİLER:</div>
         <ul style="color: #854d0e; font-size: 0.85rem;">
           <li><strong>Diazemi Mayiye Katma (Kimyasal Çökelme):</strong> Diazepam serum torbasına katılırsa kristalleşir, damar içi emboli yapar ve etkisi kaybolur. Doğrudan puşe edilmelidir.</li>
           <li><strong>Hızlı Fenitoin İnfüzyonu:</strong> 50 mg/dk hız aşıldığında kardiyak arrest riski doğurur. Monitörsüz hastaya Fenitoin yüklemesi yapılmaz.</li>
@@ -1365,11 +1337,12 @@
           <li>İkinci sıra antiepileptik gereksinimi duyan tüm erişkin ve pediatrik status olguları, arrest ve solunum yetmezliği riskine karşı mekanik ventilatör ve monitör eşliğinde 112 KKM ile <strong>3. Basamak Reanimasyon / Pediatrik Yoğun Bakım</strong> merkezine sevk edilir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> AES 2016 Konvülzif Status Epileptikus Kılavuzu; ESETT (NEJM 2019)</p>
     </div>
   <!-- AKUT NÖROLOJİ: TİA, İNME & KONVERSİYON KARTI -->
   </section>
   <section class="print-card" id="kart-bilinc-degisikligi-doz-asimi">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/bilinc-degisikligi-doz-asimi">doctoremin.com/bilinc-degisikligi-doz-asimi</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/bilinc-degisikligi-doz-asimi">doctoremin.com/bilinc-degisikligi-doz-asimi</a> · Son düzenleme: 12.12.2026</p>
     <div id="bilinc-bulanikligi" class="card">
       <div class="card-head">
         <div>
@@ -1385,7 +1358,7 @@
         <div class="subhead" style="color: var(--red-text);">1. İlk 2 Dakika Kuralı (Körlemesine İlaç Verme!):</div>
         <ol>
           <li><strong>Hava Yolu & SpO₂:</strong> Balon-valf-maske ile solut, yüksek akım O₂ bağla. Solunum arresti hipoksik beyin hasarına yol açar.</li>
-          <li><strong>Parmaktan Kan Şekeri (ZORUNLU):</strong> KŞ &lt; 70 mg/dL ise <strong>50 cc %20 Dekstroz IV puşe</strong> yap. Kronik alkolik şüphesi varsa glukoz öncesi <strong>200 mg Tiamin (8 ampul Bemiks, 250 cc SF, 30 dk infüzyon) IV</strong> uygula (akut Wernicke komasını önle!).</li>
+          <li><strong>Parmaktan Kan Şekeri (ZORUNLU):</strong> KŞ &lt; 70 mg/dL ise <strong>15-25 g glukoz IV</strong> (%20 dekstrozdan 75-125 mL veya %10 dekstrozdan 150-250 mL, 10-15 dakikada); 10-15 dakika sonra KŞ tekrar ölçülür, &lt; 70 mg/dL ise tekrarlanır. <strong>Hipoglisemide dekstroz tiamin için ASLA geciktirilmez.</strong> Alkol kullanımı veya malnütrisyon şüphesinde tiamin dekstrozla eş zamanlı ya da hemen ardından verilir.</li>
         </ol>
 
         <div class="subhead" style="color: #1e3a8a; margin-top: 12px;">2. Pupil Muayenesi & Toksidrom Ayrımı:</div>
@@ -1393,7 +1366,7 @@
           <li>
             <strong>İleri Derecede Miyozis (Narkotik / Opioid Aşırı Dozu):</strong><br>
             Pinpoint pupil + Solunum sayısı &lt; 8-10/dk + Koma.<br>
-            &bull; <strong>Nalokson Titrasyonu (0.4 mg/ml ampul):</strong> <strong>0.04 - 0.1 mg IV</strong> ile başla (Solunum sayısı &gt; 10-12/dk olana dek her 2-3 dakikada dozu kademeli artır; hızla yüksek doz verme!). Damar yolu yoksa <strong>0.4 - 0.8 mg IM</strong>.
+            &bull; <strong>Nalokson Titrasyonu (0.4 mg/ml ampul):</strong> <strong>0.04 - 0.1 mg IV</strong> ile başla (Solunum sayısı &gt; 10-12/dk olana dek her 2-3 dakikada dozu kademeli artır; hızla yüksek doz verme!). Damar yolu yoksa <strong>0.4 - 0.8 mg IM</strong>. Apne/arrest eşiğinde 0.4 mg ve üzeri IV.
           </li>
           <li>
             <strong>Bilateral Midriyazis + Taşikardi + Kuru Cilt (Antikolinerjik / Sempatomimetik):</strong><br>
@@ -1410,17 +1383,18 @@
           <li><strong>KÖTÜLEŞİRSE: 112 KKM & Yoğun Bakım:</strong> GKS &le; 8 olan, hipoksisi düzelmeyen veya toksik nöbet geçiren hastalar endotrakeal entübasyon sonrası 3. Basamak Yoğun Bakıma sevk edilir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> AHA 2023 Zehirlenmelerde Resüsitasyon Güncellemesi; ADA 2026 Diyabet Bakım Standartları</p>
     </div>
 
 
     <!-- 2. KULAKTA YABANCI CİSİM KARTI -->
   </section>
   <section class="print-card" id="kart-diyabetik-ketoasidoz">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/diyabetik-ketoasidoz">doctoremin.com/diyabetik-ketoasidoz</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/diyabetik-ketoasidoz">doctoremin.com/diyabetik-ketoasidoz</a> · Son düzenleme: 12.12.2026</p>
     <div id="dka-protokolu" class="card">
       <div class="card-head">
         <div>
-          <h1>DİYABETİK KETOASİDOZ (DKA) PROTOKOLÜ</h1>
+          <h1>DİYABETİK KETOASİDOZ – DKA PROTOKOLÜ (Erişkin & Pediatrik)</h1>
           <div style="font-size: 0.8rem; color: var(--text-sub);">Sıvı Resüsitasyonu, İnsülin Titrasyonu & Potasyum Güvenliği</div>
         </div>
         <button class="btn-print" onclick="window.print()">Yazdır / PDF</button>
@@ -1435,7 +1409,7 @@
           <li>
             <strong>İlk 1 Saatlik Hidrasyon:</strong><br>
             &bull; <strong>Erişkin:</strong> 1000 cc SF (İzotonik) 1 saatte gidecek şekilde IV infüzyon.<br>
-            &bull; <strong>Pediatrik:</strong> 10 ml/kg SF 1 saatte yavaş infüzyon (Beyin ödemi riski nedeniyle hızlı bolus yapma!).<br>
+            &bull; <strong>Pediatrik:</strong> 10-20 mL/kg %0.9 NaCl 20-30 dakikada; şokta 20 mL/kg hızlı bolus, yeniden değerlendirilerek. Kalan açık 24-48 saate yayılır. İnsülin sıvıdan en az 1 saat sonra, bolussuz 0.05-0.1 Ü/kg/saat başlanır.<br>
             <em>⚠️ İlçe acilinde potasyum sonucu ve YBÜ yatağı yoksa 1000 cc SF takılarak insülinsiz sevk edilir.</em>
           </li>
           <li><strong>İdrar Çıkışı & Sonda:</strong> Saatlik idrar takibi için foley sonda tak (hedef &gt; 0.5 ml/kg/saat).</li>
@@ -1443,9 +1417,9 @@
 
         <div class="subhead" style="color: #1e3a8a; margin-top: 12px;">2. Potasyum (K⁺) Kontrolü (Hayati Kırmızı Çizgi!):</div>
         <ol start="3">
-          <li><strong>K⁺ &lt; 3.3 mEq/L ise:</strong> <strong>İNSÜLİN KESİNLİKLE VERİLMEZ!</strong> 20-30 mEq/saat KCl IV infüzyonla K⁺ &gt; 3.3 olana kadar düzelt, sonra insülin başla (Kardiyak arrest riski!).</li>
-          <li><strong>K⁺ 3.3 - 5.2 mEq/L ise:</strong> İdrar çıkışı varsa her 1000 cc mayiye <strong>20 - 30 mEq KCl (1-1.5 ampul)</strong> ekle. İnsülini güvenle başla.</li>
-          <li><strong>K⁺ &gt; 5.2 mEq/L ise:</strong> Mayiye potasyum ekleme; 2 saatte bir K⁺ kontrolü yap.</li>
+          <li><strong>K⁺ &lt; 3.5 mEq/L ise:</strong> <strong>İNSÜLİN BAŞLANMAZ!</strong> Monitör altında 10-20 mEq/saat KCl IV; K⁺ &gt; 3.5 olunca insülin başla. Periferden &gt;10 mEq/saat gerekirse santral yol.(%7.5 KCl 10 mL = 10 mEq; %15 KCl 10 mL = 20 mEq; ampul etiketini kontrol et).</li>
+          <li><strong>K⁺ 3.5 - 5.0 mEq/L ise:</strong> İdrar çıkışı varsa her 1000 mL sıvıya <strong>20-30 mEq KCl</strong> ekle (%7.5 KCl 10 mL = 10 mEq; %15 KCl 10 mL = 20 mEq; ampul etiketini kontrol et). Hedef K⁺ 4-5. İnsüline başla.</li>
+          <li><strong>K⁺ &gt; 5.0 mEq/L ise:</strong> Mayiye potasyum ekleme; 2 saatte bir K⁺ kontrolü yap.</li>
         </ol>
 
         <div class="subhead" style="color: #374151; margin-top: 12px;">3. İnsülin Protokolü & Titrasyon (2. Saatten İtibaren):</div>
@@ -1461,13 +1435,13 @@
           </li>
           <li>
             <strong>Kan Şekeri &lt; 200 - 250 mg/dL Olunca (Kritik Basamak):</strong><br>
-            İnsülini kesme! Dozu 0.05 Ü/kg/saate indir. Mayiyi <strong>%5 Dekstroz + 1/3 SF</strong> (saatte 100-150 cc) olarak değiştir. (Amaç: Hipoglisemiye sokmadan keton asidozunu kapatana kadar insülini sürdürmektir).
+            İnsülini kesme! Dozu 0.05 Ü/kg/saate indir. Kan şekeri &lt; 250 mg/dL olunca sıvıya dekstroz eklenir (%5 dekstroz + %0.45 NaCl); insülin keton asidozu düzelene dek sürer. (Amaç: Hipoglisemiye sokmadan keton asidozunu kapatana kadar insülini sürdürmektir).
           </li>
         </ol>
 
-        <div class="subhead" style="color: #854d0e; margin-top: 12px;">⚠️ KIRMIZI ÇİZGİLER (HAYATİ TUZAKLAR):</div>
+        <div class="subhead" style="color: #854d0e; margin-top: 12px;">⚠️ KIRMIZI ÇİZGİLER:</div>
         <ul style="color: #854d0e; font-size: 0.85rem;">
-          <li><strong>Bikarbonat Verme:</strong> pH &gt; 6.9-7.0 ise bikarbonat KONTRENDİKEDİR! Paradoksal beyin asidozu ve laktat artışı yapar. Yalnızca pH &lt; 6.9 ise düşünülür.</li>
+          <li><strong>Bikarbonat Verme:</strong> pH &gt; 7.0 ise bikarbonat KONTRENDİKEDİR! Paradoksal beyin asidozu ve laktat artışı yapar. Bikarbonat rutin verilmez; yalnızca pH &lt; 7.0 ise düşünülür.</li>
           <li><strong>K⁺ Bilmeden İnsülin Başlama:</strong> Hipokalemik hastada insülin fatal ventriküler aritmi ve asistoliye neden olur.</li>
         </ul>
       </div>
@@ -1478,16 +1452,16 @@
         
         <p><strong>1. DKA Tanı Triadı:</strong></p>
         <ul>
-          <li><strong>Hiperglisemi:</strong> Kan şekeri &gt; 250 mg/dL (Öglisemik DKA'da SGLT-2 inhibitörü kullananlarda şeker normal olabilir!).</li>
-          <li><strong>Ketoz:</strong> Kanda veya idrarda keton pozitifliği.</li>
+<li><strong>Hiperglisemi:</strong> Kan şekeri &ge; 200 mg/dL veya bilinen diyabet (SGLT-2 inhibitörü kullananda öglisemik DKA olabilir).</li>
+<li><strong>Ketoz:</strong> &beta;-hidroksibütirat &ge; 3.0 mmol/L veya idrar ketonu &ge; 2+.</li>
           <li><strong>Metabolik Asidoz:</strong> Venöz/arteriyel pH &lt; 7.30, Bikarbonat (HCO₃) &lt; 18 mEq/L, Anyon açığı &gt; 10-12.</li>
         </ul>
 
         <p style="margin-top: 8px;"><strong>2. Ölümcül Komplikasyon: Akut Beyin Ödemi:</strong></p>
         <ul>
-          <li>Özellikle çocuklarda aşırı hızlı sıvı veya insülin verilmesiyle oluşur.</li>
+          <li>Özellikle çocuklarda görülür; risk asıl olarak ağır asidoz ve dehidratasyonla ilişkilidir. Sıvı hızı tek başına riski artırmaz (PECARN FLUID, 2018); insülin bolusu yapılmaz ve insülin sıvıdan en az 1 saat sonra başlanır.</li>
           <li><em>Bulgular:</em> Baş ağrısı, letarji, kusma, bradikardi, hipertansiyon (Cushing triadı).</li>
-          <li><em>Tedavi:</em> Sıvıyı hemen yavaşlat; <strong>%3 Hipertonik NaCl (5 ml/kg 30 dk)</strong> veya <strong>Mannitol 0.5-1 g/kg IV</strong> uygula, acil Beyin BT ve YBÜ sevki sağla.</li>
+          <li><em>Tedavi:</em> Sıvıyı hemen yavaşlat; <strong>%3 Hipertonik NaCl (2.5-5 ml/kg, 10-15 dk)</strong> veya <strong>Mannitol 0.5-1 g/kg IV</strong> uygula, acil Beyin BT ve YBÜ sevki sağla.</li>
         </ul>
 
         <p style="margin-top: 8px;"><strong>3. KÖTÜLEŞİRSE: 112 KKM & Yoğun Bakım Sevki:</strong></p>
@@ -1495,11 +1469,12 @@
           <li>Ağır asidozu (pH &lt; 7.10), elektrolit imbalansı, şuur bulanıklığı veya altta yatan ağır enfeksiyon/sepsis kuşkusu olan hastalar 112 KKM üzerinden <strong>3. Basamak Dahiliye / Pediatrik Yoğun Bakım Ünitesi</strong> olan merkeze acil sevk edilir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> ADA/EASD 2024 Hiperglisemik Kriz Konsensusu; ISPAD 2022</p>
     </div>
     <!-- HİPOGLİSEMİ KARTI -->
   </section>
   <section class="print-card" id="kart-elektrolit-acilleri">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/elektrolit-acilleri">doctoremin.com/elektrolit-acilleri</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/elektrolit-acilleri">doctoremin.com/elektrolit-acilleri</a> · Son düzenleme: 12.12.2026</p>
     <div id="elektrolit-acilleri" class="card">
       <div class="card-head">
         <div>
@@ -1517,13 +1492,13 @@
         <ol>
           <li>
             <strong>1. Basamak: Miyokardı Koru (Membran Stabilizasyonu - ANINDA):</strong><br>
-            <strong>Kalsiyum Glukonat %10:</strong> <strong>1-2 ampul (10-20 ml) yavaş IV puşe (2-5 dakikada).</strong><br>
-            <em>(K⁺ değerini düşürmez, kalbi arrestten korur! EKG düzelmezse 5-10 dk sonra 1 kez tekrarlanabilir).</em>
+            <strong>Kalsiyum glukonat %10:</strong> <strong>30 mL (3 ampul) IV, 5-10 dakikada</strong> (veya kalsiyum klorür %10, 10 mL, tercihen santral yoldan). EKG 5-10 dakikada düzelmezse doz tekrarlanır.<br>
+            <em>(K⁺ değerini düşürmez, kalbi arrestten korur!)</em>
           </li>
           <li>
             <strong>2. Basamak: K⁺ Hücre İçine Sok (Shift Tedavisi):</strong><br>
-            &bull; <strong>İnsülin + Dekstroz:</strong> <strong>10 Ü Regüler İnsülin + 250 cc %20 Dekstroz</strong> (veya 500 cc %10 Dx) 30 dakikada IV infüzyon.<br>
-            &bull; <strong>Yüksek Doz Salbutamol (Ventolin nebül):</strong> <strong>10 - 20 mg (2-4 nebül arka arkaya)</strong> nebülizatör ile verilir (1 nebül yetersiz kalır).
+            &bull; <strong>İnsülin + Dekstroz:</strong> <strong>10 Ü Regüler İnsülin + 250 cc %20 Dekstroz</strong> (veya 500 cc %10 Dx) 30 dakikada IV infüzyon. Sonraki 6 saat KŞ saatlik izlenir.<br>
+            &bull; <strong>Yüksek doz salbutamol:</strong> <strong>10-20 mg nebülize</strong> (2.5 mg'lık nebülden 4-8 adet). Taşiaritmi ve iskemik kalp hastalığında dikkat; tek başına yeterli değildir, insülin-dekstrozla birlikte kullanılır.
           </li>
           <li>
             <strong>3. Basamak: K⁺ Vücuttan Uzaklaştır:</strong><br>
@@ -1572,7 +1547,7 @@
 
         <p style="margin-top: 8px;"><strong>2. Ölümcül Hatalar:</strong></p>
         <ul>
-          <li><strong>Kalsiyum Glukonatı Dekstroz Torbasına Atıp Bekletmek:</strong> EKG bozukluğunda acil miyokard koruması gecikirse hasta kaybedilir. 1-2 ampul doğrudan yavaş puşe verilmelidir.</li>
+          <li><strong>Kalsiyum Glukonatı Dekstroz Torbasına Atıp Bekletmek:</strong> EKG bozukluğunda acil miyokard koruması gecikirse hasta kaybedilir. 30 mL (3 ampul) doğrudan IV, 5-10 dakikada verilmelidir.</li>
           <li><strong>Kronik Hiponatremiyi Hızla Düzeltmek:</strong> Osmotik demiyelinizasyon sendromu ile kalıcı kuadriparezi ve koma tablosuna yol açar.</li>
         </ul>
 
@@ -1581,11 +1556,12 @@
           <li>Medikal tedaviye dirençli K⁺ &gt; 6.5 mEq/L, sinüs dalgası EKG'si, oligüri/anüri veya nöbetle seyreden sodyum krizleri 112 KKM üzerinden acil <strong>Diyaliz / Yoğun Bakım</strong> merkezine sevk edilir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> UK Kidney Association 2023 Hiperkalemi Kılavuzu; ESE/ERA 2014 Hiponatremi Kılavuzu</p>
     </div>
     <!-- İDRAR YOLU ENFEKSİYONLARI (İYE) KARTI -->
   </section>
   <section class="print-card" id="kart-hipoglisemi">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/hipoglisemi">doctoremin.com/hipoglisemi</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/hipoglisemi">doctoremin.com/hipoglisemi</a> · Son düzenleme: 12.12.2026</p>
     <div id="hipoglisemi-protokolu" class="card">
       <div class="card-head">
         <div>
@@ -1603,7 +1579,7 @@
         <ol>
           <li>
             <strong>Erişkin Hızlı Bolus:</strong><br>
-            <strong>50 cc %20 Dekstroz IV puşe</strong> (veya 150-200 cc %10 Dekstroz hızlı infüzyon).
+            <strong>15-25 g glukoz IV:</strong> %20 dekstrozdan 75-125 mL veya %10 dekstrozdan 150-250 mL (10-15 dakikada). 10-15 dakika sonra KŞ tekrar ölçülür; &lt; 70 mg/dL ise tekrarlanır.
           </li>
           <li>
             <strong>Pediatrik Bolus:</strong><br>
@@ -1639,13 +1615,14 @@
           <li>Maksimum dekstroz infüzyonuna rağmen şekeri yükselmeyen olgularda altta yatan Sepsis, Adrenal Yetmezlik veya Karaciğer Yetmezliği araştırılmalı; YBÜ yatışı için sevk edilmelidir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> ADA 2026 Diyabet Bakım Standartları</p>
     </div>
   
 
     <!-- 2. ORGANOFOSFAT TOKSİSİTESİ KARTI -->
   </section>
   <section class="print-card" id="kart-metabolik-asidoz">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/metabolik-asidoz">doctoremin.com/metabolik-asidoz</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/metabolik-asidoz">doctoremin.com/metabolik-asidoz</a> · Son düzenleme: 12.12.2026</p>
     <div id="metabolik-asidoz" class="card">
       <div class="card-head">
         <div>
@@ -1661,7 +1638,7 @@
           <li>
             <strong>Sodyum Bikarbonat (%8.4 Ampul - 10 ml = 10 mEq) [YALNIZCA AĞIR ASİDOZDA]:</strong><br>
             &bull; <strong>Endikasyon:</strong> Yalnızca arteriyel/venöz <strong>pH &lt; 7.0 - 7.1</strong> veya ağır hiperkalemi eşlik ediyorsa.<br>
-            &bull; <strong>Doz:</strong> 50 mEq (5 ampul %8.4 Bikarbonat) 500 cc SF veya %5 Dekstroz içinde 1-2 saatte yavaş infüzyon.
+            &bull; <strong>Doz:</strong> 50 mEq (5 ampul %8.4 Bikarbonat) 500 cc %5 Dekstroz içinde 1-2 saatte yavaş infüzyon.
           </li>
         </ol>
       </div>
@@ -1672,12 +1649,13 @@
           <li><strong>Hipokalemi ve Tetani:</strong> Potasyumu aniden hücre içine sokup kardiyak arrest yapabilir; kalsiyumu bağlayarak akut hipokalsemik tetani tetikleyebilir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> Surviving Sepsis Campaign 2026; ADA/EASD 2024 Hiperglisemik Kriz Konsensusu</p>
     </div>
 
     <!-- 6. PEDİATRİK DÖKÜNTÜLÜ HASTALIKLAR KARTI -->
   </section>
   <section class="print-card" id="kart-organofosfat-zehirlenmesi">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/organofosfat-zehirlenmesi">doctoremin.com/organofosfat-zehirlenmesi</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/organofosfat-zehirlenmesi">doctoremin.com/organofosfat-zehirlenmesi</a> · Son düzenleme: 12.12.2026</p>
     <div id="organofosfat-protokolu" class="card">
       <div class="card-head">
         <div>
@@ -1710,13 +1688,14 @@
           <li>
             <strong>Hedef:</strong> Taşikardi veya midriyazis DEĞİL; <strong>akciğer seslerinin kuruması (ral/ronküs kaybolması) ve bronkore/tükürüğün kesilmesidir!</strong>
           </li>
-          <li><strong>Oksim Antidotu:</strong> Pralidoksim (PAM) ilk 24-48 saatte varsa infüzyon olarak başlanır.</li>
+          <li><strong>Oksim Antidotu:</strong> Pralidoksim (PAM): UZEM (114) danışmasıyla; 30 mg/kg yükleme + 8 mg/kg/saat infüzyon.</li>
         </ol>
 
         <div class="subhead" style="color: #854d0e; margin-top: 12px;">⚠️ KIRMIZI ÇİZGİLER:</div>
         <ul style="color: #854d0e; font-size: 0.85rem;">
           <li><strong>Hipoksik Hastada Ventriküler Fibrilasyon Riski:</strong> Ağır hipoksisi olan hastaya atropin yapılırsa ani VF tetiklenebilir; atropinle eş zamanlı yüksek akım O₂ bağla.</li>
           <li><strong>Kardiyak Doz Sınırı (3 mg) Burada GEÇERSİZDİR:</strong> Organofosfatta 3 mg kuralı uygulanmaz; sekresyon durana kadar devam edilir.</li>
+          <li><strong>Entübasyonda süksinilkolin kullanma</strong> (uzamış paralizi); rokuronyum tercih et.</li>
         </ul>
       </div>
 
@@ -1726,11 +1705,12 @@
         <p><strong>1. Kolinerjik Kriz Bulguları (DUMBELS):</strong> Defekasyon, Ürinasyon, Miyozis (Toplu iğne başı pupil), Bradikardi/Bronkospazm/Bronkore, Emesis (Kusma), Lakrimasyon, Salivasyon.</p>
         <p style="margin-top: 8px;"><strong>2. KÖTÜLEŞİRSE: 112 KKM & Toksikoloji / YBÜ:</strong> Solunum yetmezliği ve nöbet riski nedeniyle entübasyon ve atropin infüzyonu eşliğinde Yoğun Bakıma sevk edilir.</p>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> WHO Pralidoksim Rejimi; Eddleston ve ark., Lancet 2008</p>
     </div>
     <!-- ELEKTROLİT ACİLLERİ PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-zehirlenme-dekontaminasyon">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/zehirlenme-dekontaminasyon">doctoremin.com/zehirlenme-dekontaminasyon</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/zehirlenme-dekontaminasyon">doctoremin.com/zehirlenme-dekontaminasyon</a> · Son düzenleme: 12.12.2026</p>
     <div id="akut-zehirlenme-dekontaminasyon" class="card">
       <div class="card-head">
         <div>
@@ -1769,12 +1749,13 @@
           <li><strong>⚠️ Yabani Mantar Alarmı:</strong> Mantar yedikten <strong>6 saatten sonra</strong> başlayan kusma-ishal ölümcül karaciğer nekrozu (Amanita) habercisidir; "basit gıda zehirlenmesi" deyip eve gönderme, acil yatır ve 114'ü ara!</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> AACT/EAPCCT Aktif Kömür Pozisyon Bildirisi</p>
     </div>
 
     <!-- 3. OTİTİS EKSTERNA PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-ozofagus-varis-kanamasi">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/ozofagus-varis-kanamasi">doctoremin.com/ozofagus-varis-kanamasi</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/ozofagus-varis-kanamasi">doctoremin.com/ozofagus-varis-kanamasi</a> · Son düzenleme: 12.12.2026</p>
     <div id="ozofagus-varis-kanamasi" class="card">
       <div class="card-head">
         <div>
@@ -1817,15 +1798,17 @@
         <ul>
           <li><strong>Kesin Tedavi Endoskopidir:</strong> Medikal tedavi ve balon tamponadı geçici köprüleme sağlar; kesin tedavi ilk 12 saatte uygulanacak <strong>Endoskopik Bant Ligasyonu (EVL)</strong> ile mümkündür.</li>
           <li><strong>Entübasyonsuz Balon Uygulama Hatası:</strong> Hava yolu emniyete alınmadan Sengstaken tüpü takılması tüpün yer değiştirmesiyle asfiksiye veya masif kan aspirasyonuna bağlı kardiyak arreste neden olabilir.</li>
+          <li><strong>Traneksamik asit verilmez</strong> (HALT-IT: fayda yok, tromboz riski var).</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> Baveno VII 2022; ESGE 2022 Varis Kanaması Kılavuzu</p>
     </div>
 
 
     <!-- 4. H. PYLORİ ERADİKASYONU PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-preeklampsi-eklampsi">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/preeklampsi-eklampsi">doctoremin.com/preeklampsi-eklampsi</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/preeklampsi-eklampsi">doctoremin.com/preeklampsi-eklampsi</a> · Son düzenleme: 12.12.2026</p>
     <div id="preeklampsi-protokolu" class="card">
       <div class="card-head">
         <div>
@@ -1861,7 +1844,7 @@
         <ol start="5">
           <li>
             <strong>Magnezyum Sülfat (%15 MgSO₄ ampul) [ALTIN STANDART]:</strong><br>
-            &bull; <strong>Yükleme:</strong> <strong>4 - 6 g MgSO₄</strong> (yaklaşık 4 ampul) 100 cc SF içinde <strong>15 - 20 dakikada IV infüzyon</strong>.<br>
+            &bull; <strong>Yükleme:</strong> <strong>4 - 6 g MgSO₄</strong> (1 ampul = 1.5 g; 4 g ≈ 2.7 ampul, 6 g = 4 ampul) 100 cc SF içinde <strong>15 - 20 dakikada IV infüzyon</strong>.<br>
         &bull; <strong>İdame:</strong> <strong>1 - 2 g/saat IV infüzyon</strong>; doğumdan sonra genellikle <strong>24 saat</strong> sürdürülür. Süre ve böbrek fonksiyonu bozulmuşsa doz ayarı kadın doğum ile birlikte belirlenir.<br>
             <em>(Diazepam eklampside ilk tercih DEĞİLDİR; ancak MgSO₄ yoksa 5-10 mg yavaş IV verilir).</em>
           </li>
@@ -1874,10 +1857,10 @@
           </li>
         </ol>
 
-        <div class="subhead" style="color: #854d0e; margin-top: 12px;">⚠️ KIRMIZI ÇİZGİLER (HAYATİ GEBELİK TUZAKLARI):</div>
+        <div class="subhead" style="color: #854d0e; margin-top: 12px;">⚠️ KIRMIZI ÇİZGİLER:</div>
         <ul style="color: #854d0e; font-size: 0.85rem;">
           <li><strong>220 mmHg'yi Bekleme:</strong> Gebede 160/110 mmHg beyin kanaması eşiğidir; acilen tedavi edilmelidir.</li>
-          <li><strong>Diüretik (Lasix) KONTRENDİKEDİR:</strong> Preeklampside damar içi volüm zaten boştur; diüretik uteroplasental kan akımını sıfırlar ve fetüsü öldürür (Yalnızca açık akciğer ödeminde istisnadır).</li>
+          <li><strong>Diüretik (Lasix) KONTRENDİKEDİR:</strong> Preeklampside damar içi volüm zaten boştur; diüretik uteroplasental kan akımını belirgin azaltır (Yalnızca açık akciğer ödeminde istisnadır).</li>
           <li><strong>ACE-İnhibitörü / ARB Kesinlikle Yasak:</strong> Fetotoksiktir ve teratojendir.</li>
         </ul>
       </div>
@@ -1901,11 +1884,12 @@
           <li>Ağır preeklampsi veya eklampsi nöbeti geçiren tüm gebeler; sol yan dekübit pozisyonda, yüksek akım O₂, MgSO₄ yüklemesi/idamesi ve tansiyon kontrolü eşliğinde 112 KKM ile acilen <strong>Yenidoğan YBÜ ve Erişkin YBÜ</strong> imkanı olan merkeze acil sevk edilir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> ACOG Practice Bulletin 222 (2020); ISSHP 2021</p>
     </div>
     <!-- HİPERTANSİF KRİZ PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-pediatrik-nobet-febril-konvulsiyon">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/pediatrik-nobet-febril-konvulsiyon">doctoremin.com/pediatrik-nobet-febril-konvulsiyon</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/pediatrik-nobet-febril-konvulsiyon">doctoremin.com/pediatrik-nobet-febril-konvulsiyon</a> · Son düzenleme: 12.12.2026</p>
     <div id="pediatrik-nobet" class="card">
       <div class="card-head">
         <div>
@@ -1925,7 +1909,7 @@
           <li><strong>Oksijen & Glukoz:</strong> Maske ile O₂ (6-8 L/dk) başla. <strong>Acil glukometre ile kan şekeri bak</strong> (Hipoglisemiyi ekarte et!).</li>
         </ol>
 
-        <div class="subhead" style="color: #1e3a8a; margin-top: 12px;">2. Medikal Müdahale (Nöbet Durmazsa):</div>
+        <div class="subhead" style="color: #1e3a8a; margin-top: 12px;">2. Medikal Müdahale (Nöbet 5 dk'yı Geçerse):</div>
         <ol start="3">
           <li>
             <strong>Rektal Diazepam (Diazem Rektal Tüp - Damar Yolu Yoksa):</strong><br>
@@ -1935,7 +1919,7 @@
           </li>
 
             <li>
-  <strong>4. Damar Yolu Varsa Alternatif:</strong><br>
+  <strong>Damar Yolu Varsa Alternatif:</strong><br>
   • <strong>Midazolam (Dormicum):</strong> 0.1 - 0.2 mg/kg IV (<strong>en fazla 10 mg</strong>).<br>
   <span style="font-size: 0.85rem; color: #b45309;"><em>⚠️ Uygulama: SF ile sulandırarak <strong>10-15 saniyede yavaş puşe</strong> şeklinde verilir (Hızlı bolus ani apne yapabilir, balon-valf maske hazır olmalıdır).</em></span>
 </li>
@@ -1975,11 +1959,12 @@
           <li>İlk basamak tedaviye rağmen kasılması devam eden veya post-iktal solunum desteği gereken olgular açık damar yolu ve oksijen desteğiyle 112 KKM üzerinden sevk edilir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> AAP 2011 Basit Febril Nöbet Kılavuzu; AES 2016 Status Epileptikus Kılavuzu</p>
     </div>
     <!-- STATUS EPİLEPTİKUS KARTI (ERİŞKİN & PEDİATRİK ENTEGRE) -->
   </section>
   <section class="print-card" id="kart-pediatrik-usye-krup-ates">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/pediatrik-usye-krup-ates">doctoremin.com/pediatrik-usye-krup-ates</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/pediatrik-usye-krup-ates">doctoremin.com/pediatrik-usye-krup-ates</a> · Son düzenleme: 12.12.2026</p>
     <div id="pediatrik-usye" class="card">
       <div class="card-head">
         <div>
@@ -2059,13 +2044,14 @@
           <li>İstirahat halinde inspiratuar stridor, suprasternal çekilmeler, tükürüğünü yutamama/ağızdan salya akması (Akut Epiglottit şüphesi!) veya siyanoz varsa ağız içi muayenesinden kaçınılarak yüksek akım O₂ ile acilen <strong>Pediatri / KBB</strong> merkezine sevk edilir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> IDSA 2012 GAS Farenjit Kılavuzu</p>
     </div>
 
 
     <!-- 2. PEDİATRİK NÖBET & FEBRİL KONVÜLSİYON KARTI -->
   </section>
   <section class="print-card" id="kart-pisik-diaper-dermatit">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/pisik-diaper-dermatit">doctoremin.com/pisik-diaper-dermatit</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/pisik-diaper-dermatit">doctoremin.com/pisik-diaper-dermatit</a> · Son düzenleme: 12.12.2026</p>
     <div id="diaper-dermatit-pisik" class="card">
       <div class="card-head">
         <div>
@@ -2087,8 +2073,8 @@
           <li>
             <strong>2. Kandidiyal Diaper Dermatit (Kıvrım Yerleri Tutulu + Satellit Püstüller):</strong><br>
             &bull; Kasık kıvrımlarına yayılan parlak kırmızı plaklar ve etrafında döküntü adacıkları (uydu lezyonlar) varsa sekonder mantar enfeksiyonudur.<br>
-            &bull; <strong>Kombine Antifungal (İsokonazol + Diflukortolon - Travazol krem):</strong> Günde 2 kez ince tabaka halinde uygulanır.<br>
-            &bull; <em>⚠️ Steroid Süre Sınırı:</em> Travazol içindeki kortikosteroid bebek cildinde atrofi yapabileceğinden <strong>en fazla 5 gün</strong> ile sınırlandırılmalı; idame gerekirse saf antifungal kremlere (Dermo-Trosyd / Travogen) geçilmelidir.
+            &bull; <strong>İlk tercih tek başına antifungal krem (nistatin, klotrimazol veya mikonazol)</strong>, günde 2-3 kez, üstüne çinko bariyer. İnflamasyon belirginse kısa süre %1 hidrokortizon eklenir; diflukortolon gibi güçlü steroidlerden bez bölgesinde kaçınılır.<br>
+            &bull; <em>⚠️ Steroid Süre Sınırı:</em> Hidrokortizon eklendiyse bebek cildinde atrofi riski nedeniyle <strong>en fazla 5 gün</strong> ile sınırlandırılır; idamede saf antifungal kremle (Dermo-Trosyd / Travogen) devam edilir.
           </li>
         </ol>
       </div>
@@ -2104,7 +2090,7 @@
     <!-- 1. HERPES ZOSTER (ZONA) PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-konjonktivit">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/konjonktivit">doctoremin.com/konjonktivit</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/konjonktivit">doctoremin.com/konjonktivit</a> · Son düzenleme: 12.12.2026</p>
     <div id="konjonktivit-pediatrik-goz" class="card">
       <div class="card-head">
         <div>
@@ -2118,10 +2104,11 @@
         <h2>EMİN'SEN</h2>
         <ol>
           <li>
-            <strong>Bakteriyel Konjonktivit & Yenidoğan/Bebek Güvenli Tercihi:</strong><br>
-            &bull; <em>1. Tercih (Tobramisin Direncini Kırmak İçin):</em> <strong>Netilmisin %0.3 (Netira tek dozluk koruyucusuz flakon):</strong> Günde 3-4 kez 1 damla (Yenidoğan ve süt çocuklarında epitel toksisitesi yapmaz, güvenlidir; 5-7 gün).<br>
+            <strong>Bakteriyel Konjonktivit (Bebek ve Çocuk Dahil):</strong><br>
+            &bull; <strong>⚠️ Yenidoğan konjonktiviti (ilk 4 hafta) topikal damlayla geçiştirilmez.</strong> Gonokok (genellikle 2-5. gün; bol pürülan akıntı, kapak ödemi) ve klamidya (genellikle 5-14. gün) olasılığı nedeniyle akıntıdan Gram boyama, kültür ve PCR alınır; <strong>aynı gün pediatri ve göz hekimine sevk edilir</strong>. Gonokokta sistemik seftriakson, klamidyada oral makrolid gerekir; anne ve partneri de değerlendirilir.<br>
+            &bull; <em>1. Tercih (Tobramisin Direncini Kırmak İçin):</em> <strong>Netilmisin %0.3 (Netira tek dozluk koruyucusuz flakon):</strong> Günde 3-4 kez 1 damla (Koruyucusuz olduğundan süt çocuğunda tercih edilir; yenidoğan konjonktivitinde tek başına yeterli değildir; 5-7 gün).<br>
             &bull; <em>Klasik Seçenek:</em> Tobramisin %0.3 (Tobrased damla) 4x1 (ancak yaygın direnci akılda tutulmalıdır).<br>
-            &bull; <em>Gece Merhemi (Erişkin / Büyük Çocuk):</em> <strong>Basitrasin + Polimiksin B (Thiocilline göz merhemi):</strong> Gece yatarken alt fornikse ince şerit sürülür.
+            &bull; <em>Gece Merhemi (Erişkin / Büyük Çocuk):</em> <strong>Basitrasin + Neomisin (Thiocilline göz merhemi):</strong> Gece yatarken alt fornikse ince şerit sürülür.
           </li>
           <li>
             <strong>Pediatrik Çapaklanma & Nazolakrimal Tıkanıklık:</strong><br>
@@ -2143,13 +2130,14 @@
           <li><strong>Kontakt Lens Kullanan Hastada Kırmızı Göz:</strong> Aksi kanıtlanana dek <em>Pseudomonas</em> keratitidir; basit konjonktivit kabul edilip damlayla gönderilmemeli, acil Göz Hastalıkları uzmanı değerlendirmelidir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> AAO 2023 Konjonktivit Klinik Uygulama Kılavuzu (PPP)</p>
     </div>
 
 
     <!-- 2. AKUT OTİTİS MEDİA PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-pamukcuk-oral-kandidiyazis">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/pamukcuk-oral-kandidiyazis">doctoremin.com/pamukcuk-oral-kandidiyazis</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/pamukcuk-oral-kandidiyazis">doctoremin.com/pamukcuk-oral-kandidiyazis</a> · Son düzenleme: 12.12.2026</p>
     <div id="pamukcuk-protokolu" class="card">
       <div class="card-head">
         <div>
@@ -2180,10 +2168,11 @@
           <li><strong>Dirençli Olgular:</strong> 1-2 haftalık nistatine yanıt vermeyen tablolarda sistemik Flukonazol (3-6 mg/kg/gün) için Pediatriye yönlendir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> IDSA 2016 Kandidiyaz Kılavuzu</p>
     </div>
   </section>
   <section class="print-card" id="kart-pediatrik-akut-gastroenterit">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/pediatrik-akut-gastroenterit">doctoremin.com/pediatrik-akut-gastroenterit</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/pediatrik-akut-gastroenterit">doctoremin.com/pediatrik-akut-gastroenterit</a> · Son düzenleme: 12.12.2026</p>
     <div id="pediatrik-age" class="card">
       <div class="card-head">
         <div>
@@ -2242,7 +2231,7 @@
 
         <div class="subhead" style="color: #854d0e; margin-top: 12px;">4. Antibiyotik (Yalnızca Kanıtlı Dizanteri / Parazitte):</div>
         <ul style="color: #854d0e; font-size: 0.85rem;">
-          <li><strong>Ateşli invaziv (kanlı mukuslu) dizanteri (Shigella şüphesi)::</strong> Azitromisin 10-12 mg/kg/gün, tek doz, 3 gün; ağır olguda seftriakson 50-100 mg/kg/gün. Şigella'da Trimetoprim + Sulfametoksazol direnci yüksektir.</li>
+          <li><strong>Ateşli invaziv (kanlı mukuslu) dizanteri (Shigella şüphesi):</strong> Azitromisin 10-12 mg/kg/gün, tek doz, 3 gün; ağır olguda seftriakson 50-100 mg/kg/gün. Şigella'da Trimetoprim + Sulfametoksazol direnci yüksektir.</li>
           <li><strong>Yeşil / Kötü Kokulu Dışkı) (Amipli / Paraziter Dizanteri Şüphesi)(</strong> Metronidazol (Nidazol/Flagyl) 125 mg süsp (40 mg/kg/gün, 3 doza bölünerek 7 gün)(Örnek hesap: 10 kg çocuk, 400 mg/gün, 3 doza bölersek 125 mg'dan birer ölçek yeterli olacaktır.)</li>
         </ul>
       </div>
@@ -2253,13 +2242,13 @@
         
         <p><strong>1. Dışkı & Kusmuk Rengine Göre Hızlı Ön Tanı:</strong></p>
         <ul>
-          <li><strong>Sarı / Sulu Dışkı:</strong> %90 Viral AGE (Rotavirüs vb.). Antibiyotiksiz, ORS + Çinko + Probiyotik ile izle.</li>
+          <li><strong>Sarı / Sulu Dışkı:</strong> Çoğunlukla viral AGE (Rotavirüs vb.). Antibiyotiksiz, ORS + Çinko + Probiyotik ile izle.</li>
           <li><strong>Yeşil / Kötü Kokulu Dışkı:</strong> Hızlı bağırsak pasajı veya <em>Paraziter (Giardiasis)</em> enfeksiyon kuşkusu; düzelmezse gaita mikroskopisi iste.</li>
           <li><strong>Kanlı / Mukuslu Dışkı:</strong> Bebekte ağlama krizi, kusma veya 'çilek jölesi' dışkı varsa invajinasyon (acil USG). Ateşsiz kanlı ishalde STEC düşün: antibiyotik ve ishal kesici verme, HÜS açısından izle. Ateşli dizanteride kültür al, pediatriyle planla.</li>
           <li><strong>⚠️ Yeşil / Safralı Kusmuk:</strong> DİKKAT! Bu gastroenterit değildir; aksi kanıtlanana kadar mekanik barsak obstrüksiyonu, invajinasyon veya volvulustur (Acil Çocuk Cerrahisi!).</li>
         </ul>
 
-        <p style="margin-top: 8px;"><strong>2. Cidi Hatalar & Kırmızı Çizgiler:</strong></p>
+        <p style="margin-top: 8px;"><strong>2. Ciddi Hatalar & Kırmızı Çizgiler:</strong></p>
         <ul>
           <li><strong>Metpamid YASAK:</strong> Çocuklarda akut tortikolis, boyun kasılması ve okülojirik kriz yapar!</li>
           <li><strong>İshal Kesici (Loperamid) YASAK:</strong> Toksik megakolon ve paralitik ileusa neden olur. Klinik gereklilik halinde şiddetli AGE'de pediatriste danışılarak Raxerin verilebilir </li>
@@ -2267,6 +2256,7 @@
         </ul>
 
         <p style="margin-top: 8px;"><strong>3. Kan Gazı & Bikarbonat (HCO₃) Kriterleri:</strong></p>
+        <p>Dehidratasyon derecesi klinik skorla belirlenir; HCO₃ yalnız destekleyicidir.</p>
         <ul>
           <li><strong>HCO₃ &ge; 20:</strong> Hafif tablo, oral hidrasyon (GE-Oral) yeterli.</li>
           <li><strong>HCO₃ 18:</strong> Orta dehidratasyon,izotonik sıvı (%0.9 NaCl veya Ringer laktat) kullanılır; 1/2 veya 1/3 gibi hipotonik sıvı verilmez.</li>
@@ -2279,11 +2269,12 @@
           <li>Göz kürelerinde çökme, turgor &gt; 2 sn, kapiller dolum &gt; 3 sn, 6 saattir idrar çıkarmama (anüri), letarji/uykuya meyil veya safralı kusma varlığında damar yolu açık tutularak acilen <strong>Pediatri Uzmanı / Çocuk Cerrahisi</strong> olan merkeze sevk edilir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> ESPGHAN/ESPID 2014 Çocuk AGE Kılavuzu; AAP 2018 İzotonik İdame Sıvı Kılavuzu</p>
     </div>
     <!-- ERİŞKİN BULANTI-KUSMA & AKUT GASTROENTERİT (AGE) KARTI -->
   </section>
   <section class="print-card" id="kart-pediatrik-alerji-urtiker">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/pediatrik-alerji-urtiker">doctoremin.com/pediatrik-alerji-urtiker</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/pediatrik-alerji-urtiker">doctoremin.com/pediatrik-alerji-urtiker</a> · Son düzenleme: 12.12.2026</p>
     <div id="pediatrik-urtiker-atopi" class="card">
   <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8px;">
     <div>
@@ -2312,7 +2303,7 @@
 
     <p style="margin: 6px 0 4px 0; font-weight: 600; color: #1e293b;">3. Alternatif Yeni Kuşak Antihistaminikler (&gt; 2 Yaş Güvenli):</p>
     <ul style="margin: 0 0 8px 0; padding-left: 18px; font-size: 0.88rem; color: #334155; line-height: 1.5;">
-      <li><strong>Setirizin / Levosetirizin (Zyrtec 5 mg/5 ml şurup / Crebros süspansiyon / Xyzal çözelti):</strong> 2–6 yaş: 1x2.5 mg (1/2 ölçek); &gt; 6 yaş: 1x5–10 mg akşam (veya Zyrtec şurup 1x2.5–5 ml).</li>
+      <li><strong>Setirizin / Levosetirizin (Zyrtec 5 mg/5 ml şurup / Crebros süspansiyon / Xyzal çözelti):</strong> 2–6 yaş: 2x2.5 mg (1/2 ölçek); &gt; 6 yaş: 1x5–10 mg akşam (veya Zyrtec şurup 1x2.5–5 ml).</li>
       <li><strong>Desloratadin (Aerius 0.5 mg/ml şurup / Deloday 0.5 mg/ml şurup):</strong> 1–5 yaş: 1x1.25 mg (1/2 ölçek - 2.5 ml); 6–11 yaş: 1x2.5 mg (1 ölçek - 5 ml).</li>
       <li><strong>Pediatrik Feniramin maleat (Avil 15 mg süspansiyon):</strong> 1–3 yaş: 2x1/2 ölçek; 3–12 yaş: 2x1 ölçek.</li>
       <li><strong>Topikal Pruritus Tedavisi:</strong> Kalamin + Difenhidramin (Kalmosan losyon) veya Mepiramin maleat (Stilex jel / Fenistil jel) 2-3x1 yüzeysel uygulama.</li>
@@ -2333,13 +2324,14 @@
       </li>
     </ul>
   </div>
-</div>
+  <p class="kaynaklar"><strong>Kaynaklar:</strong> EAACI/GA²LEN 2022 Ürtiker Kılavuzu; EAACI Anafilaksi Kılavuzu 2021</p>
+    </div>
 
     
 <!-- BURUN KANAMASI (EPİSTAKSİS) KARTI -->
   </section>
   <section class="print-card" id="kart-pediatrik-dokuntulu-hastaliklar">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/pediatrik-dokuntulu-hastaliklar">doctoremin.com/pediatrik-dokuntulu-hastaliklar</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/pediatrik-dokuntulu-hastaliklar">doctoremin.com/pediatrik-dokuntulu-hastaliklar</a> · Son düzenleme: 12.12.2026</p>
     <div id="pediatrik-dokuntu" class="card">
       <div class="card-head">
         <div>
@@ -2357,7 +2349,9 @@
           </li>
           <li>
             <strong>Viral Ekzantemler (6. Hastalık, El-Ayak-Ağız vb.):</strong><br>
-            Antibiyotik ve sistemik antiviral verilmez. Ağız içi lezyonlar için aft jeli, bol hidrasyon ve kaşıntı varsa antihistaminik (Zyrtec/Deloday) verilir.
+            Antibiyotik ve sistemik antiviral verilmez. Ağız içi lezyonlar için aft jeli, bol hidrasyon ve kaşıntı varsa antihistaminik (Zyrtec/Deloday) verilir.<br>
+            &bull; <strong>5 günden uzun ateş + döküntü: Kawasaki düşünülür</strong> (konjonktivit, dudak çatlaması/çilek dil, el-ayak ödemi, servikal lenfadenopati); koroner anevrizma riski nedeniyle aynı gün pediatriye yönlendirilir.<br>
+            &bull; <strong>Ateş + öksürük, burun akıntısı veya konjonktivit + makülopapüler döküntü: kızamık düşünülür</strong>; hasta izole edilir, bildirim zorunludur.
           </li>
           <li><strong>Asiviral Krem Kuralı:</strong> Rutin döküntülere sürülmez; yalnızca dudak/mukozal Herpes simpleks (uçuk) vezikülünde lokal uygulanır.</li>
         </ol>
@@ -2365,14 +2359,15 @@
       <div class="box-degilsen">
         <h2>EMİN DEĞİLSEN</h2>
         <ul>
-          <li><strong>Bardak Testi (Cam Bardak Basısı):</strong> Döküntünün üzerine şeffaf bardak bastırıldığında solmuyorsa (peteşi, purpura, ekimoz) bu masum viral ekzantem değildir; <strong>Meningokoksemi veya Trombositopeni (ITP/Lösemi)</strong> alarmıdır! Derhal yatış ve sevk planla.</li>
+          <li><strong>Bardak Testi (Cam Bardak Basısı):</strong> Döküntünün üzerine şeffaf bardak bastırıldığında solmuyorsa (peteşi, purpura, ekimoz) bu masum viral ekzantem değildir; <strong>Meningokoksemi veya Trombositopeni (ITP/Lösemi)</strong> alarmıdır! <strong>Ateşle birlikte basmakla solmayan döküntüde meningokoksemi kabul edilir:</strong> Sevk beklenmeden ilk doz <strong>seftriakson (çocukta 80-100 mg/kg, erişkinde 2 g; IV veya IM)</strong> yapılır, ardından 112 ile sevk edilir. Antibiyotik saati sevk formuna yazılır.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> AHA 2017 Kawasaki Hastalığı Bildirisi; NICE NG240 (2024) Menenjit ve Meningokok Hastalığı</p>
     </div>
    <!-- 1. RENAL KOLİK, GLOB VEZİKAL & SONDA YÖNETİMİ (REVİZE) -->
   </section>
   <section class="print-card" id="kart-bas-agrisi-migren">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/bas-agrisi-migren">doctoremin.com/bas-agrisi-migren</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/bas-agrisi-migren">doctoremin.com/bas-agrisi-migren</a> · Son düzenleme: 12.12.2026</p>
     <div id="bas-agrisi-migren" class="card">
       <div class="card-head">
         <div>
@@ -2386,10 +2381,11 @@
         <h2>EMİN'SEN</h2>
         <ol>
           <li>
-            <strong>Acil Migren Kokteyli (Altın Standart):</strong><br>
+            <strong>Acil Migren Kokteyli:</strong><br>
             &bull; 100 cc SF içine <strong>Deksketoprofen (Arveles 50 mg ampul)</strong> IV infüzyon.<br>
             &bull; <em>+</em> <strong>Metoklopramid (Metpamid 10 mg ampul) IV:</strong> Yalnızca bulantıyı kesmez; santral dopamin blokajıyla migren atağını doğrudan kırar.<br>
-            &bull; <em>Dirençli olguda:</em> Magnezyum sülfat (1–2 g IV 15–20 dk infüzyon) vazodilatasyon ve NMDA blokajıyla atağı kırmada yardımcı olabilir.
+            &bull; <em>Dirençli olguda:</em> Magnezyum sülfat (1–2 g IV 15–20 dk infüzyon) vazodilatasyon ve NMDA blokajıyla atağı kırmada yardımcı olabilir.<br>
+            &bull; Orta-ağır atakta oral triptan (ör. sumatriptan 50-100 mg) ilk seçenektir; KAH ve kontrolsüz HT'de verilmez. Nüksü azaltmak için deksametazon 10 mg IV eklenebilir.
           </li>
           <li>
             <strong>Küme (Cluster) Baş Ağrısı Yönetimi:</strong><br>
@@ -2428,13 +2424,14 @@
           </li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> AHS 2021 Akut Migren Tedavisi Konsensusu</p>
     </div>
 
 
     <!-- 5. ARPACIK & BLEFARİT PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-bell-paralizisi">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/bell-paralizisi">doctoremin.com/bell-paralizisi</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/bell-paralizisi">doctoremin.com/bell-paralizisi</a> · Son düzenleme: 12.12.2026</p>
     <div id="bell-paralizisi-fasyal" class="card">
       <div class="card-head">
         <div>
@@ -2455,7 +2452,7 @@
           <li>
             <strong>Sistemik Kortikosteroid Protokolü (İlk 72 Saatte):</strong><br>
             &bull; <strong>Metilprednizolon (Prednol 16 mg tb):</strong> Başlangıçta <strong>1 mg/kg/gün</strong> sabah tek doz tok (Standart erişkinde ~60 mg/gün = 4 tablet Prednol 16 mg).<br>
-            &bull; <em>Doz Azaltma Şeması:</em> 5 gün tam doz (60 mg) &rarr; sonraki 3 gün 32 mg &rarr; sonraki 3 gün 16 mg &rarr; sonraki 3 gün 8 mg şeklinde kademeli azaltılarak 12-14 günde kesilir.<br>
+            &bull; <em>Doz Azaltma Şeması:</em> 5 gün tam doz (60 mg) &rarr; sonraki 3 gün 32 mg &rarr; sonraki 3 gün 16 mg &rarr; sonraki 3 gün 8 mg şeklinde kademeli azaltılarak 12-14 günde kesilir. Kulakta/damakta vezikül (Ramsay Hunt) varsa KBB'ye danışılır.<br>
             &bull; <em>Gastroproteksiyon:</em> Lansoprazol (Lansor 30 mg) 1x1 aç karnına.
           </li>
           <li>
@@ -2474,13 +2471,14 @@
           <li><strong>Diyabetik Hastada Glukoz Takibi:</strong> Yüksek doz sistemik steroid hiperglisemik krizi tetikleyebilir; diyabetik hastalarda kan şekeri yakın izlenmelidir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> AAO-HNSF 2013 Bell Paralizisi Kılavuzu</p>
     </div>
 
 
     <!-- 3. TİNEA (MANTAR) & ALOPESİ AREATA PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-kafa-ici-basinc-artisi">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/kafa-ici-basinc-artisi">doctoremin.com/kafa-ici-basinc-artisi</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/kafa-ici-basinc-artisi">doctoremin.com/kafa-ici-basinc-artisi</a> · Son düzenleme: 12.12.2026</p>
     <div id="kibas-protokolu" class="card">
       <div class="card-head">
         <div>
@@ -2497,7 +2495,7 @@
         <div class="subhead" style="color: var(--red-text);">1. Anında Pozisyon & Havayolu:</div>
         <ol>
           <li><strong>Yatak Başı:</strong> Yatak başını <strong>30 derece yükselt</strong>. Boynu nötral pozisyonda tut (Venöz dönüşü engelleyecek boyunluk sıkılığı ve rotasyondan kaçın!).</li>
-          <li><strong>Havayolu:</strong> GKS &le; 8 ise aspirasyonu ve hiperkapniyi önlemek için derhal <strong>RSI ile entübe et</strong>. Hipoksi (SpO₂ &lt; %90) ve Hiperkapni (PaCO₂ &gt; 45) beyin damarlarını genişleterek KİBAS'ı azdırır.</li>
+          <li><strong>Havayolu:</strong> GKS &le; 8 ise aspirasyonu ve hiperkapniyi önlemek için derhal <strong>RSI ile entübe et</strong>. Hipoksi (SpO₂ &lt; %90) ve Hiperkapni (PaCO₂ &gt; 45) beyin damarlarını genişleterek KİBAS'ı azdırır. Herniasyon bulgusunda kısa süreli hiperventilasyon (PaCO₂ 30-35) köprü olabilir.</li>
         </ol>
 
         <div class="subhead" style="color: #1e3a8a; margin-top: 12px;">2. Ozmotik Tedavi (Biri Tercih Edilir):</div>
@@ -2511,12 +2509,9 @@
             <em>VEYA</em> <strong>%3 Hipertonik Salin (NaCl) [Hipotansif / Politravmada İLK TERCİH]:</strong><br>
             <strong>150 - 250 ml IV bolus</strong> (15 dakikada). Tansiyonu düşürmeden kafa içi basıncı hızla çeker.
           </li>
-          <li>
-            <strong>Furosemid (Lasix 20-40 mg IV):</strong> Yalnızca volüm fazlalığı olan veya tansiyonu yüksek hastalarda eklenebilir (Hipotansif hastada kesinlikle verilmez!).
-          </li>
         </ol>
 
-        <div class="subhead" style="color: #854d0e; margin-top: 12px;">⚠️ KIRMIZI ÇİZGİLER (HAYATİ TUZAKLAR):</div>
+        <div class="subhead" style="color: #854d0e; margin-top: 12px;">⚠️ KIRMIZI ÇİZGİLER:</div>
         <ul style="color: #854d0e; font-size: 0.85rem;">
           <li><strong>KİBAS Şüphesinde LP YASAK:</strong> Papilödem veya tek taraflı kitle etkisi varken lomber ponksiyon yapılırsa tonsiller herniasyon (foramen magnuma beyin fıtıklaşması) ve ani ölüm gelişir!</li>
           <li><strong>Hipotansiyona İzin Verme:</strong> KİBAS'ta Serebral Perfüzyon Basıncı = OAB - KİB formülüdür. Tansiyon düşerse beyin dokusu anında iskemiye girer; sistolik &gt; 100-110 mmHg tutulmalıdır.</li>
@@ -2533,11 +2528,12 @@
         </ul>
         <p style="margin-top: 8px;"><strong>2. KÖTÜLEŞİRSE: 112 KKM & Beyin Cerrahisi (Acil Kraniyotomi):</strong> Ozmotik tedavi ve entübasyon eşliğinde acil Beyin BT ve dekompresif cerrahi için 112 KKM ile 3. Basamak Nöroşirürji merkezine sevk edilir.</p>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> Brain Trauma Foundation 2016 (4. Baskı)</p>
     </div>
     <!-- PREEKLAMPSİ & EKLAMPSİ KARTI -->
   </section>
   <section class="print-card" id="kart-vertigo-hints">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/vertigo-hints">doctoremin.com/vertigo-hints</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/vertigo-hints">doctoremin.com/vertigo-hints</a> · Son düzenleme: 12.12.2026</p>
     <div id="vertigo-protokolu" class="card">
       <div class="card-head">
         <div>
@@ -2564,16 +2560,17 @@
       <div class="box-degilsen">
         <h2>EMİN DEĞİLSEN</h2>
         <ul>
-          <li><strong>HINTS Muayenesi (İnme Taraması):</strong> Yön değiştiren nistagmus (sağa bakınca sağa, sola bakınca sola vuran), vertikal nistagmus veya normal baş-itme (Head-Impulse) testi <strong>SANTRAL (Serebellar/Beyin Sapı İskemisi)</strong> alarmıdır!</li>
+          <li><strong>HINTS Muayenesi (İnme Taraması):</strong> Yön değiştiren nistagmus (sağa bakınca sağa, sola bakınca sola vuran), vertikal nistagmus veya normal baş-itme (Head-Impulse) testi <strong>SANTRAL (Serebellar/Beyin Sapı İskemisi)</strong> alarmıdır! Çarpık bakış (skew) testi de yapılır; HINTS yalnız sürekli vertigo + nistagmusta geçerlidir.</li>
           <li><strong>Nörolojik Defisit:</strong> Disartri (konuşma bozukluğu), disfaji (yutma güçlüğü), diplopi veya dismetri (ataksi) eşlik ediyorsa acil Beyin/Diffüzyon MR ve Nöroloji konsültasyonu iste.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> AAO-HNSF 2017 BPPV Kılavuzu</p>
     </div>
 
     <!-- 2. ORAL PAMUKÇUK PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-ari-akrep-yilan-sokmalari">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/ari-akrep-yilan-sokmalari">doctoremin.com/ari-akrep-yilan-sokmalari</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/ari-akrep-yilan-sokmalari">doctoremin.com/ari-akrep-yilan-sokmalari</a> · Son düzenleme: 12.12.2026</p>
     <div id="sokmalar-protokolu" class="card">
       <div class="card-head">
         <div>
@@ -2605,7 +2602,7 @@
         <ol start="4">
           <li><strong>Lokal Bakım:</strong> Yıkama + Soğuk uygulama (Ağrıyı ve zehir yayılımını azaltır) + Tetanoz profilaksisi.</li>
           <li><strong>Monitörizasyon & EKG:</strong> Otonomik fırtına (hipertansiyon/taşikardi, terleme) veya miyokardit gelişebilir.</li>
-          <li><strong>Akrep Antiserumu:</strong> Sistemik otonomik semptomu olan veya çocuk hastalara 1-2 flakon antivenom SF içinde yavaş infüzyonla verilir.</li>
+          <li><strong>Akrep Antiserumu:</strong> Sistemik bulgusu olan hastaya (çocukta eşik düşük tutulur, UZEM 114'e danış) 1-2 flakon antivenom SF içinde yavaş infüzyonla verilir.</li>
         </ol>
 
         <div class="subhead" style="color: #374151; margin-top: 12px;">3. Yılan Isırığı (Vipera türleri - Engerek):</div>
@@ -2628,13 +2625,14 @@
         <p><strong>1. Kırmızı Bayraklar:</strong> Ani bilinç bulanıklığı, spontan diş eti/GİS kanamaları, uzamış INR/aPTT, hematüri, akut akciğer ödemi veya taşikardi/bradikardi atakları.</p>
         <p style="margin-top: 8px;"><strong>2. KÖTÜLEŞİRSE: 112 KKM & Toksikoloji / YBÜ:</strong> İlerleyici nekrozu, koagülopatisi veya solunum/dolaşım depresyonu olan hastalar antivenom ve yoğun bakım imkanı olan 3. Basamak merkeze acil sevk edilir.</p>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> EAACI Anafilaksi Kılavuzu 2021; WHO Yılan Isırığı Kılavuzu 2016</p>
     </div>
 
 
     <!-- 2. HAYVAN ISIRIKLARI & KUDUZ/TETANOZ PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-eriskin-urtiker-alerji">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/eriskin-urtiker-alerji">doctoremin.com/eriskin-urtiker-alerji</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/eriskin-urtiker-alerji">doctoremin.com/eriskin-urtiker-alerji</a> · Son düzenleme: 12.12.2026</p>
     <div id="eriskin-urtiker-alerji" class="card">
   <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8px;">
     <div>
@@ -2685,10 +2683,11 @@
       </li>
     </ul>
   </div>
-</div>
+  <p class="kaynaklar"><strong>Kaynaklar:</strong> EAACI/GA²LEN 2022 Ürtiker Kılavuzu</p>
+    </div>
   </section>
   <section class="print-card" id="kart-hayvan-isiriklari-kuduz-tetanoz">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/hayvan-isiriklari-kuduz-tetanoz">doctoremin.com/hayvan-isiriklari-kuduz-tetanoz</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/hayvan-isiriklari-kuduz-tetanoz">doctoremin.com/hayvan-isiriklari-kuduz-tetanoz</a> · Son düzenleme: 12.12.2026</p>
     <div id="hayvan-isiriklari-protokolu" class="card">
       <div class="card-head">
         <div>
@@ -2714,7 +2713,7 @@
             <strong>Doz:</strong> <strong>İnsan kaynaklı (HRIG): 20 IU/kg</strong> (At kaynaklı varsa 40 IU/kg).
           </li>
           <li>
-            <strong>Uygulama Yeri (HAYATİ KURAL):</strong><br>
+            <strong>Uygulama Yeri:</strong><br>
             Hesaplanan dozun <strong>mümkün olan tamamı YARA İÇİNE ve ÇEVRESİNE</strong> infiltre edilir. (Gluteusa yapılmaz! Emilmez ve korumaz). Artan miktar olursa deltoid veya uyluğa (aşının yapılmadığı karşı ekstremiteye) IM enjekte edilir.
           </li>
         </ol>
@@ -2728,8 +2727,8 @@
           </li>
           <li><strong>Tetanoz Profilaksisi:</strong> Kirli yara kabul edilir; aşı takvimine göre Tetanoz aşısı +- TIG yapılır.</li>
           <li>
-            <strong>Profilaktik Antibiyotik (Zorunlu):</strong><br>
-            <em>Pasteurella multocida</em> florası için: <strong>Amoksisilin-Klavulanat (Klavunat 1000 mg tb) 2x1</strong> (Çocukta 40-50 mg/kg/gün) 5-7 gün.
+            <strong>Profilaktik Antibiyotik (Kedi, el, derin/delici yara, immünsüpresyonda):</strong><br>
+            <em>Pasteurella multocida</em> florası için: <strong>Amoksisilin-Klavulanat (Klavunat 1000 mg tb) 2x1</strong> (Çocukta 40-50 mg/kg/gün) 3-5 gün.
           </li>
         </ol>
       </div>
@@ -2744,13 +2743,14 @@
           <li><em>Kemirgen / Tavşan İstisnası:</em> Fare, sıçan, hamster, tavşan ısırıklarında kılavuzlara göre kuduz profilaksisi gerekmez (tetanoz ve antibiyotik yeterlidir).</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> T.C. Sağlık Bakanlığı Kuduz Profilaksi Rehberi 2019; IDSA 2014 Deri ve Yumuşak Doku Enfeksiyonları</p>
     </div>
 
 
     <!-- 3. ÖLÜ MUAYENESİ & POSTMORTEM BULGULAR PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-yanik-yonetimi">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/yanik-yonetimi">doctoremin.com/yanik-yonetimi</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/yanik-yonetimi">doctoremin.com/yanik-yonetimi</a> · Son düzenleme: 12.12.2026</p>
     <div id="yanik-protokolu" class="card">
       <div class="card-head">
         <div>
@@ -2795,7 +2795,7 @@
           <li>Hesaplanan sıvının <strong>ilk yarısı ilk 8 saatte</strong>, kalan yarısı sonraki 16 saatte verilir. İdrar çıkış hedefi erişkinde 0.5 ml/kg/saat, çocukta 1 ml/kg/saattir.</li>
         </ul>
 
-        <div class="subhead" style="color: #854d0e; margin-top: 12px;">⚠️ KIRMIZI ÇİZGİLER (HAYATİ YANIK TUZAKLARI):</div>
+        <div class="subhead" style="color: #854d0e; margin-top: 12px;">⚠️ KIRMIZI ÇİZGİLER:</div>
         <ul style="color: #854d0e; font-size: 0.85rem;">
           <li><strong>Profilaktik Oral Antibiyotik VERME:</strong> Rutin Amoklavin vb. verilmesi süperenfeksiyon ve dirençli bakteri gelişimini tetikler. Enfeksiyon kanıtı (selülit, püy, ateş) yoksa sistemik antibiyotik başlanmaz.</li>
           <li><strong>Yaraya Rifampin Ampul Kırma:</strong> Rifampisin direncini patlatır ve yatağı kırmızıya boyayarak yara takibini imkansız kılar.</li>
@@ -2820,13 +2820,15 @@
           <li><strong>İnhalasyon Yanığı:</strong> Kapalı alanda kalma, burun kıllarında yanma, isli balgam, ses kısıklığı (Acil profilaktik entübasyon gerektirebilir!).</li>
           <li><strong>Elektrik ve Kimyasal Yanıklar:</strong> EKG takibi ve cerrahi debritman için doğrudan sevk edilmelidir.</li>
           <li><strong>Sirkumferansiyel Yanıklar:</strong> Kol, bacak veya göğsü çepeçevre saran yanıklar kompartman sendromu ve solunum kısıtlılığı açısından eskarotomi gerektirir.</li>
+                    <li><strong>İstismar şüphesi:</strong>  Öyküyle uyumsuz yanık, eldiven/çorap tarzı simetrik haşlanma, sınırları keskin sigara yanıkları, gecikmiş başvuru. Çocuk korunur, sosyal hizmet/çocuk koruma birimine haber verilir ve adli bildirim yapılır</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> Parkland Formülü (Baxter, 1968)</p>
     </div>
     <!-- DİYABETİK KETOASİDOZ (DKA) KARTI -->
   </section>
   <section class="print-card" id="kart-akut-batin">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/akut-batin">doctoremin.com/akut-batin</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/akut-batin">doctoremin.com/akut-batin</a> · Son düzenleme: 12.12.2026</p>
     <div id="akut-batin" class="card">
       <div class="card-head">
         <div>
@@ -2847,7 +2849,7 @@
             &bull; <em>Pediatrik:</em> 20 ml/kg SF IV bolus.
           </li>
           <li>
-            <strong>Güvenli Analjezi (Eski Yasak Kalktı!):</strong><br>
+            <strong>Güvenli Analjezi:</strong><br>
             Hastayı kıvrandırmak muayeneyi zorlaştırır. <strong>Parasetamol (Parol 1 g IV)</strong> veya düşük doz <strong>Tramadol (Contramal 50 mg IV yavaş)</strong> peritonit bulgularını maskelemez; istemli defansı kırarak hekimin gerçek istemsiz defansı ayırt etmesini kolaylaştırır.
           </li>
           <li>
@@ -2865,12 +2867,13 @@
           <li><strong>KÖTÜLEŞİRSE: 112 KKM & Genel Cerrahi:</strong> Çift damar yolu açık, idrar sondası ve NGS takılı halde ameliyathane ve yoğun bakım altyapısı bulunan merkeze acil sevk koordine edilir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> WSES 2022 Akut Mezenter İskemi Kılavuzu; Cochrane 2011 Akut Karın Ağrısında Analjezi</p>
     </div>
 
     <!-- 4. ŞİDDETLİ AĞRI & OPİOİD KARTI -->
   </section>
   <section class="print-card" id="kart-eriskin-akut-gastroenterit">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/eriskin-akut-gastroenterit">doctoremin.com/eriskin-akut-gastroenterit</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/eriskin-akut-gastroenterit">doctoremin.com/eriskin-akut-gastroenterit</a> · Son düzenleme: 12.12.2026</p>
     <div id="eriskin-age" class="card">
       <div class="card-head">
         <div>
@@ -2954,7 +2957,7 @@
     <!-- 1. PEDİATRİK ÜSYE, KRUP & ATEŞ KARTI -->
   </section>
   <section class="print-card" id="kart-gastrit-reflu-dispepsi">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/gastrit-reflu-dispepsi">doctoremin.com/gastrit-reflu-dispepsi</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/gastrit-reflu-dispepsi">doctoremin.com/gastrit-reflu-dispepsi</a> · Son düzenleme: 12.12.2026</p>
     <div id="gastrit-reflu-protokolu" class="card">
       <div class="card-head">
         <div>
@@ -2982,7 +2985,7 @@
             <br>&bull; <em>Pediatrik Antasit (Talcid süsp):</em> 2-12 yaş için 3-4x1 ölçek (5 ml); yetişkinde Talcid çiğneme tb 3x1-2.
           </li>
           <li>
-            <strong>Gebelik & Emzirme:</strong> PPI'lar kısıtlanır; mekanik bariyer oluşturan <strong>Antasit Şurup</strong> gebelikte en güvenli tercihtir.
+            <strong>Gebelik & Emzirme:</strong> İlk tercih mekanik bariyer oluşturan <strong>Antasit Şurup</strong> gebelikte en güvenli tercihtir. Yetmezse omeprazol kullanılabilir.
           </li>
         </ol>
       </div>
@@ -2993,11 +2996,12 @@
           <li><strong>Alarm Bulguları:</strong> Kilo kaybı, disfaji (yutma güçlüğü), melena veya inatçı kusma varlığında Endoskopi planlanmalıdır.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> ACG 2022 GÖRH Kılavuzu</p>
     </div>
     <!-- 1. PERİFERİK VERTİGO PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-hemoroid-anal-fissur">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/hemoroid-anal-fissur">doctoremin.com/hemoroid-anal-fissur</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/hemoroid-anal-fissur">doctoremin.com/hemoroid-anal-fissur</a> · Son düzenleme: 12.12.2026</p>
     <div id="hemoroid-anal-fissur" class="card">
       <div class="card-head">
         <div>
@@ -3048,18 +3052,19 @@
           <li><strong>Malignite Uyarısı:</strong> 50 yaş üstü ilk kez rektal kanama tarifleyen her hastaya "basurdur" denilmeden kolonoskopi önerilmelidir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> ASCRS 2018 Hemoroid Kılavuzu</p>
     </div>
 
 
     <!-- 4. DİAPER DERMATİT & PİŞİK PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-h-pylori-eradikasyonu">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/h-pylori-eradikasyonu">doctoremin.com/h-pylori-eradikasyonu</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/h-pylori-eradikasyonu">doctoremin.com/h-pylori-eradikasyonu</a> · Son düzenleme: 12.12.2026</p>
     <div id="helikobakter-pylori-eradikasyon" class="card">
       <div class="card-head">
         <div>
           <h1>HELICOBACTER PYLORI ERADİKASYON PROTOKOLÜ</h1>
-          <div style="font-size: 0.8rem; color: var(--text-sub);">Helipak Standart Rejim, Penisilin Alerjisi Ayrımı & 14 Gün Disiplini</div>
+          <div style="font-size: 0.8rem; color: var(--text-sub);">Bizmutlu Dörtlü İlk Tercih, Penisilin Alerjisi Ayrımı & 14 Gün Disiplini</div>
         </div>
         <button class="btn-print" onclick="window.print()">Yazdır / PDF</button>
       </div>
@@ -3072,16 +3077,11 @@
             Endoskopik hızlı üreaz testi, Üre nefes testi veya dışkıda antijen pozitifliği gösterilmiş semptomatik dispepsi veya peptik ülser hastalarında başlanır.
           </li>
           <li>
-            <strong>Standart Eradikasyon Paketi (Helipak Tedavi Paketi):</strong><br>
-            &bull; Sabah 1 blister, akşam 1 blister olmak üzere <strong>Günde 2x1 blister</strong> yemeklerden önce alınır.<br>
-            &bull; <em>Blister İçeriği (Her Dozda):</em><br>
-            - Lansoprazol 30 mg (PPI)<br>
-            - Klaritromisin 500 mg (Makrolid)<br>
-            - Amoksisilin 1000 mg (Geniş spektrumlu penisilin)<br>
-            &bull; <em>Tedavi Süresi:</em> <strong>Tam 14 gün</strong> kesintisiz devam edilmelidir (erken bırakılması kalıcı makrolid direncine yol açar).
+            <strong>İLK TERCİH: 14 GÜNLÜK BİZMUTLU DÖRTLÜ TEDAVİ:</strong> PPI 2x1 + Bizmut subsitrat 120 mg 4x1 + Tetrasiklin 500 mg 4x1 + Metronidazol 500 mg 3x1, tam 14 gün.<br>
+            &bull; Helipak (sabah-akşam 1 blister, 14 gün) yalnızca klaritromisin duyarlılığı gösterilmişse.
           </li>
           <li>
-            <strong>Hasta Bilgilendirmesi:</strong> Klaritromisine bağlı metalik tat hissi, hafif bulantı ve dışkıda yumuşama sık görülen tolere edilebilir yan etkilerdir; tedavi kesilmemelidir.
+            <strong>Hasta Bilgilendirmesi:</strong> Bizmut dili ve dışkıyı siyaha boyar (zararsız); metronidazolle alkol yasak. Metalik tat ve bulantı sık; tedavi kesilmez.
           </li>
         </ol>
       </div>
@@ -3089,15 +3089,16 @@
       <div class="box-degilsen">
         <h2>EMİN DEĞİLSEN</h2>
         <ul>
-          <li><strong>⚠️ PENİSİLİN ALERJİSİNDE HELİPAK KONTRENDİKEDİR:</strong> Helipak içindeki Amoksisilin şiddetli anafilaksi riski yaratır. Penisilin alerjisi olan bireylerde <strong>Bizmut Subsalisilat + Metronidazol 500 mg 3x1 + Tetrasiklin 500 mg 4x1 + PPI</strong> içeren 4'lü rejim tercih edilmelidir.</li>
+          <li><strong>⚠️ Penisilin alerjisinde Helipak verilmez;</strong> bizmutlu dörtlü aynen uygulanır. Gebede ve 8 yaş altında tetrasiklin kontrendike; çocukta H. pylori için pediatriye danış.</li>
           <li><strong>Eradikasyon Teyidi:</strong> Tedavi tamamlandıktan en az 4 hafta sonra (ve PPI kullanımı kesildikten 2 hafta sonra) kontrol testiyle kür belgelenmelidir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> Maastricht VI / Florence Konsensusu 2022</p>
     </div>
     <!-- ACİL SERVİSTE EN SIK KULLANILAN İLAÇLAR & GÜVENLİK PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-konstipasyon">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/konstipasyon">doctoremin.com/konstipasyon</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/konstipasyon">doctoremin.com/konstipasyon</a> · Son düzenleme: 12.12.2026</p>
     <div id="konstipasyon-protokolu" class="card">
       <div class="card-head">
         <div>
@@ -3119,10 +3120,10 @@
             <em>⚠️ B.T. Enema (Sodyum Fosfat) &lt; 2 yaşta KONTRENDİKEDİR! Masif hipokalsemi ve kardiyak arrest yapar.</em>
           </li>
           <li>
-            <strong>2 - 12 Yaş:</strong> B.T. Enema çocuk boyu (67.5 ml) veya Libalaks tüp rektal.
+            <strong>2-4 yaş:</strong> çocuk boyu fosfat enemanın YARISI; <strong>5-11 yaş:</strong> 1 çocuk boyu; <strong>&ge; 12 yaş:</strong> erişkin boy. 24 saatte 1'den fazla verilmez.
           </li>
           <li>
-            <strong>Erişkin:</strong> B.T. Enema (135 ml) / E.S. Enema 1 şişe rektal (Sol yan yatarak uygulanır, 5-10 dk tutulması önerilir).
+            <strong>Erişkin:</strong> B.T. Enema (135 ml) / E.S. Enema 1 şişe rektal (Sol yan yatarak uygulanır, 5-10 dakika tutulur.) İleri yaş, böbrek yetersizliği, dehidratasyon ve kalp yetersizliğinde fosfat enema yerine gliserin veya mikrolavman tercih edilir.
           </li>
         </ol>
 
@@ -3191,7 +3192,7 @@
    <!-- AKUT AJİTASYON, ALKOL & MADDE YÖNETİMİ PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-dismenore-pelvik-agri">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/dismenore-pelvik-agri">doctoremin.com/dismenore-pelvik-agri</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/dismenore-pelvik-agri">doctoremin.com/dismenore-pelvik-agri</a> · Son düzenleme: 12.12.2026</p>
     <div id="dismenore-protokolu" class="card">
       <div class="card-head">
         <div>
@@ -3222,12 +3223,13 @@
           <li><strong>Over Kist Rüptürü / Torsiyonu:</strong> Ağrı tek taraflı, ani başlangıçlı ve şiddetliyse acil Pelvik USG ve Kadın Doğum konsültasyonu planla.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> ACOG Committee Opinion 760 (2018)</p>
     </div>
 
     <!-- 6. GASTRİT & REFLÜ PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-gebelikte-bulanti-kusma">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/gebelikte-bulanti-kusma">doctoremin.com/gebelikte-bulanti-kusma</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/gebelikte-bulanti-kusma">doctoremin.com/gebelikte-bulanti-kusma</a> · Son düzenleme: 12.12.2026</p>
     <div id="gebelik-bulanti" class="card">
       <div class="card-head">
         <div>
@@ -3241,7 +3243,7 @@
         <ol>
           <li>
             <strong>1. Basamak Oral Tercih (Kılavuz Altın Standardı):</strong><br>
-            <strong>Doksilamin süksinat + Piridoksin B6 (Pradoxa / Unisom B6 tb):</strong> Gece yatmadan 2 tablet (gerekirse sabah ve öğleden sonra 1'er tablet eklenebilir).
+            <strong>Doksilamin süksinat 10 mg + piridoksin 10 mg (Türkiye'de Prilam DR):</strong> Gece yatmadan 2 tablet; yetmezse sabah 1 tablet eklenir. Sonraki artış KÜB'deki şemaya göre yapılır.
           </li>
           <li>
             <strong>Acil Servis Parenteral Rahatlatma:</strong><br>
@@ -3261,12 +3263,13 @@
           <li><strong>Yatış Kriterleri:</strong> %5'ten fazla kilo kaybı, idrarda 3-4 pozitif keton, elektrolit çöküşü varlığında Kadın Doğum servisine yatırılmalıdır.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> ACOG Practice Bulletin 189 (2018)</p>
     </div>
 
     <!-- 5. AKUT DİŞ AĞRISI & ODONTOJENİK APSE KARTI -->
   </section>
   <section class="print-card" id="kart-idrar-yolu-enfeksiyonu">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/idrar-yolu-enfeksiyonu">doctoremin.com/idrar-yolu-enfeksiyonu</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/idrar-yolu-enfeksiyonu">doctoremin.com/idrar-yolu-enfeksiyonu</a> · Son düzenleme: 12.12.2026</p>
     <div id="iye-protokolu" class="card">
   <div class="card-head">
     <div>
@@ -3301,7 +3304,7 @@
     <div class="subhead" style="color: #1e3a8a; margin-top: 12px;">2. Akut Komplike İYE & Piyelonefrit (Ateş, Yan Ağrısı, KVAH (+), Yüksek CRP):</div>
     <ol start="4">
       <li>
-        <strong>Öncelik Üroloji Görüşü & Yatış:</strong> Ateş + KVAH (+) + Yüksek CRP tablosunda altta yatan <strong>üretra/üreter taşı (obstrüktif üropati) olasılığı yüksektir</strong>. Öncelik <strong>Üroloji konsültasyonu</strong> ve yatış endikasyonunun değerlendirilmesidir.
+        <strong>Piyelonefritte antibiyotikten önce idrar kültürü alınır.</strong> Ayaktan oral tedavi planlanıyorsa ilk doz <strong>IV seftriakson 1 g</strong> yapılır, tedavi kültüre göre düzenlenir. Taş öyküsü, renal kolik, tek böbrek, erkek hasta, ürosepsis veya 48-72 saatte yanıtsızlıkta obstrüksiyon için USG yapılır; tıkanıklık varsa acil üroloji (drenaj). Öncelik <strong>Üroloji konsültasyonu</strong> ve yatış endikasyonunun değerlendirilmesidir.
       </li>
       <li>
         <strong>Ayaktan Oral Tedavi (Genel durumu iyi, yatış verilmeyen olguda):</strong><br>
@@ -3352,11 +3355,12 @@
       <li>Oral alamayan, inatçı kusan, hipotansif (Sepsis/Ürosepsis kuşkusu), anürik veya taş/tıkanıklık zemininde gelişen piyelonefrit olguları ilk doz Seftriakson 1-2 g IV yapılarak acilen <strong>Üroloji / Yoğun Bakım</strong> olan merkeze sevk edilir.</li>
     </ul>
   </div>
-</div>
+  <p class="kaynaklar"><strong>Kaynaklar:</strong> EAU 2024 Ürolojik Enfeksiyonlar Kılavuzu</p>
+    </div>
     <!-- KONSTİPASYON, GAZ & DİSPEPSİ KARTI -->
   </section>
   <section class="print-card" id="kart-mastit-paronisi">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/mastit-paronisi">doctoremin.com/mastit-paronisi</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/mastit-paronisi">doctoremin.com/mastit-paronisi</a> · Son düzenleme: 12.12.2026</p>
     <div id="mastit-paronisi-meme-catlagi" class="card">
       <div class="card-head">
         <div>
@@ -3394,11 +3398,12 @@
           <li><strong>Paronişi Apsesi:</strong> Tırnak dibinde sarı-beyaz iltihap birikmişse bistüri ucuyla nazikçe açılıp drene edilmeden antibiyotik tek başına etkili olmaz.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> ABM Protokol #36 (2022)</p>
     </div>
     <!-- 1. KONJONKTİVİT & PEDİATRİK GÖZ ENFEKSİYONU PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-renal-kolik-glob-vezikale">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/renal-kolik-glob-vezikale">doctoremin.com/renal-kolik-glob-vezikale</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/renal-kolik-glob-vezikale">doctoremin.com/renal-kolik-glob-vezikale</a> · Son düzenleme: 12.12.2026</p>
     <div id="renal-kolik" class="card">
       <div class="card-head">
         <div>
@@ -3440,13 +3445,15 @@
           <li><strong>⚠️ TRAVMAYA SEKONDER MEATUS KANAMASINDA SONDA YASAKTIR:</strong> Pelvik travma veya perineye darbe sonrası penil uçta/meatusda kan sızıntısı ya da hematom varsa üretra rüptürü kuşkusuyla <strong>sonda KESİNLİKLE takılmaz!</strong> <em>(Medikal piyelonefrit/taş kaynaklı spontan hematüride ise sonda takılması kontrendike değildir).</em></li>
           <li><strong>TAŞ + ATEŞ (&ge; 38°C) = ÜROSEPSİS ACİLİ:</strong> Tıkanmış böbrek arkasındaki idrar enfektedir. Bu hasta asla reçeteyle evine gönderilemez; acil Double-J stent veya Perkütan Nefrostomi ile drenaj yapılmazsa hasta septik şoktan ölür!</li>
           <li><strong>Rebound Varsa Taş Değildir:</strong> Taş kıvrandırır ama karında tahta gibi sertlik veya rebound yapmaz. Rebound varsa Akut Batın (Apandisit, Aort Disseksiyonu/Rüptürü, Dış Gebelik) düşünülmelidir.</li>
+          <li><strong>50 yaş üstünde ilk kez renal kolik tablosu</strong>, hipotansiyon, senkop veya pulsatil kitle varsa <strong>rüptüre abdominal aort anevrizması</strong> yatak başı USG veya BT ile dışlanır. AAA rüptürü periton bulgusu olmadan da gelebilir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> EAU 2024 Ürolitiyazis Kılavuzu</p>
     </div>
    <!-- 2. GENEL ZEHİRLENMELER & DEKONTAMİNASYON (SADE & NET) -->
   </section>
   <section class="print-card" id="kart-kucuk-cerrahi-cikik-reduksiyonu">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/kucuk-cerrahi-cikik-reduksiyonu">doctoremin.com/kucuk-cerrahi-cikik-reduksiyonu</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/kucuk-cerrahi-cikik-reduksiyonu">doctoremin.com/kucuk-cerrahi-cikik-reduksiyonu</a> · Son düzenleme: 12.12.2026</p>
     <div id="kucuk-cerrahi-ve-reduksiyon" class="card">
       <div class="card-head">
         <div>
@@ -3461,13 +3468,13 @@
         <h2>EMİN'SEN</h2>
         
         <p style="color: var(--red-text); font-weight: bold; margin-bottom: 8px;">
-          ⚠️ REDÜKSİYONDA DEĞİŞMEZ SIRA: 1. Nörovasküler Muayene &rarr; 2. Grafi &rarr; 3. Ortopedi Konsültasyonu / Onayı &rarr; 4. Redüksiyon &rarr; 5. Kontrol Grafisi + Nörovasküler Kontrol.
+          ⚠️ REDÜKSİYONDA SIRA: 1. Nörovasküler muayene ve kayıt &rarr; 2. Grafi &rarr; 3. Ortopedi konsültasyonu &rarr; 4. Hastadan/veliden yazılı aydınlatılmış onam (işlem, riskler, alternatifler) &rarr; 5. Analjezi/sedasyon ve monitörizasyon &rarr; 6. Redüksiyon &rarr; 7. Kontrol grafisi, nörovasküler kontrol ve kayıt. Nabızsız veya iskemik ekstremitede grafi beklenmeden ortopediyle hemen görüşülür.
         </p>
 
         <div class="subhead" style="color: var(--red-text);">1. DADI DİRSEĞİ (RADIUS BAŞI SUBLÜKSASYONU):</div>
         <ul>
-          <li><strong>Protokol:</strong> İki yönlü dirsek grafisi çekilir, ortopedi görüşü/onayı alınır.</li>
-          <li><strong>Manevra:</strong> Kol ekstansiyondayken başparmak doğrudan radius başı üzerine konur. Ön kol hafif eksternal rotasyona (supinasyona) zorlanırken dirseğe fleksiyon-ekstansiyon yaptırılır; parmak altında "klik" hissi alınır.</li>
+          <li><strong>Protokol:</strong> Tipik öyküde grafi şart değildir; travma/şişlik varsa grafi ve ortopedi görüşü.</li>
+          <li><strong>Manevra:</strong> Kol ekstansiyondayken başparmak doğrudan radius başı üzerine konur. Ön kol hafif eksternal rotasyona (supinasyona) zorlanırken dirseğe fleksiyon-ekstansiyon yaptırılır; parmak altında "klik" hissi alınır. Alternatif: hiperpronasyon manevrası (başarısı daha yüksek).</li>
           <li><strong>Eldiven Balonu Testi:</strong> İşlem biter bitmez aileye şişirttirilen eldiven balonu çocuğa uzatılır. Çocuk o kolunu kaldırıp balonu tuttuğu an eklem oturmuştur; atel/askı gerekmez. Tebrikler, ailenin gözünde kahramansınız! :)</li>
         </ul>
 
@@ -3500,11 +3507,12 @@
           <li><strong>Kritik Abseler:</strong> Nazolabial tehlikeli üçgen ve perianal abseler acilde açılmaz; KBB ve Genel Cerrahi'ye yönlendirilir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> Cochrane 2017 Dadı Dirseği Redüksiyonu</p>
     </div>
     <!-- 1. NAZAL DEKONJESTAN & RİNİT PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-kesi-sutur-atel">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/kesi-sutur-atel">doctoremin.com/kesi-sutur-atel</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/kesi-sutur-atel">doctoremin.com/kesi-sutur-atel</a> · Son düzenleme: 12.12.2026</p>
     <div id="kesi-sutur-protokolu" class="card">
       <div class="card-head">
         <div>
@@ -3521,12 +3529,12 @@
         <ol>
           <li>
             <strong>Aritmal %2 (Düz Lidokain - Kırmızı Kutu):</strong><br>
-            Her bölgeye güvenli. Standart erişkinde tek seferde <strong>en fazla 2 - 3 ampul</strong> kullan.
+            Her bölgeye güvenli. <strong>En fazla 4.5 mg/kg</strong> (adrenalinli 7 mg/kg); erişkinde ~2-3 ampul.
           </li>
           <li>
             <strong>Jetokain (Adrenalinli Lidokain):</strong><br>
             Kanamayı azaltır, etkisi uzun sürer. Saçlı deri ve gövdede idealdir.<br>
-            <em>⚠️ KESİN YASAK: Parmak ucu, burun, kulak memesi ve penise ASLA yapılmaz! (Kangren yapar).</em>
+            <em>⚠️ Parmak ucu, burun, kulak memesi ve peniste düz lidokain tercih et.</em>
           </li>
           <li>
             <strong>Citanest %2 (Prilokain):</strong><br>
@@ -3565,8 +3573,8 @@
 
         <div class="subhead" style="color: #065f46; margin-top: 12px;">4. Tetanoz Aşı Şeması (Hızlı Karar):</div>
         <ol start="9">
-          <li><strong>Temiz/Basit Kesi:</strong> Son aşı 10 yılı geçmişse sadece 1 doz aşı vur.</li>
-          <li><strong>Kirli/Paslı/Topraklı Kesi:</strong> Son aşı 5 yılı geçmişse 1 doz aşı. Aşı geçmişi yoksa/bilmiyorsa: <strong>1 Doz Aşı + Tetanoz Serumu (TIG 250 IU)</strong> farklı kollardan vurulur.</li>
+          <li><strong>Temiz ve küçük yara:</strong> 3 doz tamam ve son doz 10 yılı geçmişse 1 doz Td. Aşı öyküsü bilinmiyor veya &lt; 3 doz ise Td yapılır ve seri tamamlanır (0, 1. ay, 6-12. ay).</li>
+          <li><strong>Kirli/Paslı/Topraklı Kesi:</strong> Son aşı 5 yılı geçmişse 1 doz aşı. Kirli/derin yarada aşı öyküsü bilinmiyor veya &lt; 3 doz ise: <strong>Td + insan tetanoz immünglobulini 250 IU</strong>, farklı ekstremitelere; seri tamamlanır.</li>
         </ol>
       </div>
 
@@ -3582,7 +3590,7 @@
         <p style="margin-top: 8px;"><strong>2. İlaç damara kaçtı / LAST (Nöbet ve Arrest):</strong></p>
         <ul>
           <li>Lokal yaparken hasta birden "ağzımda metal tadı var, kulaklarım çınlıyor" dedi, ardından nöbet geçirdi veya arrest oldu.</li>
-          <li><strong>Tanı:</strong> Lokal Anestezik Zehirlenmesi. <strong>Antidot:</strong> <strong>%20 İntralipid</strong> 1.5 ml/kg bolus verilir.</li>
+          <li><strong>Tanı:</strong> Lokal Anestezik Zehirlenmesi. <strong>Antidot:</strong> <strong>%20 İntralipid</strong> 1.5 ml/kg bolus verilir. Ardından 0.25 ml/kg/dk infüzyon.</li>
         </ul>
 
         <p style="margin-top: 8px;"><strong>3. Atel sonrası Kompartman Uyarısı:</strong></p>
@@ -3590,11 +3598,12 @@
           <li>Atel yaptığın hasta "parmaklarım uyuşuyor, dayanılmaz ağrım var" diyorsa veya parmakları soğuk/nabızsızsa <strong>bandajı hemen makasla boydan boya kes!</strong> Bekletme, acil Ortopedi'ye haber ver.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> ASRA 2020 Lokal Anestezik Toksisitesi Kontrol Listesi</p>
     </div>
 <!-- ACİL KÜÇÜK CERRAHİ & ÇIKIK REDÜKSİYON KARTI -->
   </section>
   <section class="print-card" id="kart-kas-iskelet-agrisi-gut">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/kas-iskelet-agrisi-gut">doctoremin.com/kas-iskelet-agrisi-gut</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/kas-iskelet-agrisi-gut">doctoremin.com/kas-iskelet-agrisi-gut</a> · Son düzenleme: 12.12.2026</p>
     <div id="kas-iskelet-agrilari" class="card">
       <div class="card-head">
         <div>
@@ -3619,17 +3628,19 @@
             &bull; <em>Çocuk / Travmatik Hematom:</em> Mukopolisakkarit (Hirudoid jel) 2-3x1 yüzeysel uygulanır.
           </li>
           <li>
-            <strong>Doğurganlık Çağındaki Kadın / Erkek İçin Kas Gevşetici Güvenli Alternatifler:</strong><br>
+            <strong>Doğurganlık Çağındaki Kadın / Erkekte Tiyokolşikosid Yerine Seçenekler:</strong><br>
+            &bull; <em>⚠️ Bu ilaçların gebelikte güvenlilik verisi yetersizdir; gebe/emziren hastada kullanılmadan önce bireysel değerlendirilir.</em><br>
               &bull; <strong>Propifenazon kombinasyonu (Parol plus tb):</strong> 3x1 tok.<br>
             &bull; <strong>Feniramidol (Cabral 400 mg tb):</strong> 3x1 tok.<br>
-            &bull; <strong>Klorzoksazon kombinasyonu (Parafon tb):</strong> 3x1 tok.<br>
+            &bull; <strong>Klorzoksazon kombinasyonu (Parafon tb):</strong> 3x1 tok (nadiren ağır karaciğer hasarı yapabilir; karaciğer hastalığında kullanılmaz).<br>
             &bull; <em>Romatizmal Eklem / Osteoartrit:</em> Parasetamol 3x500 mg veya Meloksikam (Melox 7.5 - 15 mg tb) 1x1 tok.
           </li>
           <li>
             <strong>Akut Gut Atağı (Podagra / 1. MTP Tutulumu):</strong><br>
             &bull; <strong>Kolşisin (Kolsin 0.5 mg drj):</strong> Önce 1 mg (2 draje), 1 saat sonra 0.5 mg (1 draje); sonra günde 2-3x1 draje.<br>
             &bull; <em>+ Güçlü NSAİİ:</em> Naproksen (Apranax Fort 550 mg) 2x1 tok veya İndometazin (Endol 25 mg) 3x1.<br>
-            &bull; <em>Böbrek yetmezliği öyküsünde:</em> Kısa süreli oral Metilprednizolon (Prednol 16-32 mg/gün).
+            &bull; <em>Böbrek yetmezliği öyküsünde:</em> Kısa süreli oral Metilprednizolon (Prednol 16-32 mg/gün).<br>
+            &bull; <strong>⚠️ Kolşisin; klaritromisin, eritromisin, azol antifungaller, siklosporin, verapamil veya diltiazem kullanan hastaya verilmez</strong> (ölümcül toksisite). KrCl &lt; 30 mL/dk'da doz azaltılır veya steroid tercih edilir.
           </li>
         </ol>
       </div>
@@ -3637,19 +3648,20 @@
       <div class="box-degilsen">
         <h2>EMİN DEĞİLSEN</h2>
         <ul>
-          <li><strong>⚠️ AKUT GUTTA ALLOPURİNOL TUZAĞI:</strong> Atak esnasında Allopurinol / ürik asit düşürücü <strong>KESİNLİKLE YENİ BAŞLANMAZ!</strong> Ürik asiti aniden dalgalandırarak atağı daha da alevlendirir. Hasta önceden kullanıyorsa kesilmez, sadece yeni başlanmaz.</li>
+          <li><strong>⚠️ AKUT GUTTA ALLOPURİNOL TUZAĞI:</strong> Acilde allopurinol / ürat düşürücü yeni başlanmaz. Hasta önceden kullanıyorsa kesilmez, sadece yeni başlanmaz.</li>
           <li><strong>⚠️ EMA & TİTCK (TİYOKOLŞİKOZİD KONTRENDİKASYONU):</strong> Metaboliti (M2) anöploidi yapar. Hamilelerde, emzirenlerde ve korunmayan doğurgan kadınlarda <strong>KESİNLİKLE KONTRENDİKEDİR!</strong> Erkeklerde spermatogenez hasarı riski vardır.</li>
           <li><strong>KAUDA EKUİNA SENDROMU ALARMI:</strong> İdrar/gaita inkontinansı veya retansiyonu, perianal duyu kaybı (eyer tarzı anestezi) veya bacakta ilerleyici motor kayıp varsa kas spazmı denilip gönderilemez; acil MR ve Beyin Cerrahisi gerektirir!</li>
           <li><strong>Septik Artrit Şüphesi:</strong> Tek eklemde aşırı ısı, kızarıklık ve efüzyon varsa Ortopedi ponksiyonuyla eklem sıvısı görülmeden basit gut/artrit denilip NSAİİ ile geçiştirilemez.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> ACR 2020 Gut Kılavuzu</p>
     </div>
 
 
    <!-- 4. KÜÇÜK CERRAHİ, SÜTÜR, ATEL & LOKAL ANESTEZİ PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-siddetli-agri-opioid">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/siddetli-agri-opioid">doctoremin.com/siddetli-agri-opioid</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/siddetli-agri-opioid">doctoremin.com/siddetli-agri-opioid</a> · Son düzenleme: 12.12.2026</p>
     <div id="siddetli-agri-opioid" class="card">
       <div class="card-head">
         <div>
@@ -3671,7 +3683,7 @@
             <strong>25 - 50 mg IM</strong> veya 100 cc SF içinde çok yavaş IV infüzyon.
           </li>
           <li>
-            <strong>Fentanil (En Güvenli Kardiyak Tercih):</strong> 25 - 50 mcg IV yavaş puşe (Hipotansiyon yapmaz, hızlı etki eder).
+            <strong>Fentanil (En Güvenli Kardiyak Tercih):</strong> 25 - 50 mcg IV yavaş puşe (Hemodinamiyi daha az etkiler, hızlı etki eder).
           </li>
         </ol>
       </div>
@@ -3687,7 +3699,7 @@
     <!-- 5. METABOLİK ASİDOZ KARTI -->
   </section>
   <section class="print-card" id="kart-akut-glokom-krizi">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/akut-glokom-krizi">doctoremin.com/akut-glokom-krizi</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/akut-glokom-krizi">doctoremin.com/akut-glokom-krizi</a> · Son düzenleme: 12.12.2026</p>
     <div id="glokom-protokolu" class="card">
       <div class="card-head">
         <div>
@@ -3735,13 +3747,14 @@
         <p><strong>1. Klasik Klinik Bulgular:</strong> Şiddetli tek taraflı göz/baş ağrısı, bulantı-kusma, ışık etrafında haleler görme, taş gibi sert palpasyon veren göz küresi, fiks yarı-dilatere pupil ve korneal bulanıklık (ödem).</p>
         <p style="margin-top: 8px;"><strong>2. KÖTÜLEŞİRSE: 112 KKM & Acil Göz Konsültasyonu:</strong> Basınç düşürülmezse saatler içinde kalıcı optik sinir atrofisi gelişir. İlk medikal müdahale sonrası acilen <strong>Lazer İridotomi</strong> için Göz Hastalıkları uzmanına sevk edilir.</p>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> AAO 2020 Primer Açı Kapanması PPP</p>
     </div>
 
 
     <!-- 2. KİBAS KARTI -->
   </section>
   <section class="print-card" id="kart-arpacik-blefarit">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/arpacik-blefarit">doctoremin.com/arpacik-blefarit</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/arpacik-blefarit">doctoremin.com/arpacik-blefarit</a> · Son düzenleme: 12.12.2026</p>
     <div id="blefarit-arpacik" class="card">
       <div class="card-head">
         <div>
@@ -3779,7 +3792,7 @@
     <!-- 1. NORADRENALİN İNFÜZYON KARTI -->
   </section>
   <section class="print-card" id="kart-goz-travmalari-kaynak-isigi">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/goz-travmalari-kaynak-isigi">doctoremin.com/goz-travmalari-kaynak-isigi</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/goz-travmalari-kaynak-isigi">doctoremin.com/goz-travmalari-kaynak-isigi</a> · Son düzenleme: 12.12.2026</p>
     <div id="goz-travma-protokolu" class="card">
     <div class="card-head">
       <div>
@@ -3813,7 +3826,7 @@
     <!-- 4. TANSİYON PNÖMOTORAKS KARTI (ACİL RESÜSİTASYON) -->
   </section>
   <section class="print-card" id="kart-akut-otitis-media">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/akut-otitis-media">doctoremin.com/akut-otitis-media</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/akut-otitis-media">doctoremin.com/akut-otitis-media</a> · Son düzenleme: 12.12.2026</p>
     <div id="akut-otitis-media" class="card">
       <div class="card-head">
         <div>
@@ -3856,7 +3869,7 @@
     <!-- 3. ÖZOFAGUS VARİS KANAMASI PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-burun-kanamasi-epistaksis">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/burun-kanamasi-epistaksis">doctoremin.com/burun-kanamasi-epistaksis</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/burun-kanamasi-epistaksis">doctoremin.com/burun-kanamasi-epistaksis</a> · Son düzenleme: 12.12.2026</p>
     <div id="burun-kanamasi-protokolu" class="card">
       <div class="card-head">
         <div>
@@ -3898,7 +3911,7 @@
     <!-- 1. BÖCEK, AKREP & YILAN SOKMALARI PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-dis-agrisi-odontojenik-apse">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/dis-agrisi-odontojenik-apse">doctoremin.com/dis-agrisi-odontojenik-apse</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/dis-agrisi-odontojenik-apse">doctoremin.com/dis-agrisi-odontojenik-apse</a> · Son düzenleme: 12.12.2026</p>
     <div id="odontojenik-enfeksiyon" class="card">
       <div class="card-head">
         <div>
@@ -3936,7 +3949,7 @@
     <!-- 1. BİLİNÇ BULANIKLIĞI & AKUT ZEHİRLENME YÖNETİMİ -->
   </section>
   <section class="print-card" id="kart-eriskin-usye-bronsit-pnomoni">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/eriskin-usye-bronsit-pnomoni">doctoremin.com/eriskin-usye-bronsit-pnomoni</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/eriskin-usye-bronsit-pnomoni">doctoremin.com/eriskin-usye-bronsit-pnomoni</a> · Son düzenleme: 12.12.2026</p>
     <div id="eriskin-solunum" class="card">
       <div class="card-head">
         <div>
@@ -3993,7 +4006,8 @@
             <strong>Bakteriyel Tonsillit (Eksuda) / Sinüzit (Yüzde dolgunluk hissi):</strong><br>
             &bull; <strong>Amoksisilin-Klavulanat (Klavunat / Amoklavin 1000 mg tb):</strong> 2x1 tok (7 gün).<br>
             &bull; <em>Alternatifler:</em> Sefuroksim aksetil (Aksef 500 mg tb 2x1) veya hap yutamayanlarda Sefaklor (Cec 500 mg efervesan tb 2x1).<br>
-            &bull; <em>Penisilin Alerjisi:</em> Klaritromisin (Klamer 500 mg tb 2x1, 7-10 gün).
+            &bull; <em>Penisilin Alerjisi:</em> Klaritromisin (Klamer 500 mg tb 2x1, 7-10 gün).<br>
+            &bull; GAS tonsillitinde klavulanat gerekmez: amoksisilin 1 g 2x1 veya penisilin V (10 gün) ya da tek doz Benzatin penisilin (Deposilin) 1.200.000 IU IM.
           </li>
           <li>
             <strong>Toplumda Kazanılmış Pnömoni (Hafif-Orta Ayaktan):</strong><br>
@@ -4033,11 +4047,12 @@
           <li>CURB-65 skoru &ge; 2 olan, oral alımı bozulmuş, hipoksemik ve yaşlı hastalar ilk doz parenteral antibiyotik (Seftriakson 1-2 g IV) ve oksijen desteğiyle 112 KKM üzerinden Göğüs Hastalıkları / Dahiliye yataklı servisine sevk edilir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> IDSA 2012 GAS Farenjit ve Sinüzit Kılavuzları</p>
     </div>
     <!-- YANIK YÖNETİMİ & PANSUMAN KARTI -->
   </section>
   <section class="print-card" id="kart-kulakta-yabanci-cisim">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/kulakta-yabanci-cisim">doctoremin.com/kulakta-yabanci-cisim</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/kulakta-yabanci-cisim">doctoremin.com/kulakta-yabanci-cisim</a> · Son düzenleme: 12.12.2026</p>
     <div id="kulak-yabanci-cisim" class="card">
       <div class="card-head">
         <div>
@@ -4073,7 +4088,7 @@
 <!-- 2. KAS-İSKELET AĞRILARI, MİYALJİ, ARTRALJİ & GUT ATAK-->
   </section>
   <section class="print-card" id="kart-nazal-dekonjestan-rinit">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/nazal-dekonjestan-rinit">doctoremin.com/nazal-dekonjestan-rinit</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/nazal-dekonjestan-rinit">doctoremin.com/nazal-dekonjestan-rinit</a> · Son düzenleme: 12.12.2026</p>
     <div id="nazal-dekonjestan-rinit" class="card">
       <div class="card-head">
         <div>
@@ -4113,6 +4128,7 @@
           <li><strong>Kardiyovasküler Kontrendikasyon:</strong> Sistemik emilime bağlı sempatik stimülasyon nedeniyle kontrolsüz hipertansiyon, taşiaritmi veya dar açılı glokomu olan olgularda topikal sempatomimetik dekonjestanlar dikkatli kullanılmalı veya kaçınılmalıdır.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> ARIA 2019</p>
     </div>
 
 
@@ -4121,7 +4137,7 @@
     <!-- 3. ORAL AFTÖZ STOMATİT & HSV PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-oral-aft-stomatit">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/oral-aft-stomatit">doctoremin.com/oral-aft-stomatit</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/oral-aft-stomatit">doctoremin.com/oral-aft-stomatit</a> · Son düzenleme: 12.12.2026</p>
     <div id="oral-aft-mukozit" class="card">
       <div class="card-head">
         <div>
@@ -4163,7 +4179,7 @@
     <!-- 4. VERRUKA (SİĞİL) & NASIR YÖNETİMİ -->
   </section>
   <section class="print-card" id="kart-otitis-eksterna">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/otitis-eksterna">doctoremin.com/otitis-eksterna</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/otitis-eksterna">doctoremin.com/otitis-eksterna</a> · Son düzenleme: 12.12.2026</p>
     <div id="otitis-eksterna" class="card">
       <div class="card-head">
         <div>
@@ -4194,12 +4210,13 @@
           <li><strong>Diyabetik ve Yaşlı Hastada İnatçı Ağrı:</strong> Yaşlı, kontrolsüz diyabetik veya immünsüpresif hastada şiddetli, temporal kemiğe yayılan kulak ağrısı ve granülasyon dokusu varsa <strong>Malign Otitis Eksterna (Kafa Tabanı Osteomiyeliti)</strong> düşünülmeli; acil KBB yatışı ve parenteral antipsödomonal tedavi planlanmalıdır.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> AAO-HNSF 2014 Otitis Eksterna Kılavuzu</p>
     </div>
 
     <!-- 4. GEBELİKTE BULANTI-KUSMA PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-akne-retinoid">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/akne-retinoid">doctoremin.com/akne-retinoid</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/akne-retinoid">doctoremin.com/akne-retinoid</a> · Son düzenleme: 12.12.2026</p>
     <div id="akne-vulgaris-retinoid" class="card">
       <div class="card-head">
         <div>
@@ -4215,7 +4232,7 @@
           <li>
             <strong>İnflamatuar / Püstüler Akne (Gündüz Tedavisi):</strong><br>
             &bull; <strong>Benzoil Peroksit %5 (Aksil krem):</strong> Sabahları lezyonlara ince tabaka sürülür (giysilerde renk açabilir).<br>
-            &bull; <em>Alternatif:</em> Klindamisin %1 (Cleocin-T / Klindan solüsyon) 2x1.
+            &bull; <em>Alternatif:</em> Klindamisin %1 (Cleocin-T / Klindan solüsyon) 2x1. (Tek başına değil, benzoil peroksitle birlikte; aksi halde direnç gelişir.)
           </li>
           <li>
             <strong>Komedonel / Dirençli Akne (Gece Tedavisi - GEBE DEĞİLSE):</strong><br>
@@ -4232,17 +4249,18 @@
       <div class="box-degilsen">
         <h2>EMİN DEĞİLSEN</h2>
         <ul>
-          <li><strong>⚠️ RETİNOİDLER GEBELİKTE KESİNLİKLE KONTRENDİKEDİR:</strong> Tretinoin ve İsotretinoin preparatları teratojeniktir (bebekte kraniyofasiyal ve kardiyak anomali riski). <strong>Gebe kadınlara ve gebelik şüphesi olanlara ASLA reçete edilmez!</strong></li>
+          <li><strong>⚠️ RETİNOİDLER GEBELİKTE KESİNLİKLE KONTRENDİKEDİR:</strong> Tretinoin ve İsotretinoin preparatları teratojeniktir (bebekte kraniyofasiyal ve kardiyak anomali riski). <strong>Gebe kadınlara ve gebelik şüphesi olanlara ASLA reçete edilmez!</strong> Gebelikte tedavi kararını dermatoloji verir.</li>
           <li><strong>Akne Fulminans / Kistik Akne Şüphesi:</strong> Ateş ve eklem ağrısıyla seyreden derin kistik lezyonlar acilde kremle geçiştirilemez; sistemik tedavi için Cildiye uzmanına sevk edilir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> AAD 2024 Akne Kılavuzu</p>
     </div>
 
 
     <!-- 2. EKZEMA & DERMATİT PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-doku-onarimi-hematom">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/doku-onarimi-hematom">doctoremin.com/doku-onarimi-hematom</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/doku-onarimi-hematom">doctoremin.com/doku-onarimi-hematom</a> · Son düzenleme: 12.12.2026</p>
     <div id="cilt-onarim-hematom" class="card">
       <div class="card-head">
         <div>
@@ -4280,7 +4298,7 @@
     <!-- 1. AKNE VULGARİS & RETİNOİD PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-ekzema-dermatit">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/ekzema-dermatit">doctoremin.com/ekzema-dermatit</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/ekzema-dermatit">doctoremin.com/ekzema-dermatit</a> · Son düzenleme: 12.12.2026</p>
     <div id="ekzema-kontakt-dermatit" class="card">
       <div class="card-head">
         <div>
@@ -4320,13 +4338,14 @@
           <li><strong>Egzema Herpetikum Şüphesi:</strong> Ekzemalı alanda birdenbire zımba deliği gibi küçük su toplayan kabarcıklar (vezikül) belirirse steroid derhal kesilmeli, acil sistemik antiviral (Asiklovir) düşünülmelidir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> AAD 2023 Atopik Dermatit Kılavuzu</p>
     </div>
 
 
     <!-- 3. SEBOREİK DERMATİT PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-zona-herpes-zoster">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/zona-herpes-zoster">doctoremin.com/zona-herpes-zoster</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/zona-herpes-zoster">doctoremin.com/zona-herpes-zoster</a> · Son düzenleme: 12.12.2026</p>
     <div id="herpes-zoster-zona" class="card">
       <div class="card-head">
         <div>
@@ -4371,7 +4390,7 @@
     <!-- 2. BELL PARALİZİSİ PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-kil-kurdu">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/kil-kurdu">doctoremin.com/kil-kurdu</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/kil-kurdu">doctoremin.com/kil-kurdu</a> · Son düzenleme: 12.12.2026</p>
     <div id="enterobiyazis-kilkurdu" class="card">
       <div class="card-head">
         <div>
@@ -4415,7 +4434,7 @@
     <!-- 3. HEMOROİD & ANAL FİSSÜR PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-seboreik-dermatit">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/seboreik-dermatit">doctoremin.com/seboreik-dermatit</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/seboreik-dermatit">doctoremin.com/seboreik-dermatit</a> · Son düzenleme: 12.12.2026</p>
     <div id="seboreik-dermatit-kepek" class="card">
       <div class="card-head">
         <div>
@@ -4443,7 +4462,7 @@
       <div class="box-degilsen">
         <h2>EMİN DEĞİLSEN</h2>
         <ul>
-          <li><strong>⚠️ KETOKONAZOL İLE TESTOSTERON / DHT BASKILAMA RİSKİ:</strong> Ketokonazol(ketoral, konazol şampuan), steroid sentez enzimlerini inhibe eder. Saç dökülmesini önleme amacıyla aşırı miktarda kullanılması sistemik dolaşıma geçişe yol açabilir; <strong>libido kaybı, erektil disfonksiyon ve jinekomasti</strong> riskini tetikleyebilir Saç dökülmesinde kullanma endikasyonu için hastanın cildiye görüşü alması gerekir. Ayrıca yüksek miktarda çiğ yumurta akı tüketenlerde avidin miktarı artıp biotin'i (B7 vitamini) bağlar. Bu mekanizma da akılda tutulmalıdır.</li>
+          <li><strong>⚠️ KETOKONAZOL İLE TESTOSTERON / DHT BASKILAMA RİSKİ:</strong> Ketokonazol(ketoral, konazol şampuan), steroid sentez enzimlerini inhibe eder. Şampuanda sistemik emilim çok düşüktür; bu yan etkiler esas olarak oral ketokonazolle ilişkilidir. Saç dökülmesinde kullanma endikasyonu için hastanın cildiye görüşü alması gerekir. Ayrıca yüksek miktarda çiğ yumurta akı tüketenlerde avidin miktarı artıp biotin'i (B7 vitamini) bağlar. Bu mekanizma da akılda tutulmalıdır.</li>
           <li><strong>Sedef (Psöriyazis) Ayrımı:</strong> Lezyonlar saç çizgisini aşıp alına taşıyorsa, kalın gümüş rengi kabuklar varsa ve kaldırıldığında noktasal kanama (Auspitz belirtisi) oluyorsa basit seboreik dermatit değil Psöriyazis düşünülmelidir.</li>
         </ul>
       </div>
@@ -4453,7 +4472,7 @@
     <!-- 4. MAZTİT & PARONİŞİ PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-uyuz-sac-biti">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/uyuz-sac-biti">doctoremin.com/uyuz-sac-biti</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/uyuz-sac-biti">doctoremin.com/uyuz-sac-biti</a> · Son düzenleme: 12.12.2026</p>
     <div id="skabies-pedikulozis" class="card">
       <div class="card-head">
         <div>
@@ -4510,13 +4529,14 @@
           <li><strong>Norveç (Kabuklu) Uyuz Şüphesi:</strong> İmmünsüpresif veya yaşlı yatalak hastalarda yaygın kabuklanmayla seyreden son derece bulaşıcı hiperkeratotik formdur; oral İvermektin + Permetrin kombine edilmeli ve Cildiye kliniğine sevk edilmelidir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> IUSTI 2017 Avrupa Uyuz Kılavuzu</p>
     </div>
 
 
     <!-- 2. ENTEROBİYAZİS (KIL KURDU) PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-mantar-enfeksiyonu-tinea">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/mantar-enfeksiyonu-tinea">doctoremin.com/mantar-enfeksiyonu-tinea</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/mantar-enfeksiyonu-tinea">doctoremin.com/mantar-enfeksiyonu-tinea</a> · Son düzenleme: 12.12.2026</p>
     <div id="tinea-mantar-enfeksiyonlari" class="card">
       <div class="card-head">
         <div>
@@ -4531,8 +4551,8 @@
         <ol>
           <li>
             <strong>Tinea Korporis / Kruris / Pedis (Gövde, Kasık, Ayak Mantarı):</strong><br>
-            &bull; <strong>Topikal Antifungal Sprey/Krem:</strong> Terbinafin (Tekfin sprey) veya Oksikonazol (Oceral sprey/krem) günde 1-2 kez lezyon sınırlarının 2 cm dışına taşırılarak uygulanır (en az 2-3 hafta).<br>
-            &bull; <em>İnflamatuar / Kaşıntılı Lezyonda:</em> İsokonazol + Diflukortolon (Travazol krem) ilk birkaç gün günde 1 kez eklenebilir.
+            &bull; <strong>Topikal Antifungal Sprey/Krem:</strong> Terbinafin (Tekfin sprey) veya Oksikonazol (Oceral sprey/krem) günde 1-2 kez lezyon sınırlarının 2 cm dışına taşırılarak uygulanır (en az 2-3 hafta). Kasıkta ilk tercih klotrimazol (Canesten) veya sertakonazol (Zalain) krem.<br>
+            &bull; <em>İnflamatuar / Kaşıntılı Lezyonda:</em> Steroidli kombinasyon (Travazol) yalnız belirgin inflamasyonda, ilk birkaç gün.
           </li>
           <li>
             <strong>Yaygın / Dirençli Tinea Olgularında Oral Tedavi:</strong><br>
@@ -4563,7 +4583,7 @@
     <!-- 4. DOKU ONARIMI & HEMATOM PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-sigil-nasir">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/sigil-nasir">doctoremin.com/sigil-nasir</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/sigil-nasir">doctoremin.com/sigil-nasir</a> · Son düzenleme: 12.12.2026</p>
     <div id="verru-nasir-yonetimi" class="card">
       <div class="card-head">
         <div>
@@ -4604,7 +4624,7 @@
    <!-- 1. SKABİES (UYUZ) & PEDİKÜLOZİS (BİT) PROTOKOLÜ (AYRI & NET) -->
   </section>
   <section class="print-card" id="kart-ajitasyon-alkol">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/ajitasyon-alkol">doctoremin.com/ajitasyon-alkol</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/ajitasyon-alkol">doctoremin.com/ajitasyon-alkol</a> · Son düzenleme: 12.12.2026</p>
     <div id="ajitasyon-alkol-madde" class="card">
       <div class="card-head">
         <div>
@@ -4625,8 +4645,8 @@
             &nbsp;&nbsp;- <strong>Haloperidol (Norodol 5 mg ampul):</strong> 5 mg derin gluteal IM.<br>
             &nbsp;&nbsp;- <em>+</em> <strong>Midazolam (Dormicum 5 mg ampul):</strong> 5 mg IM (Diazem yerine Midazolam seç; IM emilimi hızlı ve güvenilirdir!).<br>
             &nbsp;&nbsp;<em>(15–20 dakikada sakinleşme sağlar; gerekirse 30 dk sonra tekrarlanabilir).</em><br>
-            &bull; <em>Damar Yolu Varsa Titrasyon:</em> Midazolam 2–2.5 mg yavaş IV puşe <em>VEYA</em> Diazepam 5–10 mg yavaş IV puşe (2–3 dakikada saf).<br>
-            &bull; <strong>⚠️ GERİATRİ / YAŞLI &amp; FRAİL HASTA (Doz Hayat Kurtarır):</strong> Yaşlıda 5 mg Norodol ve Dormicum <strong>asla verilmez; solunum arresti ve derin koma yapar!</strong> Başlangıç dozu: <strong>Haloperidol 0.5 – 1 mg IM/oral</strong> (maks 2 mg). Yaşlıda deliryumu derinleştiren ve paradoksal ajitasyon yapan benzodiazepinlerden kaçınılmalı; organik etiyoloji (İYE, SVO, pnömoni) tedavi edilmelidir.
+            &bull; <em>Damar Yolu Varsa Titrasyon:</em> Midazolam 2–2.5 mg yavaş IV puşe <em>VEYA</em> Diazepam 5–10 mg yavaş IV puşe (2–3 dakikada).<br>
+            &bull; <strong>⚠️ GERİATRİ / YAŞLI &amp; FRAİL HASTA (Doz Hayat Kurtarır):</strong> Yaşlıda 5 mg Norodol ve Dormicum <strong>asla verilmez; solunum arresti ve derin koma yapar!</strong> Başlangıç dozu: <strong>Haloperidol 0.5 – 1 mg IM/oral</strong> (maks 2 mg). Yaşlıda deliryumu derinleştiren ve paradoksal ajitasyon yapan benzodiazepinlerden kaçınılmalı; organik etiyoloji (İYE, SVO, pnömoni) tedavi edilmelidir. <strong>Parkinson hastalığı veya Lewy cisimcikli demansta haloperidol verilmez</strong> (ağır rijidite ve nöroleptik malign sendrom riski). Demanslı yaşlıda antipsikotikler mortaliteyi artırır; en düşük doz, en kısa süre ve QTc izlemi uygulanır.
           </li>
           <li>
             <strong>Akut Alkol İntoksikasyonu (Sarhoş Hasta Ajitasyonu):</strong><br>
@@ -4637,13 +4657,13 @@
           </li>
           <li>
             <strong>Alkol Yoksunluğu &amp; Deliryum Tremens (Alkolü Kesmiş Hasta):</strong><br>
-            &bull; <strong>Benzodiazepin Hayat Kurtarır (İlk Tercih!):</strong> Titreme, terleme, halüsinasyon veya nöbet varsa: <strong>Diazepam (Diazem 10 mg):</strong> 10 – 20 mg çok yavaş IV puşe (hasta sakinleşene ve hafif sedatize olana kadar her 10–15 dakikada bir tekrarlanabilir). Nöbet yoksa ve hasta oryante ise hafif/orta yoksunlukta oral diazepam verilir. Karaciğer yetmezliği olanlarda glukuronidasyonla atılan <strong>Lorazepam (1–2 mg)</strong> tercih edilir.<br>
+            &bull; <strong>Benzodiazepin Hayat Kurtarır (İlk Tercih!):</strong> Titreme, terleme, halüsinasyon veya nöbet varsa: <strong>Diazepam (Diazem 10 mg):</strong> 10 – 20 mg çok yavaş IV puşe (hasta sakinleşene ve hafif sedatize olana kadar her 10–15 dakikada bir tekrarlanabilir). Nöbet yoksa ve hasta oryante ise hafif/orta yoksunlukta oral diazepam verilir. Karaciğer yetmezliği olanlarda glukuronidasyonla atılan <strong>oral Lorazepam (1–2 mg)</strong> tercih edilir.<br>
             &bull; <strong>Tiamin Kuralı (Wernicke Ensefalopatisini Önleme):</strong> Tiamin (B1 Vitamini: Bemiks/Beheptal): 500 cc SF içine 8 ampul konur (200 mg tiamin), 30–45 dakikada infüzyonla gönderilir. Gereğinde psikiyatriye konsülte edilir.<br>
-            &bull; <strong>⚠️ Kritik Kural:</strong> Dekstrozlu (şekerli) mayi takılacaksa <strong>ÖNCE mutlaka Tiamin yapılmalıdır</strong>; yoksa akut Wernicke koması tetiklenir!
+            &bull; Dekstrozlu idame sıvısından önce tiamin vermek iyi uygulamadır; ancak <strong>hipoglisemi tedavisi bunun için bekletilmez</strong>.
           </li>
           <li>
             <strong>Madde Toksisitesi &amp; Antidot Protokolleri:</strong><br>
-            &bull; <em>Opioid (Eroin/Fentanil) Aşırı Dozu:</em> Koma + Miyozis (iğne ucu pupil) + Solunum Depresyonu ((< 8-10/dk)k) triadında antidot: <strong>Nalokson 0.4 – 2 mg IV/IM</strong> (solunum rahatlayana dek 2–3 dk'da bir tekrarlanır). Nalokson yarı ömrü kısa olduğundan hasta uyansa dahi <strong>en az 4–6 saat</strong> gözlem altında tutulmalıdır.<br>
+            &bull; <em>Opioid (Eroin/Fentanil) Aşırı Dozu:</em> Koma + Miyozis (iğne ucu pupil) + Solunum Depresyonu (< 8-10/dk) triadında antidot: <strong>Nalokson:</strong> 0.04-0.1 mg IV ile başla; solunum düzelene dek 2-3 dk'da bir dozu artırarak tekrarla. Apne/arrestte doğrudan 0.4 mg ve üzeri IV/IM. Nalokson yarı ömrü kısa olduğundan hasta uyansa dahi <strong>en az 4–6 saat</strong> gözlem altında tutulmalıdır.<br>
             &bull; <em>Sempatomimetikler (Metamfetamin, Kokain, Bonzai):</em> Ajitasyon, midriyazis, terleme, taşikardi, hipertansiyon ve göğüs ağrısında ilk tercih <strong>Diazepam 5–10 mg yavaş IV</strong>'dir. <strong>⚠️ Saf Beta Bloker (Dideral vb.) kesinlikle KONTRENDİKEDİR;</strong> karşılanmamış alfa vazokonstriksiyonu ile fatal hipertansif kriz ve miyokard enfarktüsü tetikler!<br>
             &bull; <em>Benzodiazepin Zehirlenmesi &amp; Flumazenil Tuzağı:</em> Acilde rutin <strong>Flumazenil (Anexate) kontrendikedir/önerilmez</strong>; kronik kullanıcıda veya trisiklik antidepresan alımında dirençli fatal status epileptikus atağını tetikler. Hava yolu güvencesi ve destek takip esastır.
           </li>
@@ -4665,7 +4685,7 @@
           <li><strong>Ölümcül Farmakolojik Hatalar:</strong>
             <br>&bull; <em>Norodol'ü Hızlı IV Puşe Yapmak:</em> Doza bağımlı QT uzaması ve ölümcül Torsades de Pointes riski taşır; standart yol daima derin <strong>IM</strong> olmalıdır.
             <br>&bull; <em>Diazemi Mayiye Katmak:</em> SF/Dekstroz torbasında presipite olur (kristalleşir); mikroemboli yapar ve sedasyon sağlamaz, doğrudan yavaş IV yapılmalıdır.
-            <br>&bull; <em>Tiaminsiz Şeker Vermek:</em> Kronik alkolikte glukoz metabolizması son tiamin depolarını tüketir ve hastayı kalıcı demans/Wernicke komasına sokar.
+            <br>&bull; <em>Tiamin dozu:</em> Profilakside 100-250 mg IV; Wernicke şüphesinde (konfüzyon, ataksi, oftalmopleji) 200-500 mg IV, günde 3 kez. Bemiks ampulü 25 mg tiamin içerir (8 ampul = 200 mg); yüksek doz için uygun ürün eczaneyle planlanır.
           </li>
           <li><strong>Sahte Alkol (Metanol) Tehdidi:</strong> "Kar yağışı manzarası / görme bulanıklığı", inatçı karın ağrısı ve kan gazında geniş anyon açıklı metabolik asidoz sahte içkidir. UZEM 114 aranmalı; Fomepizol temini (veya %10 oral/IV etil alkol köprüsü) ile hasta acil Hemodiyaliz ve Yoğun Bakım amacıyla 3. basamağa sevk edilmelidir.</li>
           <li><strong>Kritik Sevk &amp; Konsültasyon Endikasyonları:</strong>
@@ -4673,17 +4693,18 @@
             <br>&bull; <em>112 KKM &amp; Yoğun Bakım:</em> GKS &lt; 8 olan, aspirasyon riski taşıyan, dirençli konvülsiyon geçiren veya Delirium Tremens tablosundaki hastalar hava yolu güvencesiyle <strong>3. Basamak Reanimasyon / YBÜ</strong>'ye sevk edilir.
           </li>
           <li><strong>Kısa Adli Bildirim &amp; Epikriz Rehberi:</strong>
-            <br>&bull; <em>Zorunlu Adli Bildirim:</em> Darp, travma, kaza, intihar girişimi, ateşli silah/bıçak yaralanması veya şüpheli koma eşlik ediyorsa gecikmeksizin Hastane Polisi'ne adli bildirim yapılır.
-            <br>&bull; <em>Kendi İsteğiyle Tedaviye Gelen Bağımlı (TCK 192/4 Zırhı):</em> Hakkında adli soruşturma olmaksızın kendi iradesiyle sağlık kuruluşuna tedavi amacıyla başvuran madde kullanıcılarında hekimin <strong>suçu bildirme yükümlülüğü yoktur (TCK Madde 192/4)</strong>; öncelik tıbbi stabilizasyon ve AMATEM yönlendirmesidir (adli olaya karışmadıkça ihbar edilmez).
+            <br>&bull; <em>Zorunlu Adli Bildirim:</em> Darp, travma, kaza, intihar girişimi, ateşli silah/bıçak yaralanması veya şüpheli koma eşlik ediyorsa gecikmeksizin adli bildirim yapılır (hastane polisi veya kolluk aracılığıyla Cumhuriyet Savcılığına). Bildirimin saati ve kime yapıldığı dosyaya yazılır.
+            <br>&bull; <em>Tedavi için kendiliğinden başvuran madde kullanıcısı:</em> TCK 192/4, soruşturma başlamadan tedavi için başvuran kullanıcının cezalandırılmayacağını düzenler. Hasta bilgileri gizlidir (Hasta Hakları Yönetmeliği, KVKK). <strong>Eşlik eden yaralama, kaza, zehirleme veya başka bir suç belirtisi varsa adli bildirim yükümlülüğü (TCK 280) sürer.</strong> Öncelik tıbbi stabilizasyon ve AMATEM yönlendirmesidir (adli olaya karışmadıkça ihbar edilmez).
             <br>&bull; <em>İmzasız / Kaçan Hasta:</em> Bilinci bulanık veya oryantasyonu bozuk hastanın imzası hukuken geçersizdir; tıbbi gözetimden kaçması halinde derhal hekim ve hemşire imzalı adli tutanak tutulup hastane polisine bildirilmelidir.
           </li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> NICE CG100 Alkol Kullanım Bozuklukları; ASAM 2020 Alkol Yoksunluğu Kılavuzu</p>
     </div>
     <!-- AKUT BAKTERİYEL MENENJİT KARTI -->
   </section>
   <section class="print-card" id="kart-uykusuzluk-anksiyete">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/uykusuzluk-anksiyete">doctoremin.com/uykusuzluk-anksiyete</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/uykusuzluk-anksiyete">doctoremin.com/uykusuzluk-anksiyete</a> · Son düzenleme: 12.12.2026</p>
     <div id="insomnia-protokolu" class="card">
       <div class="card-head">
         <div>
@@ -4696,7 +4717,7 @@
         <h2>EMİN'SEN</h2>
         <ol>
           <li>
-            <strong>Hidroksizin (Atarax 25 mg tb):</strong> Gece yatmadan <strong>1/2 veya 1 tablet</strong> (Antihistaminik sedatif; bağımlılık yapmaz). <em>(⚠️ Yaşlıda antikolinerjik yan etkiye dikkat!).</em>
+            <strong>Hidroksizin (Atarax 25 mg tb):</strong> Gece yatmadan <strong>1/2 veya 1 tablet</strong> (Antihistaminik sedatif; bağımlılık yapmaz). <em>(⚠️ Yaşlıda antikolinerjik etki ve QT uzaması; yaşlıda günde en fazla 50 mg).</em>
           </li>
           <li>
             <strong>Bitkisel / Hafif Tercih:</strong> Valerian kökü damlası/tableti veya Pasiflora şurup (gece 1-2 ölçek).
@@ -4713,12 +4734,13 @@
           <li><strong>Organik / Psikiyatrik Nedenler:</strong> Ağır depresyon, uyku apnesi, hipertiroidi araştırılmalı; kronik olgular Psikiyatriye yönlendirilmelidir.</li>
         </ul>
       </div>
+      <p class="kaynaklar"><strong>Kaynaklar:</strong> EMA 2015 Hidroksizin Güvenlilik Değerlendirmesi</p>
     </div>
 
   <!-- 3. GÖZ TRAVMALARI & KAYNAK IŞIĞI PROTOKOLÜ -->
   </section>
   <section class="print-card" id="kart-acilde-sik-kullanilan-ilaclar">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/acilde-sik-kullanilan-ilaclar">doctoremin.com/acilde-sik-kullanilan-ilaclar</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/acilde-sik-kullanilan-ilaclar">doctoremin.com/acilde-sik-kullanilan-ilaclar</a> · Son düzenleme: 12.12.2026</p>
     <div id="acil-servis-ilaclari" class="card">
       <div class="card-head">
         <div>
@@ -4737,7 +4759,7 @@
             <strong>Parasetamol (Parol 1000 mg / 100 ml IV Flakon):</strong><br>
             &bull; Santral analjezik/antipiretiktir (NSAİİ DEĞİLDİR; mide kanaması yapmaz, gebede güvenlidir).<br>
             &bull; <em>Erişkin (&gt; 50 kg):</em> 1 flakon (1 g) IV 15 dakikalık infüzyonla (maksimum 4 g/gün).<br>
-            &bull; <em>Pediatrik:</em> <strong>15 mg/kg IV infüzyon</strong> (6 saatte bir, maks 60 mg/kg/gün). Rektal fitil (Paranox S 120 mg): &lt; 6 yaş 1 supp, 6-12 yaş 2 supp.
+            &bull; <em>Pediatrik:</em> <strong>15 mg/kg IV</strong> (10 kg altında 7.5 mg/kg), 6 saatte bir, maks 60 mg/kg/gün. Rektal fitil (Paranox S 120 mg): &lt; 6 yaş 1 supp, 6-12 yaş 2 supp.
           </li>
           <li>
             <strong>Deksketoprofen (Arveles 50 mg / 2 ml Ampul):</strong><br>
@@ -4772,7 +4794,7 @@
           </li>
           <li>
             <strong>Hiyosin-N-Butilbromür (Buscopan 20 mg / 1 ml Ampul):</strong><br>
-            &bull; Düz kas spazmolitiği. 1 ampul yavaş IV veya IM (puşe yapılmaz). Glokom, prostat hipertrofisinde ve kalp hastalığında verilmez.
+            &bull; Düz kas spazmolitiği. 1 ampul yavaş IV (1 dk'da) veya IM. Glokom, prostat hipertrofisinde ve kalp hastalığında verilmez.
           </li>
         </ol>
 
@@ -4826,7 +4848,7 @@
     <!-- ACİLDE FİZİK MUAYENE KONTROL LİSTESİ & STANDART EPİKRİZ REHBERİ -->
   </section>
   <section class="print-card" id="kart-adli-muayene-epikriz">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/adli-muayene-epikriz">doctoremin.com/adli-muayene-epikriz</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/adli-muayene-epikriz">doctoremin.com/adli-muayene-epikriz</a> · Son düzenleme: 12.12.2026</p>
     <div id="adli-muayene-epikriz" class="card">
       <div class="card-head">
         <div>
@@ -4844,19 +4866,25 @@
 
         <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 6px; padding: 12px; font-family: monospace; font-size: 0.82rem; line-height: 1.5; color: #0f172a;">
 ANAMNEZ & VİTAL PARAMETRELER (Hekim Tarafından Görülüp İmzalanan):<br>
-Hasta acil servise halsizlik, kas-eklem ağrısı şikayetiyle başvurdu. Göğüs ağrısı, nefes darlığı, ani şiddetli baş ağrısı, senkop veya travma öyküsü tariflemedi.<br>
+Hasta acil servise halsizlik, kas-eklem ağrısı şikayetiyle başvurdu.<br>
 TA: .../... mmHg | Nabız: .../dk | SpO2: %... | Ateş: ...°C | KŞ: ... mg/dL<br><br>
 
-BİZZAT YAPILAN FİZİK MUAYENE:<br>
-- Genel Durum: Stabil, GKS: 15. Bilinç açık, koopere, oryante.<br>
-- Baş-Boyun / Nörolojik: Pupiller izokorik, IŞR (+/+). Ense sertliği, Kernig, Brudzinski negatif (Meningeal irritasyon bulgusu yok). Kraniyal sinirler intakt, fasiyal asimetri yok. 4 ekstremite motor kas gücü tam (5/5). Serebellar testler becerikli.<br>
-- Solunum: Her iki hemitoraks solunuma eşit katılıyor. Solunum sesleri bilateral kaba/doğal; ral, ronküs, wheezing saptanmadı.<br>
-- Dolaşım: Kalp sesleri ritmik, üfürüm/ek ses duyulmadı. Periferik nabızlar bilateral palpabl.<br>
-- Batın: Batın rahat, distansiyon yok. Defans ve rebound saptanmadı. KVAH bilateral negatif.<br>
-- Ekstremite / Vasküler: Bilateral baldır palpasyonunda hassasiyet yok, Homans negatif. Bacaklarda çap farkı, asimetrik şişlik veya ısı artışı izlenmedi. Pretibial ödem (-/-).<br><br>
+BİZZAT YAPILAN FİZİK MUAYENE (her satırda birini işaretle: Normal / Anormal (açıkla) / Yapılmadı):<br>
+- Genel durum ve GKS: ___<br>
+- Pupiller ve ışık refleksi: ___<br>
+- Meningeal bulgular: ___<br>
+- Fokal nörolojik muayene: ___<br>
+- Solunum sesleri: ___<br>
+- Kalp sesleri: ___<br>
+- Periferik nabızlar: ___<br>
+- Batın (defans, rebound): ___<br>
+- KVAH: ___<br>
+- Alt ekstremite (çap farkı, ödem, hassasiyet; gerekirse Wells skoru): ___<br>
+Not: Homans testi güvenilir değildir, kullanılmaz.<br><br>
 
 TABURCULUK BİLGİLENDİRMESİ:<br>
-Hastaya ve yakınına; göğüs ağrısı, nefes darlığı, tek taraflı uyuşma/güçsüzlük, konuşma bozukluğu, geçmeyen kusma ve yüksek ateş gibi acil kırmızı bayrak semptomları sözlü olarak anlatıldı. Bu durumlarda derhal acil servise başvurması bildirildi. İlgili poliklinik kontrolü önerilerek taburcu edildi.
+Hastaya ve yakınına; göğüs ağrısı, nefes darlığı, tek taraflı uyuşma/güçsüzlük, konuşma bozukluğu, geçmeyen kusma ve yüksek ateş gibi acil kırmızı bayrak semptomları sözlü olarak anlatıldı ve yazılı taburculuk formu verildi; hasta/yakını bilgilendirildiğini imzayla onayladı. Bu durumlarda derhal acil servise başvurması bildirildi. İlgili poliklinik kontrolü önerilerek taburcu edildi.<br>
+Önerilen yatış veya tetkiki reddeden karar ehliyetine sahip hastadan tedaviyi ret formu alınır; riskler, alternatifler ve hastanın bunları anladığı kayda geçer.
         </div>
       </div>
 
@@ -4875,7 +4903,7 @@ Hastaya ve yakınına; göğüs ağrısı, nefes darlığı, tek taraflı uyuşm
     <!-- HUKUKİ ZIRH METNİ -->
   </section>
   <section class="print-card" id="kart-olu-muayenesi">
-    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/olu-muayenesi">doctoremin.com/olu-muayenesi</a> · Son düzenleme: 05.11.2026</p>
+    <p class="print-source">Güncel sürüm: <a href="https://doctoremin.com/olu-muayenesi">doctoremin.com/olu-muayenesi</a> · Son düzenleme: 12.12.2026</p>
     <div id="olu-muayenesi-protokolu" class="card">
       <div class="card-head">
         <div>
@@ -4908,7 +4936,7 @@ Hastaya ve yakınına; göğüs ağrısı, nefes darlığı, tek taraflı uyuşm
             Genellikle 24-36 saat sonra, bakteriyel gaz üretimiyle <strong>sağ alt kadrandan (çekum / sağ iliak fossa)</strong> yeşilimsi renk değişikliğiyle başlar.
           </li>
           <li>
-            <strong>Kesin Klinik Ölüm Teyidi:</strong> 5 dakika boyunca dinlemekle kalp seslerinin olmaması, solunum yokluğu, bilateral dilate fiks pupiller, kornea refleksi kaybı ve düz çizgi (asistoli) EKG kaydı.
+            <strong>Kesin Klinik Ölüm Teyidi:</strong> 5 dakika boyunca dinlemekle kalp seslerinin olmaması, solunum yokluğu, bilateral dilate fiks pupiller, kornea refleksi kaybı ve düz çizgi (asistoli) EKG kaydı. <strong>Hipotermik veya ilaç/zehir etkisindeki hasta ısıtılıp değerlendirilmeden ölü kabul edilmez.</strong>
           </li>
         </ol>
       </div>
@@ -4922,6 +4950,10 @@ Hastaya ve yakınına; göğüs ağrısı, nefes darlığı, tek taraflı uyuşm
           <li><strong>Travma & Şiddet:</strong> Ateşli silah, kesici-delici alet, trafik kazası, yüksekten düşme, ası, suda boğulma, elektrik çarpması veya yanık.</li>
           <li><strong>Zehirlenme Kuşkusu:</strong> İlaç, tarım ilacı, mantar, karbonmonoksit veya şüpheli madde alımı.</li>
           <li><strong>Şüpheli / Beklenmedik Ölüm:</strong> Genç yaşta aniden ölü bulunanlar, cezaevi/gözaltı ölümleri, darp/cebir izi olanlar veya kimliği meçhul şahıslar.</li>
+          <li><strong>Tıbbi Müdahaleyle İlişkili Ölüm:</strong> Tedavi veya girişim sırasında ya da sonrasında beklenmedik ölüm.</li>
+          <li><strong>Çocukta Ani Ölüm:</strong> Ani bebek ölümü dahil, nedeni açıklanamayan her çocuk ölümü.</li>
+          <li><strong>İş kazası veya meslek hastalığı şüphesi.</strong></li>
+          <li><strong>Nedeni belirlenemeyen her ölüm adli kabul edilir.</strong></li>
           <li><strong>Yapılacak İşlem:</strong> Cesede ve olay yerine dokunulmaz; derhal <strong>Polis/Jandarma ve Nöbetçi Cumhuriyet Savcılığına</strong> adli bildirim yapılır!</li>
         </ul>
 
@@ -4934,99 +4966,6 @@ Hastaya ve yakınına; göğüs ağrısı, nefes darlığı, tek taraflı uyuşm
     <!-- 1. ANGINA PEKTORİS KARTI -->
   </section>
 </main>
-<!-- CV MODAL -->
-<div id="cvModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(15, 23, 42, 0.7); backdrop-filter: blur(4px); z-index: 999999; align-items: center; justify-content: center;">
-  <div style="background: #ffffff; max-width: 600px; width: 92%; border-radius: 12px; padding: 28px; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25); border: 1px solid #e2e8f0; position: relative; box-sizing: border-box; display: block; text-align: left;">
-    
-    <!-- Kapatma Çarpısı -->
-    <span onclick="document.getElementById('cvModal').style.display='none'" style="position: absolute; top: 16px; right: 20px; font-size: 1.5rem; font-weight: bold; color: #64748b; cursor: pointer; line-height: 1;">&times;</span>
-
-    <h3 style="margin: 0 0 16px 0; color: #0f172a; font-size: 1.25rem; font-weight: 700; border-bottom: 2px solid #f1f5f9; padding-bottom: 10px;">
-      Dr. Muhammed Emin Dalseçkin
-    </h3>
-
-    <div style="font-size: 0.9rem; color: #334155; line-height: 1.65; display: block;">
-      <p style="margin: 0 0 12px 0;">
-        İstanbul Üniversitesi İstanbul Tıp Fakültesi’nden (Çapa) 2023 yılında Sosyal Sorumluluk alanında Dekanlık Özel Ödülü ile mezun oldum. Aynı zamanda İstanbul Üniversitesi Sosyoloji (2022, Açıköğretim) ve Biruni Üniversitesi Elektronörofizyoloji (2022, Önlisans) bölümlerinden mezunum.
-      </p>
-      <p style="margin: 0 0 12px 0;">
-        Öğrencilik yıllarımda Birleşmiş Milletler (UN) ve Avrupa Birliği (EU) gençlik yapılanmalarında, yurtdışı projelerinde ve çeşitli STK'larda gönüllü görev aldım. Bir süre özel sektörde danışman hekimlik yaptıktan sonra Van'ın çeşitli ilçe acillerinde ve aile hekimliklerinde mecburi hizmetimi tamamladım. 2025 yılından bu yana Başakşehir Çam ve Sakura Şehir Hastanesi'nde Radyoloji ihtisasıma devam etmekteyim.
-      </p>
-      
-      <p style="margin: 0; padding: 10px 14px; background: #f8fafc; border-left: 4px solid #0284c7; border-radius: 4px; font-weight: 500; color: #0369a1;">
-        Sitedeki tüm rehberler meslektaşlarım için tamamen ücretsizdir.
-      </p>
-    </div>
-  </div> <!-- CV iç kart bitişi -->
-</div> <!-- cvModal BİTİŞİ -->
-<!-- GENÇ MESLEKTAŞLARIMA ÖNERİLER MODAL -->
-<div id="onerilerModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(15, 23, 42, 0.7); backdrop-filter: blur(4px); z-index: 999999; align-items: center; justify-content: center;">
-  <div style="background: #ffffff; max-width: 680px; width: 92%; max-height: 88vh; border-radius: 12px; padding: 26px; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25); border: 1px solid #e2e8f0; position: relative; box-sizing: border-box; display: flex; flex-direction: column;">
-    
-    <span onclick="document.getElementById('onerilerModal').style.display='none'" style="position: absolute; top: 16px; right: 20px; font-size: 1.8rem; font-weight: bold; color: #64748b; cursor: pointer; line-height: 1; z-index: 1000; padding: 4px 8px;">&times;</span>
-
-    <h3 style="margin: 0 0 14px 0; color: #0f172a; font-size: 1.2rem; font-weight: 700; border-bottom: 2px solid #f1f5f9; padding-bottom: 10px; padding-right: 30px;">
-      💡 Genç Meslektaşlarıma Öneriler &amp; Saha Refleksleri
-    </h3>
-
-    <!-- KAYDIRILABİLİR İÇERİK ALANI -->
-    <div style="font-size: 0.88rem; color: #334155; line-height: 1.65; overflow-y: auto; padding-right: 8px;">
-      <p style="margin-top: 0;">
-        <strong>Saygıdeğer Genç Meslektaşlarım,</strong><br>
-        Öncelikle kutsal ve onurlu hekimlik mesleğiniz hayırlı olsun; beyaz önlüğünüzü ömrünüz boyunca gururla taşımanızı dilerim.
-      </p>
-      
-      <p>
-        Tıp fakültesinden mezun olduktan sonra kendimi bir anda yanımda acil tıp uzmanı olmadan, bir ilçe devlet hastanesinin acil servisinde tek başıma nöbet tutarken buldum. Yeşil alan reçetesinden ibaret sanılan o nöbetlerde; alçıdan cerrahi sütura, kardiyak arrest resüsitasyonundan çoklu trafik kazalarına, tansiyon pnömotorakstan penetran bıçaklanmalara, suda boğulmadan çocukta status epileptikusa, dekompanse kalp yetmezliğinden kadın doğum uzmanı olmadığı için ebelerle beraber bizzat yaptırmak zorunda kaldığım doğumlara kadar hekimliğin en çıplak ve en sert yüzüyle yüzleştim.
-      </p>
-
-      <p>
-        Bu tecrübenin bana öğrettiği ilk gerçek şudur: <strong>Acil servisler, gerçek hekimliğin öğrenildiği, kriz yönetiminin refleks haline geldiği ve mesleğin mutfağı olan yerlerdir.</strong> Şahsi kanaatim; her hekimin toplum sağlığı merkezine veya aile hekimliğine veya uzmanlığa geçmeden önce en az birkaç ay aktif acil servis havası solumasını zorunlu tutmak gerektiğidir. Bu, klinik sezgilerini ve mesleki özgüvenini ömür boyu diri tutacaktır.
-      </p>
-
-      <div style="background: #f8fafc; border-left: 4px solid #1e3a8a; padding: 12px 14px; border-radius: 4px; margin: 14px 0;">
-        <h4 style="margin: 0 0 6px 0; color: #1e3a8a; font-size: 0.95rem;">1. Ekip Ruhu &amp; Deontoloji (Tek Başına Kahraman Olunmaz)</h4>
-        Acil servis bir ekip işidir. Hemşirelerimize, ebelerimize, paramedik ve acil tıp teknisyenlerimize, temizlik ve güvenlik personeline her zaman saygı ve nezaketle yaklaşın. Sahanın pratiğini yutmuş kıdemli pratisyen meslektaşlarınızdan öğrenmeye gayret edin; sormaktan asla çekinmeyin. Beraber nöbet tuttuğunuz mesai arkadaşlarınızla iyi geçinin, nöbet yükünde kimsenin hakkını yemeyin.
-      </div>
-
-      <div style="background: #fef2f2; border-left: 4px solid #ef4444; padding: 12px 14px; border-radius: 4px; margin: 14px 0;">
-        <h4 style="margin: 0 0 6px 0; color: #991b1b; font-size: 0.95rem;">2. Her Hastada Sorulacak İki Hayati Soru</h4>
-        &bull; <strong>"Bilinen bir ilaç alerjiniz var mı?":</strong> Hastalar sormazsanız çoğu zaman söylemez. Her reçetede ve enjeksiyon isteminde bunu sormak mutlak refleksiniz olsun.<br>
-        &bull; <strong>"Gebelik veya emzirme durumu var mı?":</strong> Doğurganlık çağındaki her kadın hastada son adet tarihini ve gebelik/emzirme ihtimalini sorgulamadan ne sistemik ne de topikal ajan reçete edin.
-      </div>
-
-      <div style="background: #f8fafc; border-left: 4px solid #0284c7; padding: 12px 14px; border-radius: 4px; margin: 14px 0;">
-        <h4 style="margin: 0 0 6px 0; color: #0369a1; font-size: 0.95rem;">3. Başucu Kaynak &amp; Platform Önerileri</h4>
-        İlk aylarda tecrübeli meslektaşların vaka tartıştığı ücretli danışma gruplarından faydalanabilirsiniz. Benim klinik pratiğime çok şey katan kaynakları sizlere de öneririm:<br>
-        &bull; <strong>Acilde 100 Vaka Kitabı:</strong> Semptomdan tanıya klinik mantığı oturtmak için mükemmel bir rehberdir.<br>
-        &bull; <strong>İlyas Hoca'nın Reçete Sitesi (ilyasyolbas.com):</strong> Poliklinikte kafama takılan reçetelerde arama motoruna <em>"... reçete ilyas"</em> yazıp baktığım çok olmuştur; pratik reçeteleme için çok kıymetlidir.<br>
-        &bull; <strong>Acil Çalışanları (acilcalisanlari.com):</strong> EKG yorumlama, acil ilaç infüzyonları ve akut algoritmalar için eksiksiz bir Türkçe arşivdir.<br>
-        &bull; <strong>UpToDate:</strong> Spesifik, atipik ve kanıta dayalı derinleşmek istediğiniz her klinik soruda ana kılavuzunuz olsun.<br>
-        &bull; <strong>YerliReçete (yerlirecete.com):</strong> Reçetelerinizde yerli ve milli eşdeğer ilaçları öncelemek değerli bir mesleki duyarlılıktır. Ayrıca sırf hasta istedi diye endike olmayan ilaçları yazmamanız, SGK'nın ve kamunun yararını gözetmek için elzemdir.
-      </div>
-
-      <p>
-        <strong>doctoremin.com'un Hazırlanış Mantığı:</strong><br>
-        Bu sitede yer alan kartlar; onlarca reçete rehberi, güncel acil kılavuzları ve ilçe acillerinde bizzat tuttuğum klinik çalışma notlarının senteziyle hazırlandı. Amacım, nöbet anında karmaşık sayfalar arasında kaybolmadan en rafine ve güvenli bilgiye saniyeler içinde ulaşabilmenizdir.
-      </p>
-
-      <div style="padding: 10px 14px; background: #ecfdf5; border-left: 4px solid #10b981; border-radius: 4px; color: #065f46; font-size: 0.85rem; margin-top: 14px;">
-        <strong>Yaşayan Bir Kütüphane:</strong> Sitede fark ettiğiniz bir güncelleme veya klinik katkılarınız için: <strong>dalseckinemin@gmail.com</strong><br>
-        <em>Yolunuz açık, nöbetleriniz sakin, kararlarınız isabetli olsun.</em>
-      </div>
-
-      <!-- TEŞEKKÜR VE KATKIDA BULUNANLAR -->
-      <div style="background: #f8fafc; border-left: 4px solid #64748b; padding: 12px 14px; border-radius: 4px; margin-top: 16px; margin-bottom: 8px;">
-        <h4 style="margin: 0 0 6px 0; color: #334155; font-size: 0.95rem;">🤝 Teşekkür &amp; Katkıda Bulunanlar</h4>
-        <p style="margin: 0; font-size: 0.85rem; color: #475569; line-height: 1.5;">
-          Klinik protokollerin olgunlaşmasında, sahadaki pratik yaklaşımların doğrulanmasında ve rehberlerin hazırlanma sürecindeki kıymetli fikir ve katkılarından ötürü Dr. Muhsin Kefçi, Dr. Necdet Özcan, Dr. Furkan Büyükçapar, Dr. Ahmet Akif Okuyucu, Dr. Yusuf Demir, Dr. Yunus Emre Tüzün ve Dr. Ozan Kayhan'a teşekkürlerimi sunarım.
-        </p>
-      </div>
-
-    </div> <!-- overflow-y: auto BİTİŞİ -->
-
-  </div> <!-- onerilerModal iç kart bitişi -->
-</div> <!-- onerilerModal BİTİŞİ -->
 <script src="/site.js?v=afb51ae6"></script>
 </body>
 </html>

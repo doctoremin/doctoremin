@@ -191,6 +191,18 @@ function filterMenu() {
     w.setAttribute('role', 'dialog'); w.setAttribute('aria-modal', 'true');
     w.style.cssText = 'position:fixed;inset:0;background:rgba(15,23,42,0.7);backdrop-filter:blur(4px);z-index:999998;display:flex;align-items:center;justify-content:center;';
     w.innerHTML = icerik;
+    /* Cloudflare e-posta gizlemesini pencere içinde çöz */
+    Array.prototype.forEach.call(w.querySelectorAll('[data-cfemail], a[href*="/cdn-cgi/l/email-protection#"]'), function (el) {
+      try {
+        var hx = el.getAttribute('data-cfemail') || (el.getAttribute('href') || '').split('#')[1] || '';
+        var k = parseInt(hx.substr(0, 2), 16), e = '';
+        for (var i = 2; i < hx.length; i += 2) e += String.fromCharCode(parseInt(hx.substr(i, 2), 16) ^ k);
+        if (!e) return;
+        if (el.hasAttribute('data-cfemail')) { el.textContent = e; el.removeAttribute('data-cfemail'); el.className = ''; }
+        if (el.tagName === 'A') el.setAttribute('href', 'mailto:' + e);
+        var a = el.closest('a'); if (a) a.setAttribute('href', 'mailto:' + e);
+      } catch (x) {}
+    });
     var kart = w.firstElementChild;
     if (!kart) return false;
     kart.style.maxHeight = '88vh'; kart.style.overflowY = 'auto';
